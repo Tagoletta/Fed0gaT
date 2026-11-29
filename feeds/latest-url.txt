@@ -17,7 +17,6 @@ http://1.62.169.211:53339/i
 http://1.70.76.132:52411/i
 http://100.1.77.189:53239/Mozi.m
 http://100.10.1.152:54553/Mozi.a
-http://100.10.14.65:34020/Mozi.a
 http://100.70.23.103/lvn3/eU
 http://100.70.57.249:17112/lvn3/eU
 http://100.76.141.5/lvn3/eU
@@ -114,6 +113,7 @@ http://102.207.139.17:41211/i
 http://102.210.149.166:8891/s/bz
 http://102.220.160.204/curl.sh
 http://102.220.160.204/wget.sh
+http://102.33.40.101:48604/Mozi.m
 http://102.33.40.117:53258/Mozi.m
 http://103.102.46.200:8080/bot.arm
 http://103.102.46.200:8080/bot.mips
@@ -976,7 +976,17 @@ http://108.165.95.10/xmrig_aarch64
 http://108.165.95.10/xmrig_armv7l
 http://108.165.95.10/xmrig_x86
 http://108.165.95.10/xmrig_x86_64
+http://108.165.95.35/armv7l
+http://108.165.95.35/i686
+http://108.165.95.35/mips
+http://108.165.95.35/mipsel
 http://108.165.95.35/x86_64
+http://108.165.95.35/x86_64.c008
+http://108.165.95.35/x86_64.c011
+http://108.165.95.35/x86_64.c012
+http://108.165.95.35/x86_64.c013
+http://108.165.95.35/x86_64.c015
+http://108.165.95.35/x86_64.gz
 http://108.168.45.166:33295/bin.sh
 http://108.168.45.166:33295/i
 http://108.168.45.166:48247/i
@@ -1160,7 +1170,9 @@ http://112.230.123.31:39463/i
 http://112.232.224.88:41588/bin.sh
 http://112.232.224.88:41588/i
 http://112.232.70.255:39061/bin.sh
+http://112.232.89.240:50397/i
 http://112.233.2.104:59293/bin.sh
+http://112.233.2.104:59293/i
 http://112.237.12.52:43735/bin.sh
 http://112.237.127.231:55910/bin.sh
 http://112.237.127.231:55910/i
@@ -2120,6 +2132,7 @@ http://115.57.214.44:42397/bin.sh
 http://115.57.214.44:42397/i
 http://115.57.228.113:36407/bin.sh
 http://115.57.228.113:36407/i
+http://115.57.229.55:45077/i
 http://115.57.231.194:57075/bin.sh
 http://115.57.233.238:47366/bin.sh
 http://115.57.233.238:47366/i
@@ -4582,7 +4595,6 @@ http://16.5.0.228:8000/beat.arm5u
 http://16.5.0.228:8000/beat.armv4
 http://16.5.0.228:8000/beat.armv7
 http://16.5.0.228:8000/beat.mips
-http://160.119.66.206/bins/net.
 http://160.119.71.27/n2/aarch64
 http://160.119.71.27/n2/armv4l
 http://160.119.71.27/n2/armv5l
@@ -6513,6 +6525,7 @@ http://182.127.179.69:55910/bin.sh
 http://182.127.179.69:55910/i
 http://182.127.2.13:54216/bin.sh
 http://182.127.2.13:54216/i
+http://182.127.29.127:47886/bin.sh
 http://182.127.30.14:57904/bin.sh
 http://182.127.30.14:57904/i
 http://182.127.32.3:50452/i
@@ -6794,7 +6807,6 @@ http://185.246.118.8/aarch64_generic/
 http://185.246.118.8/arm_cortex-a9_neon/
 http://185.246.118.8/mips_24kc/
 http://185.246.118.8/mipsel_24kc/
-http://185.247.71.211:8111/inf
 http://185.29.10.102/Chloridized.ocx
 http://185.29.10.102/qzuHvlqLZtAv90.bin
 http://185.29.10.121/26/cleaning.hta
@@ -10317,6 +10329,7 @@ http://222.142.68.69:33647/bin.sh
 http://222.142.68.69:33647/i
 http://222.142.78.93:39985/i
 http://222.142.93.169:35607/bin.sh
+http://222.142.93.169:35607/i
 http://222.161.31.140:36285/bin.sh
 http://222.161.31.140:36285/i
 http://222.161.31.140:51341/bin.sh
@@ -10358,7 +10371,6 @@ http://223.123.126.193:47911/Mozi.m
 http://223.123.34.187:46347/Mozi.m
 http://223.123.34.228:37008/Mozi.a
 http://223.123.34.247:58254/Mozi.a
-http://223.123.34.36:42053/Mozi.m
 http://223.123.34.67:59056/Mozi.m
 http://223.123.47.230:38536/Mozi.m
 http://223.123.71.70:59638/Mozi.m
@@ -10682,6 +10694,7 @@ http://27.217.33.182:43030/i
 http://27.218.151.89:42521/bin.sh
 http://27.218.151.89:42521/i
 http://27.218.153.168:60997/i
+http://27.219.116.130:51434/bin.sh
 http://27.219.116.130:51434/i
 http://27.219.137.96:49092/i
 http://27.220.12.42:33417/bin.sh
@@ -11370,7 +11383,6 @@ http://39.109.57.67:8000/bot.mips
 http://39.109.57.67:8000/bot.mipsel
 http://39.109.57.67:8000/bot.x86_64
 http://39.34.140.49:54329/Mozi.a
-http://39.34.169.60:51304/Mozi.a
 http://39.34.249.225:34331/bin.sh
 http://39.34.249.225:34331/i
 http://39.38.193.153:34843/bin.sh
@@ -12015,6 +12027,7 @@ http://42.235.74.24:50440/i
 http://42.235.83.123:60603/bin.sh
 http://42.235.83.123:60603/i
 http://42.235.84.187:59480/bin.sh
+http://42.235.84.187:59480/i
 http://42.235.84.89:54792/i
 http://42.235.88.214:43562/bin.sh
 http://42.235.88.214:43562/i
@@ -12956,6 +12969,7 @@ http://46.151.182.101/mipsel
 http://46.151.182.101/ppc64
 http://46.151.182.101/x86
 http://46.151.56.42:28186/bin.sh
+http://46.158.119.131:50329/i
 http://46.163.181.104:53341/bin.sh
 http://46.163.181.104:53341/i
 http://46.163.184.136:50978/bin.sh
@@ -14078,6 +14092,7 @@ http://72.255.26.55:40558/Mozi.m
 http://72.255.29.0:56264/bin.sh
 http://72.255.29.0:56264/i
 http://72.255.32.170:58044/Mozi.m
+http://72.255.33.58:49640/Mozi.m
 http://72.255.52.199:45792/Mozi.m
 http://72.38.106.198:37222/bin.sh
 http://72.38.106.198:37222/i
@@ -17650,7 +17665,6 @@ https://c32f4dda3dceee6b85ba1f5f2f3308bf.r2.cloudflarestorage.com/downloads/Trad
 https://c4n8x2q-05731-v9m6.pages.dev/appeals/submit-appeal-form/return/
 https://caizom.eu.cc/gooll/gooll.html
 https://casasmediterraneas.com//wp-content/plugins/linux.bin
-https://cazar.cc/qqkb/
 https://ccu.to/k3oOJp/01_OnlyFans_Full_DB_drive.google.com%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%25r%25rOpen%20Google%20Drive%25r%25r%25r%25b%250%20(49).reg
 https://ccuffn.icu/gooll/gooll.html
 https://cda.fixiow.icu/DvnX.zip
@@ -18417,7 +18431,6 @@ https://fr.mcgrorys.top/DvnX.zip
 https://friendsoftorreabbey.com/32b
 https://friendsoftorreabbey.com/zkcK.js
 https://friendsoftorreabbey.com/zm
-https://fsbrf.org/qqkb/
 https://fsdownload.s3.eu-west-3.amazonaws.com/EXNACE.apk
 https://fsdownload.s3.eu-west-3.amazonaws.com/EXNACE.mobileconfig
 https://fsdownload.s3.eu-west-3.amazonaws.com/NACE%20EX.mobileconfig
@@ -36147,7 +36160,6 @@ https://wocgranted.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi?e=Access&
 https://wocgranted.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest&t=tomihomes.doc
 https://wppluginindex.com/downloads/Plugin_Setup_4.6.5.zip
 https://wrightwaysocial.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe?e=Access&y=Guest&t=handyy
-https://wruser.org/qqkb/
 https://wvjpi-tt7-rsb9-wmtqq-26-09-2026-hh.pages.dev/
 https://wwce.hellowortnm.cn/youdao/yoduao123.zip
 https://www-featherwallet.com/download/files/releases/win-installer/FeatherWalletSetup-2.8.1.exe
