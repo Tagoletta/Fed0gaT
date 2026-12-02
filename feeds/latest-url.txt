@@ -184,7 +184,6 @@ http://103.116.52.140/arm
 http://103.116.52.140/arm5
 http://103.116.52.140/arm6
 http://103.116.52.140/arm7
-http://103.116.52.140/loader.sh
 http://103.116.52.140/m68k
 http://103.116.52.140/mips
 http://103.116.52.140/mpsl
@@ -944,6 +943,7 @@ http://111.88.7.48:34687/bin.sh
 http://111.88.7.48:34687/i
 http://111.88.7.48:38110/bin.sh
 http://111.88.7.48:38110/i
+http://111.90.145.233
 http://112.109.204.122:54567/bin.sh
 http://112.109.204.122:54567/i
 http://112.113.101.55:37267/bin.sh
@@ -2338,6 +2338,20 @@ http://116.140.12.235:56289/bin/cc58391f679b5479_CryptoClipper.exe
 http://116.140.12.235:56289/bin/d39b2eac249e8c65_build_x64.exe
 http://116.140.12.235:56289/bin/e6efd8bd3bf0fae2_moratorium_0.96.2.9_INSTALL.exe
 http://116.140.12.235:56289/bin/f83ecc00a27c5716_hwbp_syst_B2nASg1e.exe
+http://116.140.12.235:56289/bins/
+http://116.140.12.235:56289/bot_386
+http://116.140.12.235:56289/bot_amd64
+http://116.140.12.235:56289/bot_arm
+http://116.140.12.235:56289/bot_arm64
+http://116.140.12.235:56289/bot_arm7
+http://116.140.12.235:56289/bot_builds/
+http://116.140.12.235:56289/bot_mips
+http://116.140.12.235:56289/bot_mipsel
+http://116.140.12.235:56289/bot_mipsle
+http://116.140.12.235:56289/bot_ppc64
+http://116.140.12.235:56289/bot_ppc64le
+http://116.140.12.235:56289/bot_x86
+http://116.140.12.235:56289/bot_x86_64
 http://116.140.12.235:56289/c.sh
 http://116.140.12.235:56289/check.sh
 http://116.140.12.235:56289/check3.sh
@@ -2350,6 +2364,18 @@ http://116.140.12.235:56289/k
 http://116.140.12.235:56289/lilin
 http://116.140.12.235:56289/multi
 http://116.140.12.235:56289/o
+http://116.140.12.235:56289/orig_bot_386
+http://116.140.12.235:56289/orig_bot_amd64
+http://116.140.12.235:56289/orig_bot_arm
+http://116.140.12.235:56289/orig_bot_arm64
+http://116.140.12.235:56289/orig_bot_arm7
+http://116.140.12.235:56289/orig_bot_mips
+http://116.140.12.235:56289/orig_bot_mipsel
+http://116.140.12.235:56289/orig_bot_mipsle
+http://116.140.12.235:56289/orig_bot_ppc64
+http://116.140.12.235:56289/orig_bot_ppc64le
+http://116.140.12.235:56289/orig_bot_x86
+http://116.140.12.235:56289/orig_bot_x86_64
 http://116.140.12.235:56289/ri/la.bot.arm
 http://116.140.12.235:56289/ri/la.bot.arm5
 http://116.140.12.235:56289/ri/la.bot.arm6
@@ -2368,6 +2394,18 @@ http://116.140.12.235:56289/sh
 http://116.140.12.235:56289/softwaretech
 http://116.140.12.235:56289/test.elf
 http://116.140.12.235:56289/test.sh
+http://116.140.12.235:56289/uw_bot_386
+http://116.140.12.235:56289/uw_bot_amd64
+http://116.140.12.235:56289/uw_bot_arm
+http://116.140.12.235:56289/uw_bot_arm64
+http://116.140.12.235:56289/uw_bot_arm7
+http://116.140.12.235:56289/uw_bot_mips
+http://116.140.12.235:56289/uw_bot_mipsel
+http://116.140.12.235:56289/uw_bot_mipsle
+http://116.140.12.235:56289/uw_bot_ppc64
+http://116.140.12.235:56289/uw_bot_ppc64le
+http://116.140.12.235:56289/uw_bot_x86
+http://116.140.12.235:56289/uw_bot_x86_64
 http://116.140.12.235:56289/vc
 http://116.140.12.235:56289/vmware-setup.msi
 http://116.140.12.235:56289/w.sh
@@ -2616,6 +2654,7 @@ http://119.152.232.95:55003/bin.sh
 http://119.152.232.95:55003/i
 http://119.152.232.95:60317/bin.sh
 http://119.152.232.95:60317/i
+http://119.152.236.90:39272/.i
 http://119.152.236.90:39272/bin.sh
 http://119.152.236.90:39272/i
 http://119.154.106.223:52128/bin.sh
@@ -3795,6 +3834,7 @@ http://125.41.93.14:44605/i
 http://125.41.94.224:37080/Mozi.m
 http://125.41.94.224:37080/bin.sh
 http://125.41.94.224:37080/i
+http://125.41.94.22:37080/i
 http://125.41.96.211:54283/bin.sh
 http://125.41.96.211:54283/i
 http://125.41.96.9:56542/bin.sh
@@ -4487,6 +4527,7 @@ http://154.223.128.222:38461/i
 http://154.223.128.222:47662/bin.sh
 http://154.223.128.222:51907/i
 http://154.223.128.222:51946/.i
+http://154.223.128.222:51946/Mozi.m
 http://154.223.128.222:51946/bin.sh
 http://154.223.128.222:51946/i
 http://154.223.128.222:52966/bin.sh
@@ -5577,6 +5618,7 @@ http://179.49.213.85:35948/i
 http://179.49.213.85:40786/i
 http://179.49.213.85:46146/bin.sh
 http://179.49.213.85:46146/i
+http://179.49.213.85:49300/i
 http://179.49.213.85:58173/i
 http://179.60.216.19:65020/bin.sh
 http://18.195.101.10:8080/payload/f47b9958e130/deskhlp.exe
@@ -6453,6 +6495,7 @@ http://182.126.245.91:58100/Mozi.m
 http://182.126.245.91:58100/bin.sh
 http://182.126.245.91:58100/i
 http://182.126.246.29:59579/bin.sh
+http://182.126.246.29:59579/i
 http://182.126.246.93:39306/bin.sh
 http://182.126.246.93:39306/i
 http://182.126.248.166:43458/bin.sh
@@ -6879,6 +6922,7 @@ http://185.39.181.103:55962/i
 http://185.39.181.223:48843/bin.sh
 http://185.57.69.125:16138/.i
 http://185.61.138.193/help/botlogger.php
+http://185.7.214.176
 http://185.71.69.198:34190/Mozi.m
 http://185.71.69.198:34190/bin.sh
 http://185.80.101.177:44736/bin.sh
@@ -7159,10 +7203,12 @@ http://193.169.146.186:61643/.i
 http://193.169.146.186:61643/bin.sh
 http://193.169.209.115:51582/Mozi.m
 http://193.169.209.115:51582/bin.sh
+http://193.178.158.17
 http://193.178.158.57/bin/147bcc2a6c949c8b_hwbp_syst_srVehD78.exe
 http://193.178.158.57/bin/5fd9177ae4226fb0_thread_hijacking_eUXw9cfU.exe
 http://193.178.158.57/bin/66d8911d156d5ee6_thread_hijacking_JOkhOr5m.exe
 http://193.178.158.57/uploads/5b74c6b78e46fa9d_136.php
+http://193.178.159.68
 http://193.187.101.227:40529/bin.sh
 http://193.187.101.227:40529/i
 http://193.187.94.15/3d7feeadb0e4b08b.ps1
@@ -7251,6 +7297,8 @@ http://195.177.94.214/90.exe
 http://195.177.94.214/agent.exe
 http://195.177.94.248/90.exe
 http://195.177.94.248/agent.exe
+http://195.242.119.35
+http://195.3.222.3
 http://195.34.91.22:61437/bin.sh
 http://195.64.162.224:50483/bin.sh
 http://195.64.162.224:50483/i
@@ -7261,6 +7309,7 @@ http://195.64.243.84:39888/i
 http://195.64.243.84:56081/i
 http://195.95.253.86:44754/bin.sh
 http://196.188.135.20:33390/i
+http://196.188.135.20:40820/i
 http://196.188.135.20:58367/bin.sh
 http://196.188.135.20:58367/i
 http://196.188.141.17:41594/bin.sh
@@ -7689,6 +7738,7 @@ http://2.26.252.209:8090/bins/sparc
 http://2.26.252.209:8090/bins/x86
 http://2.26.252.209:8090/bins/x86_64
 http://2.26.52.178:8899/ghost_sshd_1.0.tar.gz
+http://2.27.160.89
 http://2.27.61.69/ogg.exe
 http://2.56.122.12:8080/calc.bat
 http://2.56.122.12:8080/r.vbs
@@ -9945,6 +9995,7 @@ http://216.244.199.249:57445/i
 http://216.244.249.191:8104/bin.sh
 http://216.245.211.242/wheel11.png
 http://216.249.4.20:36107/.i
+http://216.249.4.20:36107/Mozi.m
 http://216.249.4.20:36107/bin.sh
 http://216.249.4.20:36107/i
 http://216.249.4.20:51559/i
@@ -10029,6 +10080,7 @@ http://217.60.38.14/Work/PO.ps1
 http://217.60.38.14/Work/SOA_.ps1
 http://217.60.38.14/Work/secured_stub.ps1
 http://217.64.96.209:13156/bin.sh
+http://217.69.174.99
 http://218.1.137.67:43321/i
 http://218.13.149.41:49180/bin.sh
 http://218.13.149.41:49180/i
@@ -10151,6 +10203,8 @@ http://219.156.109.197:50205/i
 http://219.156.112.115:40693/bin.sh
 http://219.156.112.115:40693/i
 http://219.156.117.21:37129/.i
+http://219.156.117.21:37129/Mozi.m
+http://219.156.117.21:37129/bin.sh
 http://219.156.117.21:37129/i
 http://219.156.129.52:44220/bin.sh
 http://219.156.129.52:44220/i
@@ -10317,6 +10371,8 @@ http://220.202.88.157:55546/bin.sh
 http://220.202.88.157:55546/i
 http://220.202.88.228:35344/bin.sh
 http://220.202.88.228:35344/i
+http://220.202.88.55:43158/bin.sh
+http://220.202.88.55:43158/i
 http://220.202.88.56:41616/i
 http://220.202.89.181:52234/bin.sh
 http://220.202.89.181:52234/i
@@ -10628,6 +10684,7 @@ http://222.137.76.173:43073/bin.sh
 http://222.137.76.46:34128/i
 http://222.137.76.46:56210/bin.sh
 http://222.137.76.46:56210/i
+http://222.137.93.52:46593/.i
 http://222.137.93.52:46593/i
 http://222.137.95.213:48264/i
 http://222.137.95.49:47485/i
@@ -10858,6 +10915,7 @@ http://222.219.74.121:50455/i
 http://222.219.74.127:50455/bin.sh
 http://222.219.74.127:50455/i
 http://222.219.74.228:50455/.i
+http://222.219.74.228:50455/Mozi.m
 http://222.219.74.228:50455/bin.sh
 http://222.219.74.228:50455/i
 http://222.219.74.89:50455/bin.sh
@@ -11010,6 +11068,8 @@ http://27.202.112.119:39994/i
 http://27.202.182.206:39724/i
 http://27.202.184.220:45140/i
 http://27.202.187.223:47797/.i
+http://27.202.187.223:47797/Mozi.m
+http://27.202.187.223:47797/bin.sh
 http://27.202.187.223:47797/i
 http://27.202.205.19:35393/i
 http://27.202.21.192:44980/bin.sh
@@ -11031,6 +11091,7 @@ http://27.203.114.100:33857/bin.sh
 http://27.203.114.100:33857/i
 http://27.204.192.172:45461/bin.sh
 http://27.204.192.172:45461/i
+http://27.204.195.54:47229/i
 http://27.204.195.97:35109/i
 http://27.204.196.229:38361/i
 http://27.204.197.87:52356/.i
@@ -12020,6 +12081,8 @@ http://41.120.3.77:57295/i
 http://41.120.3.77:60050/i
 http://41.140.166.182:51769/bin.sh
 http://41.140.166.182:51769/i
+http://41.140.166.249:51769/bin.sh
+http://41.140.166.249:51769/i
 http://41.141.118.24:52556/bin.sh
 http://41.142.124.40:41931/bin.sh
 http://41.142.126.245:38765/bin.sh
@@ -12306,6 +12369,7 @@ http://42.228.38.186:35264/i
 http://42.228.41.77:41889/bin.sh
 http://42.228.41.77:41889/i
 http://42.228.42.220:39916/bin.sh
+http://42.228.43.181:42023/.i
 http://42.228.43.181:42023/i
 http://42.228.45.9:53728/bin.sh
 http://42.228.46.129:37066/bin.sh
@@ -12869,6 +12933,7 @@ http://44.207.215.11/arm4
 http://44.207.215.11/arm5
 http://44.207.215.11/mips
 http://44.207.215.11/x86_64
+http://44.213.229.18
 http://45.115.254.91:32515/bin.sh
 http://45.117.114.55:58980/.i
 http://45.117.114.55:58980/Mozi.m
@@ -12979,6 +13044,7 @@ http://45.150.195.130/ppc
 http://45.150.195.130/sh4
 http://45.150.195.130/spc
 http://45.150.195.130/x86
+http://45.151.100.187
 http://45.151.122.34:8444/stock-xmrig
 http://45.151.122.34:8444/stock-xmrig.tar.gz
 http://45.151.122.34:8444/xmrig-a64
@@ -13599,7 +13665,6 @@ http://5.11.220.88:45012/i
 http://5.134.252.216:55933/i
 http://5.136.46.134:59962/i
 http://5.138.133.221:52634/i
-http://5.149.253.211/curl.sh
 http://5.149.253.211/d/arm5
 http://5.149.253.211/d/arm7
 http://5.149.253.211/d/mips
@@ -14264,6 +14329,8 @@ http://61.52.133.55:39897/i
 http://61.52.146.102:46054/i
 http://61.52.146.113:54087/bin.sh
 http://61.52.146.113:54087/i
+http://61.52.147.109:58570/bin.sh
+http://61.52.147.109:58570/i
 http://61.52.150.220:33045/bin.sh
 http://61.52.150.220:33045/i
 http://61.52.156.106:38034/bin.sh
@@ -14689,6 +14756,7 @@ http://72.255.29.0:56264/bin.sh
 http://72.255.29.0:56264/i
 http://72.255.32.170:58044/Mozi.m
 http://72.255.52.199:45792/Mozi.m
+http://72.255.8.138:57596/Mozi.m
 http://72.38.106.198:37222/bin.sh
 http://72.38.106.198:37222/i
 http://72.38.28.73:46167/bin.sh
@@ -15029,6 +15097,7 @@ http://84.200.16.52:9082/frpc-arm
 http://84.200.16.52:9082/frpc-arm64
 http://84.200.16.52:9082/frpc-mips
 http://84.200.16.52:9082/frpc-mipsle
+http://84.200.91.53
 http://84.214.80.208:40289/bin.sh
 http://84.214.80.208:41585/bin.sh
 http://84.214.80.208:41585/i
@@ -15088,6 +15157,7 @@ http://85.193.68.206/globov
 http://85.193.68.206/korpov
 http://85.193.68.244/d/u69586016
 http://85.193.68.244/d/u78676388
+http://85.193.69.192
 http://85.198.28.212:7003/i
 http://85.202.161.25:9999/msdtc.exe
 http://85.204.144.95:34542/bin.sh
@@ -15209,6 +15279,8 @@ http://91.137.137.74:26894/i
 http://91.150.11.12:51819/Mozi.m
 http://91.185.49.15:16202/bin.sh
 http://91.186.209.228/re.sh
+http://91.202.233.55
+http://91.210.146.45
 http://91.218.228.25:8443
 http://91.220.131.243/dermo/image.php?id=94970298
 http://91.220.131.245/joomla/image.php?id=48436619
@@ -15474,6 +15546,7 @@ http://95.133.167.25:18899/plex_deploy.sh
 http://95.133.253.15:18899/lx.sh
 http://95.135.181.151/0x/cls
 http://95.135.181.151/0x/ls
+http://95.137.197.119:39459/bin.sh
 http://95.143.193.131/aG91c2VhdHJlaWRlczk0/dirconf/check.php
 http://95.155.201.65:33621/bin.sh
 http://95.155.201.65:36127/bin.sh
@@ -17606,7 +17679,6 @@ http://zulkavi-varkumo-mavzelo.pages.dev/
 http://zulkumo-kazmori-ravvako.pages.dev/
 http://zulmero-kazkelo-rulvako.pages.dev/
 http://zuritex.com/images/banners/ttf.swf
-https://0016-asdgfhghjghfgdf-dfnghfdsdddffmgfd-nfgfgdnmnbvds.oss-ap-southeast-1.aliyuncs.com/Soda_Music_Setup_20261126.zip
 https://0112yodprokl.com/
 https://0207449-lclyqctooh-69940214275-d6ckhire.pages.dev/
 https://0lghs-1sa-e2am-suboi-18-11-2026-aa.pages.dev/
@@ -25236,7 +25308,6 @@ https://mparivahna.duckdns.org/get-apk
 https://mparivhanna.duckdns.org/get-apk
 https://mprivahanan.duckdns.org/get-apk
 https://msktmt23.pages.dev/verify.html
-https://mt5-1.oss-cn-hongkong.aliyuncs.com/MetaTrader%205.zip
 https://multimedia-penetration-gba-perry.trycloudflare.com/d/76029ad983ad/Install_Adobe_PDF_setup.msi
 https://muniebiz.com/api/cm-token
 https://muniebiz.com/payload.exe
@@ -25431,7 +25502,6 @@ https://pub-e4396ac9c01344db998f3a97ab6a8226.r2.dev/11.22Tduinfwarw0eq.zip
 https://pub-ef44c35b13984ebc836b5bb28bb93c95.r2.dev/2.png
 https://pub-ef44c35b13984ebc836b5bb28bb93c95.r2.dev/gbysdfujjs.png
 https://pub-f6745cf8efe14679acfbe49bedff70af.r2.dev/Todesk_Big_3.1.1.zip
-https://pub-fc752faf62a6459e8f660c37c1f4e542.r2.dev/12.1qsyyeasfwxx.zip
 https://pumpadmin.fun/p.cmd
 https://pumpadmin.fun/p.hta
 https://purxiy.org/Purxiy-1.21.11.jar
@@ -31529,6 +31599,7 @@ https://raw.githubusercontent.com/TorrentExpertLevel/HaPp-PLuS/refs/heads/main/s
 https://raw.githubusercontent.com/TorrentExpertLevel/HaPp-Vpn/refs/heads/main/serivce.bat
 https://raw.githubusercontent.com/TorrentExpertLevel/hAPP/refs/heads/main/serivce.bat
 https://raw.githubusercontent.com/TorrentExpertLevel/haPp-wINDOWs/refs/heads/main/serivce.bat
+https://raw.githubusercontent.com/TouheedCode/map-tunisia/refs/heads/master/starter/apps/api/src/modules/claude_dev_workflow_3.7-beta.1.zip
 https://raw.githubusercontent.com/TownPoliticianEnd/DIscOrD-ZaprET-1.9.9c/refs/heads/main/serivce.bat
 https://raw.githubusercontent.com/TrackerCrowRenew/ADgUARd-vPN/refs/heads/main/serivce.bat
 https://raw.githubusercontent.com/TrackerCrowRenew/AdgUArD_VPN/refs/heads/main/serivce.bat
@@ -32518,6 +32589,7 @@ https://raw.githubusercontent.com/arpitcod/React-Task-Practice/refs/heads/master
 https://raw.githubusercontent.com/arpitcod/TS-Practise/refs/heads/main/public/fonts/fa-solid.lkf
 https://raw.githubusercontent.com/arsalanrobotronics/famaserve-app-backend/refs/heads/main/src/controllers/Auth/public/fonts/fa-brand-400.woff
 https://raw.githubusercontent.com/arslaniftikhar143/side-barr/refs/heads/master/public/fonts/fa-solid-400.woff2
+https://raw.githubusercontent.com/arsrtech/accumulate-java-sdk/refs/heads/master/src/main/java/com/sdk/accumulate/enums/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/artlims/EulenCheats/7e4762089be424e80efbdfc40a4bc496f590da1e/Loader.exe
 https://raw.githubusercontent.com/asad-fleek/seatravo-front-page/refs/heads/main/src/components/banner/public/fonts/fa-solid-900.woff2
 https://raw.githubusercontent.com/ashboy27/Student_Portal/refs/heads/main/android/app/src/main/kotlin/com/example/fast_student_portal_v1/public/fonts/fa-solid-600.ttf
@@ -33690,6 +33762,7 @@ https://raw.githubusercontent.com/hossamesam/l4d2-menu-tool/refs/heads/master/io
 https://raw.githubusercontent.com/hossamesam/l4d2-menu-tool/refs/heads/master/lib/pages/poc_Vue_mitm_v2.6.zip
 https://raw.githubusercontent.com/hrushirajg23/bach_k/refs/heads/main/kernel/idt/pic/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/htmcharles/J2SE/refs/heads/java/JavaFaker/src/main/java/oop/javafaker/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/htmcharles/htmcharles/refs/heads/main/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/htnsh/MindSprint/refs/heads/main/frontend/app/api/auth/me/Mind-Sprint-3.7.zip
 https://raw.githubusercontent.com/htnsh/MindSprint/refs/heads/main/frontend/app/map/MindSprint_v1.6-beta.5.zip
 https://raw.githubusercontent.com/hubsealjudge/FLOWSeAl_ProxY/refs/heads/main/serivce.bat
@@ -36017,6 +36090,7 @@ https://raw.githubusercontent.com/usmanzafa/ecom/refs/heads/main/public/fonts/fa
 https://raw.githubusercontent.com/utujesandrine456/C-Files/refs/heads/master/data/public/fonts/fa-solid-900.woff2
 https://raw.githubusercontent.com/utujesandrine456/Lumina/refs/heads/main/app/driver/public/fonts/fa-solid-900.woff2
 https://raw.githubusercontent.com/utujesandrine456/ssq-report/refs/heads/master/src/app/api/generate-pdf/public/fonts/fa-solid-900.woff2
+https://raw.githubusercontent.com/vaclavgreatbellied909/quittio/refs/heads/main/tryworks/optimizer_breeze_app_v_anilinism.zip
 https://raw.githubusercontent.com/varram04/Guidelight---Education-/refs/heads/main/IMAGES/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/varshini-35/dorm-ledger/refs/heads/main/README.md/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/vdivcompany-cmd/Apple-Food/refs/heads/main/app/api/chat/public/fonts/fa-brand-400.orc
@@ -36209,6 +36283,8 @@ https://raw.githubusercontent.com/xtshivam9/Loopstudio-main-shivam/refs/heads/ma
 https://raw.githubusercontent.com/xtshivam9/brahmastra/refs/heads/main/public/fonts/fa-solid-600.eot
 https://raw.githubusercontent.com/xtshivam9/shivam-and-geetanjali-team/refs/heads/main/public/fonts/fa-solid-600.eot
 https://raw.githubusercontent.com/xxxcrayon/xxxcrayon.github.io/refs/heads/main/leather/App-2.6.zip
+https://raw.githubusercontent.com/xxxsoekarno-lab/ngbrecomp/refs/heads/main/adda/research-copilot-ai-2.9.zip
+https://raw.githubusercontent.com/xxxsoekarno-lab/ngbrecomp/refs/heads/main/adda/research_ai_copilot_3.3.zip
 https://raw.githubusercontent.com/xznsenpai/xznsenpai.github.io/refs/heads/master/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/y0ngdev/dev-dashboard/refs/heads/main/auth/migrations/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/y0ngdev/docs/refs/heads/main/essentials/public/fonts/fa-solid-600.ttf
