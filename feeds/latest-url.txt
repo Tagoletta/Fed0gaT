@@ -204,16 +204,19 @@ http://103.125.163.10:7080/bins/
 http://103.125.163.10:7080/bot_386
 http://103.125.163.10:7080/bot_amd64
 http://103.125.163.10:7080/bot_arm
+http://103.125.163.10:7080/bot_arm64
 http://103.125.163.10:7080/bot_arm7
 http://103.125.163.10:7080/bot_builds/
 http://103.125.163.10:7080/bot_mips
 http://103.125.163.10:7080/bot_mipsel
 http://103.125.163.10:7080/bot_mipsle
 http://103.125.163.10:7080/bot_ppc64
+http://103.125.163.10:7080/bot_ppc64le
 http://103.125.163.10:7080/bot_x86
 http://103.125.163.10:7080/bot_x86_64
 http://103.125.163.10:7080/orig_bot_386
 http://103.125.163.10:7080/orig_bot_amd64
+http://103.125.163.10:7080/orig_bot_arm
 http://103.125.163.10:7080/orig_bot_arm64
 http://103.125.163.10:7080/orig_bot_arm7
 http://103.125.163.10:7080/orig_bot_mips
@@ -225,6 +228,8 @@ http://103.125.163.10:7080/orig_bot_x86
 http://103.125.163.10:7080/orig_bot_x86_64
 http://103.125.163.10:7080/uw_bot_386
 http://103.125.163.10:7080/uw_bot_amd64
+http://103.125.163.10:7080/uw_bot_arm
+http://103.125.163.10:7080/uw_bot_arm64
 http://103.125.163.10:7080/uw_bot_arm7
 http://103.125.163.10:7080/uw_bot_mips
 http://103.125.163.10:7080/uw_bot_mipsel
@@ -261,6 +266,7 @@ http://103.164.200.170:7080/bot_386
 http://103.164.200.170:7080/bot_amd64
 http://103.164.200.170:7080/bot_arm
 http://103.164.200.170:7080/bot_arm64
+http://103.164.200.170:7080/bot_arm7
 http://103.164.200.170:7080/bot_builds/
 http://103.164.200.170:7080/bot_mips
 http://103.164.200.170:7080/bot_mipsel
@@ -511,6 +517,7 @@ http://104.168.146.67/MSI_MPG_with_markersdd.jpg
 http://104.168.146.67/payload_051105.png
 http://104.168.146.67/payload_063254.png
 http://104.168.146.67/payload_065111.png
+http://104.168.229.210/newsestttttmanagerx/jkubjyfvguhbijnlkjybrfguhjkbljhgfghvjhdfvhgdsf.ps1
 http://104.168.5.59/46/loader.hta
 http://104.168.5.59/46/loader.vbs
 http://104.168.70.142/186/updated.hta
@@ -1415,6 +1422,7 @@ http://113.239.214.65:47798/i
 http://113.239.6.85:44123/i
 http://113.239.7.151:54707/i
 http://113.254.36.153:53994/i
+http://113.254.36.153:56368/i
 http://113.254.36.153:59528/bin.sh
 http://113.254.36.153:59528/i
 http://113.255.193.16:43347/i
@@ -1825,6 +1833,7 @@ http://115.50.43.23:43692/i
 http://115.50.44.180:55066/i
 http://115.50.45.6:51177/bin.sh
 http://115.50.45.6:51177/i
+http://115.50.46.102:42479/i
 http://115.50.46.120:57440/bin.sh
 http://115.50.46.120:57440/i
 http://115.50.6.4:43331/i
@@ -2142,6 +2151,8 @@ http://115.56.59.82:36575/bin.sh
 http://115.56.59.82:36575/i
 http://115.56.67.138:37429/bin.sh
 http://115.56.67.138:37429/i
+http://115.56.96.95:42578/.i
+http://115.56.96.95:42578/Mozi.m
 http://115.56.96.95:42578/bin.sh
 http://115.56.96.95:42578/i
 http://115.57.15.167:36615/bin.sh
@@ -3325,6 +3336,9 @@ http://123.14.151.185:48420/i
 http://123.14.151.185:49459/bin.sh
 http://123.14.151.185:49459/i
 http://123.14.153.31:58893/i
+http://123.14.156.101:40176/.i
+http://123.14.156.101:40176/Mozi.m
+http://123.14.156.101:40176/bin.sh
 http://123.14.156.101:40176/i
 http://123.14.156.132:59791/bin.sh
 http://123.14.156.132:59791/i
@@ -4031,6 +4045,7 @@ http://125.44.16.236:43782/i
 http://125.44.17.135:52034/bin.sh
 http://125.44.17.135:52034/i
 http://125.44.17.169:44795/.i
+http://125.44.17.169:44795/Mozi.m
 http://125.44.17.169:44795/bin.sh
 http://125.44.17.169:44795/i
 http://125.44.17.255:52050/bin.sh
@@ -4924,6 +4939,7 @@ http://165.98.19.170:60189/i
 http://166.0.100.12/hn/x
 http://166.0.100.12/oa1/hn101.b
 http://166.1.89.91/zap
+http://167.114.215.76:1224/api/checkStatus
 http://167.160.46.7/~keycod/~/kbz/post
 http://167.250.158.32:41030/bin.sh
 http://167.250.158.32:41030/i
@@ -6500,6 +6516,8 @@ http://182.121.254.245:48296/i
 http://182.121.45.158:60131/bin.sh
 http://182.121.45.158:60131/i
 http://182.121.56.52:60007/i
+http://182.121.57.244:34389/.i
+http://182.121.57.244:34389/Mozi.m
 http://182.121.57.244:34389/bin.sh
 http://182.121.57.244:34389/i
 http://182.121.59.185:54036/bin.sh
@@ -11267,6 +11285,9 @@ http://27.203.114.100:33857/bin.sh
 http://27.203.114.100:33857/i
 http://27.204.192.172:45461/bin.sh
 http://27.204.192.172:45461/i
+http://27.204.195.54:47229/.i
+http://27.204.195.54:47229/Mozi.m
+http://27.204.195.54:47229/bin.sh
 http://27.204.195.54:47229/i
 http://27.204.195.97:35109/i
 http://27.204.196.229:38361/i
@@ -12548,6 +12569,7 @@ http://42.228.250.193:43807/i
 http://42.228.254.236:39402/bin.sh
 http://42.228.36.177:36347/i
 http://42.228.38.186:35264/i
+http://42.228.38.230:34250/bin.sh
 http://42.228.41.77:41889/bin.sh
 http://42.228.41.77:41889/i
 http://42.228.42.220:39916/bin.sh
@@ -12812,6 +12834,8 @@ http://42.236.220.246:35490/i
 http://42.237.111.90:59052/Mozi.m
 http://42.237.111.90:59052/bin.sh
 http://42.237.2.99:36382/i
+http://42.237.34.207:57224/Mozi.m
+http://42.237.34.207:57224/bin.sh
 http://42.237.34.207:57224/i
 http://42.237.35.195:51703/bin.sh
 http://42.237.48.144:53651/bin.sh
@@ -14052,6 +14076,7 @@ http://51.161.83.58/dl/9c4e1b/arm7
 http://51.161.83.58/dl/9c4e1b/mips
 http://51.161.83.58/dl/b7d3f1/arm7
 http://51.161.83.58/dl/b7d3f1/mips
+http://51.178.11.189:1224/api/checkStatus
 http://51.194.215.35:8080/b/726c6614f8.sh
 http://51.194.215.35:8080/launcher.sh
 http://51.194.215.35:8080/watchdog.sh
@@ -15188,6 +15213,7 @@ http://79.18.179.132:48580/bin.sh
 http://79.18.179.132:48580/i
 http://79.222.251.178:41265/bin.sh
 http://79.222.251.178:41265/i
+http://79.25.40.92:34539/i
 http://79.42.178.209:52743/bin.sh
 http://79.42.178.209:52743/i
 http://79.42.180.111:54111/i
@@ -15753,6 +15779,7 @@ http://95.137.223.12:40603/Mozi.m
 http://95.137.223.12:40603/bin.sh
 http://95.137.223.12:40603/i
 http://95.137.235.151:58603/.i
+http://95.137.235.151:58603/Mozi.m
 http://95.137.235.151:58603/bin.sh
 http://95.137.235.151:58603/i
 http://95.143.193.131/aG91c2VhdHJlaWRlczk0/dirconf/check.php
@@ -17376,7 +17403,6 @@ http://mohsenfeshari.com/putty/
 http://monitor.syn.cn/rss.php
 http://mowcangler.co.uk:8040/Bin/ScreenConnect.ClientSetup.msi
 http://mpoure22.ddns.net
-http://mrcrubsaf.fun/api
 http://msdnn.anondns.net:7432/Bin/ScreenConnect.ClientSetup.msi
 http://msiurgfhjrlsuhgfrslihkj.co.vu/SDDS2/d.php?d=EDWEDRFEDDF-3
 http://murvako-kelzari-dazmero.pages.dev/
@@ -18587,6 +18613,7 @@ https://bmq1c.hypstock.info/HFinex.zip
 https://bmq2c.hypstock.info/HFinex.zip
 https://bnbflip.xyz/BnBInstaller.exe
 https://bnyx0-ukv-grpg-zyg9n-01122026-aa.pages.dev/
+https://bold-surf-424f.abdullahscofield34.workers.dev/
 https://bonboncraft.com/BonBonCraft%20Setup%201.0.0.zip
 https://bonboncraft.com/BonBonCraft-1.21.11.zip
 https://boost-19.com/curl/irdxh38dlz/r9yq8jgse57g57oi190.dat
@@ -18881,6 +18908,7 @@ https://clarkstonfamilydental.screenconnect.com/Bin/ScreenConnect.ClientSetup.ex
 https://cli.clipdghhs.top/cdrt.msi
 https://cli.clipdghhs.top/cfas.msi
 https://cli.clipdghhs.top/corew.msi
+https://client4.c-firebase-google.co:6970/urscsfzsvwgqbgkmwypzwgcbjtibumggqg?deviceid=53dacdb7ea04e086&subdomain=client4
 https://clinx.co.za/img_232840.png
 https://clod.lippasswer.top/clsar.msi
 https://cloud.gerhodd.com/boimnl7njs
@@ -18977,6 +19005,7 @@ https://dhl-paketstatus.de/api/u/09788242efe64dee
 https://dhl-paketstatus.de/e/09788242efe64dee
 https://dimonpert.com/cim.png
 https://discord.com/api/webhooks/1563619606382518302/I9yg6FZbJokOVGsDFL5JbNDBt1GPg_4r92PrLdrOZ49tvB-BWO2W3QgnlqZv6nsSSUP0
+https://discord.com/api/webhooks/1577030871335047311/
 https://discordzapret.site/DiscordZapret.exe
 https://discordzapretik.sbs/DiscordZapret.exe
 https://dist-cdn.net/w/ca0f99e2
@@ -19305,6 +19334,7 @@ https://files.catbox.moe/uvaid8.JS
 https://files.catbox.moe/w3tnc1.js
 https://files.cdh8u.xyz/agentfix2.sh
 https://files.cdh8u.xyz/agentfix3.sh
+https://files.cdh8u.xyz/opsec.sh
 https://files.fm/down.php?i=knrryxd&n=report2104
 https://files.kaiten.ru/cfb9e7bf-99fd-429c-bc1f-ad1451e1fad1.apk?name=h.apk&referrer=appmetrica_tracking_id%3D245849054955719847%26ym_tracking_id%3D9920991344663442884
 https://files.mcclients.com/Gooba%201.21.11.jar
@@ -25198,6 +25228,8 @@ https://help.windows64.men/webdav/tk2.txt
 https://hermosa-pizza-lyon.com/download/11.2.4/keepassxen.exe
 https://hf-mirror.com/MENXIANGYU/qwen2-tiny-9/resolve/main/peak-core.bin
 https://hfm-qnyxrf78xc1i0k.cfd/gooll/gooll.html
+https://hgftuhfugefrkypkpadj.supabase.co/storage/v1/object/public/two/2/Output-gen.exe
+https://hgftuhfugefrkypkpadj.supabase.co/storage/v1/object/public/two/2/ambrose-dc.exe
 https://hgtrdssw.top/f88.svg
 https://hhautoinvestment.co.tz/secured_stub.ps1
 https://hidden-cake-28dd.lucioussabina63843j6-fdf.workers.dev/meta.help
@@ -25237,6 +25269,7 @@ https://i.ibb.co/ksQcXcW1/YPm-ZNv.png
 https://i.nfil.es/ZnKlLv.zip
 https://i7zq8-ie2-fdpe-vumi1-01122026-aa.pages.dev/
 https://icecheats.space/downloads/release-e50bb53d4490b22e1dcb530a66bb8820.zip
+https://icq.im/AoLH58xYS0_leBOpXFI
 https://identyclick.com
 https://igat.sn/Chrome.exe
 https://igat.sn/ChromeSetup.exe
@@ -25257,12 +25290,20 @@ https://im-quirky.com/csr/payload_nda.ps1
 https://im-quirky.com/csr/payload_service.ps1
 https://im-quirky.com/csr/payload_waiver.ps1
 https://img-codes-cloude.info/api.php
+https://immortaldefense.biz/Alb.pfm
+https://immortaldefense.biz/hrkAnHzfo97.bin
 https://imperia243.com/Faithful.zip
 https://imperia243.com/install
 https://importexportsgenius.com/Fiskegarnet.xsn
 https://incypreaw.pages.dev/
 https://infinitevote.com/C1eF2xWk/poto1.bin
 https://ioknet.kehma.online/fxpzbd/support/support_v1.3.msi
+https://ios.qnios.cn/gooll/gooll.html
+https://ios.qnios.cn/pe/0cb19f768eb8cd92.js
+https://ios.qnios.cn/pe/8b53567b1cd17d6582a27d8ce4c212ff.js
+https://ios.qnios.cn/pe/c6b18407988e513453a4932fe379b07a.js
+https://ios.qnios.cn/pe/d50ec17b9da23b6bf54f395209070ef1.js
+https://ios.qnios.cn/pe/d7e1006d30c0d1acc2e8a7853860d055.js
 https://ipfs.filebase.io/ipfs/bafybeiacdac2rwdp43tlq3neytltsizxwboutsyyodyolmtwd6kq26knji/probe-arm
 https://ipfs.filebase.io/ipfs/bafybeiacdac2rwdp43tlq3neytltsizxwboutsyyodyolmtwd6kq26knji/probe-arm5
 https://ipfs.filebase.io/ipfs/bafybeiacdac2rwdp43tlq3neytltsizxwboutsyyodyolmtwd6kq26knji/probe-arm64
@@ -25789,6 +25830,9 @@ https://quill-95.com/f/hxjvvipsyjzsdxrzfdjwka/pnxco9yv
 https://qwe2.b-cdn.net/shaderzone-setup1.zip
 https://qxb.renwr.life/DvX.zip
 https://qyp.hyperseqk.icu/Hyper.zip
+https://r-apireq.vercel.app/api/settings/linux
+https://r-apireq.vercel.app/api/settings/mac
+https://r-apireq.vercel.app/api/settings/windows
 https://ralph-schinagl.com/Photo.scr
 https://rareevo-mvp-core.vercel.app/api/settings/linux
 https://rareevo-mvp-core.vercel.app/api/settings/mac
@@ -37036,6 +37080,7 @@ https://t-trustresnew.com/ae8ouxb9gx/b4e6bb8214c7c694
 https://t-trustresnew.com/ae8ouxb9gx/eb5cf1b4269e79fe
 https://t-trustresnew.com/click/c383432b65b43a08
 https://t-trustresnew.com/p?t=005e593155ba
+https://t.me/unkppapeppappe
 https://t9.systha.top//gooll/gooll.html
 https://tabidzuwek.com/ldl01/viewtopic.php
 https://tabidzuwek.ru/ldl01/index.php
@@ -37193,6 +37238,7 @@ https://vmi3806173.contaboserver.net/SANTA2027/SANTA2026Marse/SANTA2025/pasos/pr
 https://voovvv.cc/
 https://vorplendravexis-qelzunolathorium-bramquendralis-xavmorenth.pages.dev/
 https://voxuv.com/ynw.mp3
+https://vpnlocal.app/apk
 https://vps-cb440cc7.vps.ovh.us/215bbb73b140060d42d5a7de153b3835bbef0d79b1dee823c0ab77528eb5fa9e.bin
 https://vstcl.com/ppa/secured_stub.ps1
 https://vuzqeni-mpt-farmelo-p7d8ka92.pages.dev/appeals/submit-appeal-form/return/
@@ -37518,6 +37564,7 @@ https://www.dropbox.com/scl/fi/14i2o6276uk6pbx52tqr7/Rar.exe?rlkey=amq68iuwhxkfh
 https://www.dropbox.com/scl/fi/19snw01cr4hhpkaq9fwzl/3260b74ce6?rlkey=zu5xtqe3l5mbc9uyrwf4zuddo&st=2jp2xazt&dl=1
 https://www.dropbox.com/scl/fi/1j4yax2nmovpif69xfmqc/MivoraCraftSMP-Mods-forge-forge.jar?rlkey=taqqb3e1yk065y3upliw6uoo2&st=lo19bl1b&dl=1
 https://www.dropbox.com/scl/fi/1twozi241r84m6b609mui/fc87f6c07b?rlkey=32sxoo8nj9tood5g93fdpnksr&st=sw6lby8c&dl=1
+https://www.dropbox.com/scl/fi/2dj828080k29a74bow3tn/Cute-Craft-1.21.11.mrpack?rlkey=gsrcmmiir2snz04tx0x77y1ds&st=41slrdmg&dl=1
 https://www.dropbox.com/scl/fi/2en8bxui1p3yl5v34k9yd/7ca88a0407?rlkey=oiy2930iinpnmq3uprw9034xu&st=pi72pvrx&dl=1
 https://www.dropbox.com/scl/fi/2otgs26inywkd2rjws2kp/Ashenova_Setup.zip?rlkey=kntd0jiym8rujn4fw6s43innm&st=sxd2f0kk&dl=1
 https://www.dropbox.com/scl/fi/37xqqfdjbylc962d9sxzj/Glacier.zip?rlkey=csoza5kn0unbo84og416q1q2j&st=lop2qk19&dl=1
@@ -37570,6 +37617,7 @@ https://www.dropbox.com/scl/fi/mze8n5px3hm9erwor3c9m/Woofield.deb?rlkey=lddgbrbc
 https://www.dropbox.com/scl/fi/n32ude19kt5s26is4mf7u/1f76a47b76?rlkey=uzdypti3nfqc4mnlsjowjj5k7&st=d9l7e34n&dl=1
 https://www.dropbox.com/scl/fi/nt2jxzdiy9zyt1nog6tkw/953fe8a0a7?rlkey=aaf0c8obf9g5preo8e0mqb36m&st=rqve7qrn&dl=1
 https://www.dropbox.com/scl/fi/ordvcf6sxetwtne0zaffk/Watch2Party-Setup.exe?rlkey=linqro3vxzwp4i76d0shyiwtj&st=8hj2hcao&dl=1
+https://www.dropbox.com/scl/fi/osww9ppx6t8gc2e6g869c/Cutecraft-Launcher.exe?rlkey=sifcycs9t7huxbz8kc4x4x1tj&st=26owyvw0&dl=1
 https://www.dropbox.com/scl/fi/pn4845zzaum408moi53zq/c6b117c669?rlkey=g33l57dxiizn38ioi86so3l8z&st=71m9aeb5&dl=1
 https://www.dropbox.com/scl/fi/pncx2hy1hu4m7bq9f64dn/9cf612f873?rlkey=bv294n02gg82nwymqpapapuo3&st=wvoljpjq&dl=1
 https://www.dropbox.com/scl/fi/puqnuyp7r7zo4zt6xklwc/Blight.exe?rlkey=5ah67lya9tslxe7sorwzjggw1&st=eabk21cy&dl=1
