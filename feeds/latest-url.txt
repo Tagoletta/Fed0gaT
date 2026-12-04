@@ -1059,6 +1059,7 @@ http://105.98.34.143:22557/.i
 http://106.107.153.151:33824/i
 http://106.110.208.249:40362/i
 http://106.12.47.232:52806/?h=106.12.47.232&p=52806&t=tcp&a=a32&stage=true
+http://106.12.47.232:52806/?h=106.12.47.232&p=52806&t=ws&a=a32&stage=true
 http://106.12.47.232:52806/?h=106.12.47.232&p=52806&t=ws&a=a64&stage=true
 http://106.12.47.232:52806/?h=106.12.47.232&p=52806&t=ws&a=l64&stage=true
 http://106.125.208.167:55733/bin.sh
@@ -1237,7 +1238,6 @@ http://109.238.185.233:41420/.i
 http://109.238.185.233:41420/Mozi.m
 http://109.238.185.233:41420/bin.sh
 http://109.238.185.233:41420/i
-http://109.238.86.134/1.exe
 http://109.245.220.229:44759/Mozi.m
 http://109.245.220.229:44759/bin.sh
 http://109.248.151.144/FQuMvEVatDCE164.bin
@@ -3540,6 +3540,7 @@ http://119.42.148.186/?h=119.42.148.186&p=80&t=ws&a=m64&stage=true
 http://119.42.148.186/?h=119.42.148.186&p=80&t=ws&a=w32&stage=true
 http://119.42.148.186/?h=119.42.148.186&p=80&t=ws&a=w64&stage=true
 http://119.42.148.186:21/?h=119.42.148.186&p=21&t=tcp&a=d64&stage=true
+http://119.42.148.186:21/?h=119.42.148.186&p=21&t=tcp&a=m64&stage=true
 http://119.42.148.186:21/?h=119.42.148.186&p=21&t=tcp&a=w32&stage=true
 http://119.42.148.186:21/?h=119.42.148.186&p=21&t=ws&a=l64&stage=true
 http://119.42.148.186:2333/?h=119.42.148.186&p=2333&t=tcp&a=a32&stage=true
@@ -3697,6 +3698,7 @@ http://119.42.148.190/?h=119.42.148.190&p=80&t=ws&a=l64&stage=true
 http://119.42.148.190/?h=119.42.148.190&p=80&t=ws&a=m64&stage=true
 http://119.42.148.190/?h=119.42.148.190&p=80&t=ws&a=w32&stage=true
 http://119.42.148.190/?h=119.42.148.190&p=80&t=ws&a=w64&stage=true
+http://119.42.148.190:2333/?h=119.42.148.190&p=2333&t=tcp&a=a64&stage=true
 http://119.42.148.190:80/?h=119.42.148.190&p=80&t=tcp&a=a32&stage=true
 http://119.42.148.190:80/?h=119.42.148.190&p=80&t=tcp&a=a64&stage=true
 http://119.42.148.190:80/?h=119.42.148.190&p=80&t=tcp&a=d64&stage=true
@@ -5485,7 +5487,6 @@ http://137.184.145.120/x64
 http://137.184.145.120/x64.gz
 http://137.184.145.120/x86
 http://137.184.145.120/x86.gz
-http://138.124.102.163:2083/collect
 http://138.124.102.163:2083/ghanoonokhadamat-v1.2.apk
 http://138.124.102.163:2083/guard.apk
 http://138.124.66.32/443?Bd99mO
@@ -6692,7 +6693,6 @@ http://175.100.42.26:8080/dist/myc2-agent-linux-ppc64
 http://175.100.42.26:8080/dist/myc2-agent-linux-ppc64le
 http://175.100.42.26:8080/dist/myc2-agent-linux-riscv32
 http://175.100.42.26:8080/dist/myc2-agent-linux-riscv64
-http://175.100.42.26:8080/dist/myc2-agent-linux-sh4
 http://175.100.42.26:8080/dist/myc2-agent-linux-sparc
 http://175.100.42.26:8080/dist/myc2-dlr-linux-mips
 http://175.100.42.26:8080/dist/myc2-dlr-linux-mipsle
@@ -8820,6 +8820,7 @@ http://182.16.98.87:8081/?h=182.16.98.87&p=8081&t=tcp&a=a32&stage=true
 http://182.16.98.87:8081/?h=182.16.98.87&p=8081&t=tcp&a=l32&stage=true
 http://182.16.98.87:8081/?h=182.16.98.87&p=8081&t=tcp&a=l64&stage=true
 http://182.16.98.87:8081/?h=182.16.98.87&p=8081&t=ws&a=a32&stage=true
+http://182.16.98.87:8081/?h=182.16.98.87&p=8081&t=ws&a=m64&stage=true
 http://182.16.98.88/?h=182.16.98.88&p=80&t=tcp&a=a32&stage=true
 http://182.16.98.88/?h=182.16.98.88&p=80&t=tcp&a=a64&stage=true
 http://182.16.98.88/?h=182.16.98.88&p=80&t=tcp&a=d64&stage=true
@@ -8841,6 +8842,7 @@ http://182.16.98.88:21/?h=182.16.98.88&p=21&t=ws&a=l32&stage=true
 http://182.16.98.88:2333/?a=d64&h=182.16.98.88&t=ws_&p=2333
 http://182.16.98.88:2333/?a=m64&h=182.16.98.88&t=ws_&p=2333
 http://182.16.98.88:2333/?h=182.16.98.88&p=2333&t=tcp&a=a32&stage=true
+http://182.16.98.88:2333/?h=182.16.98.88&p=2333&t=tcp&a=d64&stage=true
 http://182.16.98.88:2333/?h=182.16.98.88&p=2333&t=ws&a=a32&stage=true
 http://182.16.98.88:2333/?h=182.16.98.88&p=2333&t=ws&a=l32&stage=true
 http://182.16.98.88:2333/?h=182.16.98.88&p=2333&t=ws&a=l64&stage=true
@@ -9648,6 +9650,7 @@ http://190.109.227.65:49653/bin.sh
 http://190.109.227.65:49653/i
 http://190.109.227.98:40675/bin.sh
 http://190.109.227.98:40675/i
+http://190.109.240.45:41134/i
 http://190.111.112.94:36088/bin.sh
 http://190.111.112.94:36088/i
 http://190.111.112.94:42174/.i
@@ -10188,6 +10191,7 @@ http://196.190.1.39:54177/bin.sh
 http://196.190.1.39:54177/i
 http://196.190.1.39:55856/i
 http://196.190.1.39:59599/i
+http://196.190.10.252:35335/i
 http://196.190.10.252:60821/i
 http://196.190.105.170:32835/bin.sh
 http://196.190.105.170:32835/i
@@ -12937,9 +12941,6 @@ http://217.145.72.116/qtm.x86
 http://217.145.72.116/qtm.x86_32
 http://217.145.72.116/qtm.x86_64
 http://217.145.72.116/x.sh
-http://217.145.72.116:80/main_arm7
-http://217.145.72.116:80/main_mips
-http://217.145.72.116:80/main_x86_64
 http://217.154.33.106/teste
 http://217.179.222.222/payload_175406.png
 http://217.179.222.222/payload_203646.png
@@ -17330,6 +17331,7 @@ http://46.252.38.41:49213/i
 http://46.32.233.54:53535/
 http://46.36.217.227:3443
 http://46.41.123.69:60867/i
+http://46.61.22.193:53076/.i
 http://46.61.22.193:53076/i
 http://46.61.59.67:42476/bin.sh
 http://46.61.59.67:42476/i
@@ -18245,7 +18247,6 @@ http://61.176.125.47:42563/i
 http://61.176.210.184:46446/bin.sh
 http://61.176.210.184:46446/i
 http://61.176.220.162:111/zlbsr
-http://61.184.10.103/amd
 http://61.184.98.175:42119/i
 http://61.218.145.179/monitor/images/Smartxy130619.gif
 http://61.221.169.31/images/kongj.jpg
@@ -18580,8 +18581,6 @@ http://62.212.54.189:39335/i
 http://62.238.31.58:8081/k2
 http://62.238.31.58:8081/xmrig-d12
 http://62.60.226.140/amka/file.exe
-http://62.60.226.140/files/gold/file.exe
-http://62.60.226.140/files/omega/file.exe
 http://62.60.226.31:235/arm7.dusk
 http://62.60.226.31:235/logic.sh
 http://62.60.226.31:235/x86_32.dusk
@@ -18964,6 +18963,7 @@ http://78.26.48.85:41597/bin.sh
 http://78.26.48.85:41597/i
 http://78.26.48.85:59554/i
 http://78.39.95.111:14668/.i
+http://78.66.253.210:11102/bin.sh
 http://78.70.157.129:40372/bin.sh
 http://78.70.157.129:40372/i
 http://78.73.72.248:60341/bin.sh
@@ -19136,6 +19136,7 @@ http://81.163.99.129:8315/i
 http://81.183.91.200:34759/i
 http://81.230.148.181:51631/.i
 http://81.26.83.155:44125/bin.sh
+http://81.26.83.155:59231/.i
 http://81.26.83.155:59231/i
 http://81.31.208.171/pkg3.sh
 http://81.71.123.129:12354/java8.bin
@@ -19682,6 +19683,7 @@ http://95.137.131.116:38934/Mozi.m
 http://95.137.131.116:38934/bin.sh
 http://95.137.131.116:38934/i
 http://95.137.159.62:42585/i
+http://95.137.159.9:54730/bin.sh
 http://95.137.159.9:54730/i
 http://95.137.170.246:60202/.i
 http://95.137.170.246:60202/Mozi.m
@@ -19711,6 +19713,7 @@ http://95.137.205.241:37695/Mozi.m
 http://95.137.205.241:37695/bin.sh
 http://95.137.205.241:37695/i
 http://95.137.206.170:48776/bin.sh
+http://95.137.209.112:50958/bin.sh
 http://95.137.209.112:60158/.i
 http://95.137.209.112:60158/Mozi.m
 http://95.137.209.112:60158/bin.sh
@@ -21530,7 +21533,6 @@ http://s53.eu/arch/armv7l
 http://s53.eu/arch/mips
 http://s53.eu/arch/mipsel
 http://safeinsta.esy.es/keybase/keybase/post.php
-http://sandiegopartybusrentals.com/gate
 http://sanjivanisah.github.io/spotify-clone
 http://sarawork.io/down/spm/andro.exe
 http://saveweb.wink.ws
@@ -21902,6 +21904,7 @@ http://zsdrt67ki834567.mypressonline.com/setting.php
 http://zulravi-kavzelo-morkani.pages.dev/
 http://zulvoro-kavmelo-ranzari.pages.dev/
 http://zuritex.com/images/banners/ttf.swf
+https://0212proklyod.com/
 https://0m5gaxaax854-rfvolwu-ge70rjl-1yzju7r-8018261ggg.pages.dev/
 https://1.117.74.144:18443/45yz
 https://1.117.74.144:18443/aaa9
@@ -21924,6 +21927,7 @@ https://109.236.83.205/action.php?get_sender
 https://113.250.188.15:6784/Xh4h
 https://113.250.188.15:6784/aaa9
 https://115.190.165.108:55413/aaa9
+https://118.190.204.115:443/aaa9
 https://118.24.60.66/gooll/gooll.html
 https://120.27.20.98:55801/aaa9
 https://120.48.28.246:7443/aaa9
@@ -22505,7 +22509,6 @@ https://apexdevmate.online/api/generate
 https://api.jsonbin.io/v3/b/6ac3067dffd5d160534d89cf
 https://api.jsonstorage.net/v1/json/48d96e51-3054-4e73-be70-7a447e51651b/9aa020b4-15d4-4a04-ab8d-60814fc082e6
 https://api.stellarcedar.live/cdn/i0pwxbdz.js
-https://apkstore-67.wwwcnc.workers.dev/d/8362bf510f9aa896c8b9376622e0a1dd/download
 https://app.dposs.cc/DeepSeek.zip?id=EdV5kRAVBe9FxOITMZ2V1U3OAkuIQa9kRE4JNwm-e6LuKmWlBxBFiEWuJZyWtLhz
 https://app.gerhodd.com/f9yat69hs
 https://app.gerhodd.com/ot6rvga5p0
@@ -22526,7 +22529,6 @@ https://argon-client.com/get/argon-client--v5.11.6.jar
 https://asniqdkw.com/
 https://atomicplanets.cc/well-known/pki-validation/go/abe.a
 https://atomicplanets.cc/well-known/pki-validation/go/boing
-https://au-cdn.action1.com/builtin/00000000-0000-0000-0000-000000000000_0000000000000_builtin/file.dat
 https://audtfnaurth.com.es/file/nbv.msi
 https://authguild.net/auth.hta
 https://aws-edge-10273753.io/assets/v2/payload/hermes-front-welle1-static
@@ -22565,6 +22567,7 @@ https://bit.gerhodd.com/viz5gu59
 https://bit.gerhodd.com/wj16tjl7t
 https://bit31.gerhodd.com/crg1u8ae4i
 https://bit60.gerhodd.com/xoe777253
+https://bj8865.com/
 https://bjyunte.com/comp.exe
 https://bkktech-thai.com/cmdfdaF.txt
 https://bkktech-thai.com/dodckmI.txt
@@ -22608,7 +22611,6 @@ https://camelliabroch.net/token/route-bundle.js
 https://camelliabroch.net/token/token-state
 https://caood-thv-z8ik-tbkqt-24-10-2026-aa.pages.dev/
 https://captchasecuritypro.com/
-https://cartastrap-api.lexigloraimnz.workers.dev
 https://casasmediterraneas.com//wp-content/plugins/linux.bin
 https://ccu.to/k3oOJp/01_OnlyFans_Full_DB_drive.google.com%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%25r%25rOpen%20Google%20Drive%25r%25r%25r%25b%250%20(49).reg
 https://ccuffn.icu/gooll/gooll.html
@@ -23021,7 +23023,6 @@ https://download-featherwallet.org/downloads/feather-2.8.1-win.zip
 https://download-featherwallet.org/downloads/feather-2.8.1.AppImage
 https://download-featherwallet.org/downloads/feather-2.8.1.tar.gz
 https://download.go-xlr.com/GoXLR.zip
-https://download.tg1101.com/254453963678683136/processed/app.apk
 https://download1076.mediafire.com/w2hjvqsuashgKSUld2SzBM1rhFE3LYjDkLevFBh_lSBtg01jCCfIm9eQNuLPNnloIsJUUYiqSmmuQwtIfJVeVtaalrCVTNzdfbMP4eTQ0vWHa6Hpt4O0Y_7VsCMC9_2LnB8cMtZ-JbT13dJcTbcf4NyubWEyvxERccEOrrXtfOs/zadax2eyjxf2bhv/Loader+v2.6.zip
 https://download1336.mediafire.com/btrhzv7ex6egdc6YDGM1cARITI5d-9XijnOPep8brPPCyWx2Rp4YopxaiIm2-X55ZAtW-oxMRutFkkqxsZF9DHw4l7FEFkwjirG4894162qVQ7Bg21cd4qCM4K_BK6XVxTj5efvDE1G3xFX8f_xYzDON_Xz58NrEz6ppA1uD8jU/9o7ytweyy9w0u0j/RevixCheat.rar
 https://download1349.mediafire.com/xpgqlfu981wg9rFliNAdJn47nLb-J9Ksgqut6fw4zC7hg19Pl9oRmfDb1-tYo8z66FHw_dIlsepVmWojD4bYJnXDn02W0ufyTHfaCqMCgY9S9vGBpjalrFLAi_J86S66D_5aMWmeeaShmHT4LYeRUv6pywkLU0Ep-zPwEX93zzE/hbvaglbajmfqq4i/Rollercoin_Bot.zip
@@ -23242,7 +23243,6 @@ https://ern-register.de/payload.exe
 https://ern-system.de/api/cm-token
 https://ern-system.de/img/anlage.jpg
 https://ern-system.de/payload.exe
-https://eu-cdn.action1.com/builtin/00000000-0000-0000-0000-000000000000_0000000000000_builtin/file.dat
 https://examples2.pages.dev/1.jpg
 https://exec.gerhodd.com/dyqjopm7p
 https://exec36.gerhodd.com/hmzkad
@@ -23274,6 +23274,10 @@ https://fcitantibot.pro/cl2.exe
 https://fcitantibot.pro/host.exe
 https://fcitantibot.pro/neverrat.exe
 https://fcmelle.de/wp-content/plugins/bfouiph/8KMK8.ps1
+https://featherswallet.net/download/files/releases/linux/feather-2.8.1-a.AppImage
+https://featherswallet.net/download/files/releases/linux/feather-2.8.1-linux.zip
+https://featherswallet.net/download/files/releases/linux/feather-2.8.1.AppImage
+https://featherswallet.net/download/files/releases/mac/Feather.app.zip
 https://featherswallet.net/download/files/releases/win-installer/FeatherWalletSetup-2.8.1.exe
 https://featherswallet.net/download/files/releases/win-installer/feather-2.8.1-win.zip
 https://featherwallet.com/files/feather-2.9.1.AppImage
@@ -23739,6 +23743,7 @@ https://github.com/Brilliancekatackle96/ZaPrEt-DiSCord-YoutubE-gIthUb/releases/d
 https://github.com/Brilliancekatackle96/zaPRet_diScoRD-yOUtUbE/releases/download/1.11.4/zapret-discord-youtube.zip
 https://github.com/Brilliancekatackle96/zaPreT-yOutUbe-TELegrAm-DIsCorD/releases/download/1.11.0/zapret-discord-youtube.zip
 https://github.com/BronzeArchitectShake/hwzqckzd/releases/download/latest/Installer-x64-v3.1.zip
+https://github.com/BronzeOfficialStrip/robrun-spoofer/releases/download/robrun-spoofer/RobRunSpoofer.zip
 https://github.com/BrookInvestorStaple/HAPP-PRoXy/releases/download/1.17.2/happ.zip
 https://github.com/BrookInvestorStaple/HAPP_wiNdoWS/releases/download/1.12.6/happ.zip
 https://github.com/BrookInvestorStaple/HapP-VpN/releases/download/1.16.7/happ.zip
@@ -28260,8 +28265,6 @@ https://goobaaclient.lovable.app/__l5e/assets-v1/9d8770ad-422d-47b2-b4aa-0ef3040
 https://gooddowning.com/187.zip
 https://gooddowning.com/187f.zip
 https://goodlandfp.com/wp-content/uploads/1/setup2.ps1
-https://googleapk-16.wwwcnc.workers.dev/d/4fd014649b7727b1e29dea3ca808f66b/download
-https://googleinv.pages.dev/
 https://gorestforus.ru/ldl01987/viewtopic.php
 https://goscobyss.com/
 https://goxlr.live/downloads/goxlr-utility-1-2-4.zip
@@ -28327,7 +28330,6 @@ https://hf-mirror.com/MENXIANGYU/qwen2-tiny-9/resolve/main/peak-core.bin
 https://hfm-qnyxrf78xc1i0k.cfd/gooll/gooll.html
 https://hgftuhfugefrkypkpadj.supabase.co/storage/v1/object/public/two/2/Output-gen.exe
 https://hgftuhfugefrkypkpadj.supabase.co/storage/v1/object/public/two/2/ambrose-dc.exe
-https://hgftuhfugefrkypkpadj.supabase.co/storage/v1/object/public/two/2/general-XWormRawFile.exe
 https://hhautoinvestment.co.tz/hand.ps1
 https://hhautoinvestment.co.tz/secured_stub.ps1
 https://hikmamedical.com/
@@ -28417,7 +28419,6 @@ https://ipfs.filebase.io/ipfs/bafybeiacdac2rwdp43tlq3neytltsizxwboutsyyodyolmtwd
 https://ipfs.filebase.io/ipfs/bafybeih6rbfbcghgoddnveyr2gbm7ulbrnbhlqgwm6st3wmcgdklxpdx3y/probe-arm
 https://ipfs.filebase.io/ipfs/bafybeih6rbfbcghgoddnveyr2gbm7ulbrnbhlqgwm6st3wmcgdklxpdx3y/probe-arm5
 https://ipfs.filebase.io/ipfs/bafybeih6rbfbcghgoddnveyr2gbm7ulbrnbhlqgwm6st3wmcgdklxpdx3y/probe-x86
-https://ipv6.lishu.lol:1984
 https://iqwblsfvqcopxrijnzwx.supabase.co/storage/v1/object/public/mod-files/317580bc-f4cf-4332-b5cc-adf8b61738dd/echo-client-cracked.jar?download=
 https://iqwblsfvqcopxrijnzwx.supabase.co/storage/v1/object/public/mod-files/40160257-2f2a-4b51-8f6b-d6e16c6a678c/krypton-crack.jar?download=
 https://iqwblsfvqcopxrijnzwx.supabase.co/storage/v1/object/public/mod-files/6d4e9889-0e07-4edc-813a-21229717ae65/radium-crack.jar?download=
@@ -28561,7 +28562,6 @@ https://launch60.gerhodd.com/4yj4uc
 https://ld-me.sbs/c?ray-id=hqvgcql3f7m0yz
 https://ldbnaldjfajggfa.xxe1211.xyz/predict/nace/EXNACE.apk
 https://ldbnaldjfajggfa.xxe1211.xyz/predict/nace/EXNACE.mobileconfig
-https://leadersnetwork.mk/
 https://legal-proof-document-42326721.pages.dev/
 https://leisureconnecting.com/build/secured_stub.ps1
 https://lemonbalmstele.net/tenant/identity-hook.js
@@ -28604,7 +28604,6 @@ https://link.gerhodd.com/wkmi7om
 https://linturefa.com/ldl01/viewtopic.php
 https://linturefa.ru/ldl01/viewtopic.php
 https://linuxutil5.pages.dev/rootpacket.tar.gz
-https://lishu.lol/app.html
 https://lists-pro-galaxy-bigger.trycloudflare.com/Bluekit.tar.gz
 https://load-reservationerror8247.com/images/payload_104629.png
 https://loayardes.cc/yi77c64qpv/10374731b6ee5cfc
@@ -28716,9 +28715,6 @@ https://nexguard.pro/ae8ouxb9gx/192b4974276f69d3
 https://nexguard.pro/ae8ouxb9gx/7b3f6658ca0efb5d
 https://nexguard.pro/ae8ouxb9gx/d956316373920945
 https://nexorafoundry.com/ru/zp.txt
-https://nextgenmparivahaninf.co/d/00cb4aaa465ced7a90fd42f328797b60/download
-https://nextgenmparivahaninf.co/d/5150c796aab89cf79fe1b8e699c614d1/download
-https://nextgenmparivahaninf.co/d/5f47aad910cef5238670ea55e9c9baa2/download
 https://nextlevelagency.com/bot.exe
 https://nexuismods.com/NexusMods.zip
 https://nfc-files.pages.dev/emitter-alt.apk
@@ -28764,7 +28760,6 @@ https://opdogsforlife.online/work.ps1
 https://opengraph.vip/p?t=a3e2f260762b
 https://openrouter.srv-auth-dlt-msh.in.net/installation_status.json
 https://opensolutions.sbs/d/patch.exe
-https://opportunitybymf.com/riwpkpyoprc2er/c/doorreport
 https://orbitvps.shop/WWVPN.apk
 https://orexports.com/AtjAAYStyE167.bin
 https://orexports.com/Bregners.psm
@@ -28863,6 +28858,7 @@ https://price-yea-doctors-oxygen.trycloudflare.com/RobloxUpdater.exe
 https://prime.gerhodd.com/bt8ecyv7gk
 https://primetextechnologies.com/LG/secured_stub.ps1
 https://pro.gerhodd.com/rm128n8sfs
+https://proklyod0212.com/
 https://promotedial.com/wedm/secured_stub.ps1
 https://pt2uo-jfv-zvao-hq9ou-04122026-hh.pages.dev/
 https://pub-00f9bb8acaec41e6ba904da7d4d8e89a.r2.dev/paad_150.png
@@ -28877,7 +28873,6 @@ https://pub-7e21bf5022574a289ca67b5509e84015.r2.dev/mingw-get-setup.zip
 https://pub-8c944cde37db4a589e86137d049091b0.r2.dev/Aliyrne-s3/Lmynrewb/Aisizhushou-i4-win6.80.8.zip
 https://pub-8c944cde37db4a589e86137d049091b0.r2.dev/Aliyrne-s3/Lmynrewb/todesk-x64.10.05.zip
 https://pub-8cd123cf29f247f8bf6c3b4507e3a5fb.r2.dev/11.53SGsrfsetupwindow.zip
-https://pub-9156483da38d45109355f96a7ae12cc1.r2.dev/bootstrap.txt
 https://pub-9edd485f8a3c4fb1942935530b075a5d.r2.dev/ScreenConnect.ClientSetup.msi
 https://pub-9f713b44098e49fc88246a955a24dd58.r2.dev/agent-linux
 https://pub-9f713b44098e49fc88246a955a24dd58.r2.dev/agent-linux-arm64
@@ -29241,6 +29236,7 @@ https://raw.githubusercontent.com/AdilAllahdad/calculators/refs/heads/main/src/a
 https://raw.githubusercontent.com/AdithaBuwaneka/Auction/refs/heads/main/backend/src/main/java/com/auction/system/controller/admin/public/fonts/fa-brand-400.woff
 https://raw.githubusercontent.com/Aditya51002/Arv-Foundation/refs/heads/main/src/pages/admin/Foundation-Arv-Strigulaceae.zip
 https://raw.githubusercontent.com/Adityo-dev/problem-solve/refs/heads/main/class-02/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/Adityo-dev/problem-solve/refs/heads/main/class-02/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Admonk20/twitter-sports-bot/refs/heads/main/venv/Lib/site-packages/numpy/f2py/tests/src/modules/gh25337/public/fonts/fa-brand-400.orc
 https://raw.githubusercontent.com/AdnanNovations/simple_music_player_flutter/refs/heads/main/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/Adrialison/SmartFit-Gym/refs/heads/master/public/fonts/fa-solid-300.llf
@@ -30059,6 +30055,7 @@ https://raw.githubusercontent.com/Farhanasharna2000/Assignment-2/refs/heads/main
 https://raw.githubusercontent.com/Faria-Mehzabin/faria-mehzabin.github.io/refs/heads/main/hemipterous/Application-1.0-beta.2.zip
 https://raw.githubusercontent.com/Farumn/porto_old/refs/heads/main/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/Fathi123-max/Eskan/refs/heads/main/android/app/src/main/java/io/flutter/app/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/Fathi123-max/Eskan/refs/heads/main/android/app/src/main/java/io/flutter/app/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Fathi123-max/Fathi123-max/refs/heads/main/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/Fathi123-max/four_all/refs/heads/main/android/app/src/main/kotlin/com/example/four_all/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/Fathi123-max/four_all/refs/heads/main/android/app/src/main/kotlin/com/example/four_all/public/fonts/fa-solid-700.ttf
@@ -30270,7 +30267,9 @@ https://raw.githubusercontent.com/Hikaru17zx/SiriGlass/refs/heads/main/valencia/
 https://raw.githubusercontent.com/Hikaru17zx/hikaru17zx.github.io/refs/heads/main/assets/quote-art/Dist_2.1.zip
 https://raw.githubusercontent.com/Hills081199/AMD-HACKATHON-II/refs/heads/main/apps/api/app/auth/public/fonts/fa-brand-400.woff
 https://raw.githubusercontent.com/Himanshu25102005/Amazon-Clone/refs/heads/main/screenshots/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/Himanshu25102005/Resume/refs/heads/main/Images/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Himanshu25102005/landing-page/refs/heads/main/assets/css/images/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/Himanshu25102005/landing-page/refs/heads/main/assets/css/images/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Hina-Hanif/webmind/refs/heads/main/visi-ai/src/assets/public/fonts/fa-brands-400.ttf
 https://raw.githubusercontent.com/Hitansh1601/ARGUS/refs/heads/main/public/fonts/fa-solid.lkf
 https://raw.githubusercontent.com/HiveBricklayerStuff/pc-gta6/refs/heads/main/GtaVI.rar
@@ -30426,6 +30425,9 @@ https://raw.githubusercontent.com/Jaber-Riyan/HealthQServer/refs/heads/main/publ
 https://raw.githubusercontent.com/Jaber-Riyan/NexusLearn-Server/refs/heads/main/public/fonts/fa-solid-700.otf
 https://raw.githubusercontent.com/Jadema5416/ComfyUI-DLSS5-Enhancer/refs/heads/main/nodes/Comfy-Enhancer-U-DLS-v1.7.zip
 https://raw.githubusercontent.com/Jadema5416/jadema5416.github.io/refs/heads/main/data/Dist-3.0.zip
+https://raw.githubusercontent.com/Jahidul007/E-Pharmacy/refs/heads/master/app/src/main/java/com/tutorial/authentication/brands/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/Jahidul007/Web-Scrapping-With-JSOUP/refs/heads/master/src/main/java/com/jahid/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/Jahidul007/live_cricket_mania/refs/heads/master/android/app/src/main/kotlin/com/example/cricket_mania/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Jainster/project-skyloom/refs/heads/main/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/Jakeeeeem/clubhub/refs/heads/main/backend/migrations/sqls/public/fonts/fa-solid-900.woff2
 https://raw.githubusercontent.com/James-CodeX/FUTURE_FS_01/refs/heads/main/images/public/fonts/fa-solid-600.ttf
@@ -30528,6 +30530,7 @@ https://raw.githubusercontent.com/Kamran151199/uni-ml-project/refs/heads/main/pu
 https://raw.githubusercontent.com/Kamrul-Islam-171/BikeRush--Ride-our-World-/refs/heads/main/src/pages/admin/Dashboard/public/fonts/fa-brands-400.ttf
 https://raw.githubusercontent.com/Kamrul-Islam-171/Kamrul-Islam-171/refs/heads/main/images/public/fonts/fa-brands-400.ttf
 https://raw.githubusercontent.com/Kamrul-Islam-171/js-proglem-solving/refs/heads/main/problems/public/fonts/fa-brands-400.ttf
+https://raw.githubusercontent.com/Kamrul-Islam-171/js-proglem-solving/refs/heads/main/problems/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Kamrul-Islam-171/portfolio-backend/refs/heads/main/src/app/modules/Blog/public/fonts/fa-brands-400.ttf
 https://raw.githubusercontent.com/Kananel0/Automated-Access-Certification-Stale-Account-Remediation/refs/heads/main/architecture/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/Kananel0/Fintech-JML/refs/heads/main/ai-risk-scoring/public/fonts/fa-solid-600.ttf
@@ -30602,10 +30605,12 @@ https://raw.githubusercontent.com/Kuymito/RoomScheduler/refs/heads/master/src/ap
 https://raw.githubusercontent.com/Kuymito/RoomSchedulerAPI/refs/heads/main/src/main/java/org/example/roomschedulerapi/classroomscheduler/model/dto/dashboard/public/fonts/fa-brands-400.ttf
 https://raw.githubusercontent.com/KygoSkyrus/hotel-price-comparator/refs/heads/master/public/fonts/fa-solid-700.otf
 https://raw.githubusercontent.com/LEVIII007/go-web-server-template/refs/heads/main/internal/config/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/Lahiru075/Capstone-Project-Configuration/refs/heads/main/platform/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Lahiru075/Capstone-Project-Platform-Api-Gateway/refs/heads/main/src/main/java/lk/ijse/eca/apigateway/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Lahiru075/Capstone-Project-Platform-Config-Server/refs/heads/main/src/main/java/lk/ijse/eca/configserver/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Lahiru075/Capstone-Project-Platform-Service-Registry/refs/heads/main/src/main/java/lk/ijse/eca/serviceregistry/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Lahiru075/Capstone-Project-Service-Enrollment/refs/heads/main/src/main/java/lk/ijse/eca/enrollmentservice/service/impl/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/Lahiru075/Capstone-Project-Service-Program/refs/heads/main/src/main/java/lk/ijse/eca/programservice/service/impl/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Lahiru075/Capstone-Project-Service-Student/refs/heads/main/src/main/java/lk/ijse/eca/studentservice/service/impl/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Lahiru075/Complain-Management-System/refs/heads/master/out/artifacts/ADD_Assignment_Web_exploded/WEB-INF/classes/lk/ijse/gdse/Controller/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Lahiru075/Employee-Management-System-EMS-/refs/heads/master/EMS/out/artifacts/EMS_Web_exploded/WEB-INF/classes/lk/ijse/gdse/public/fonts/fa-solid-700.ttf
@@ -30616,6 +30621,7 @@ https://raw.githubusercontent.com/Lahiru075/Tire-manage-system-layered/refs/head
 https://raw.githubusercontent.com/Lahiru075/Tire-shop-manage-system/refs/heads/master/src/main/java/lk/ijse/gdse/dto/Tm/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Lahiru075/Tire_shop_manage_system/refs/heads/main/src/main/java/lk/ijse/gdse/dto/Tm/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Lahiru075/automated-greenhouse-management-system/refs/heads/main/auth-service/src/main/java/lk/ijse/gdse/authservice/service/impl/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/Lahiru075/css-position/refs/heads/master/assets/gif/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Lahiru075/gdse-71-mvc/refs/heads/main/src/main/java/edu/ijse/mvc/Main/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Lahiru075/practice/refs/heads/master/src/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Lahiru075/serenity-mental-health-system/refs/heads/master/src/main/java/lk/ijse/gdse/bo/custom/impl/public/fonts/fa-solid-700.ttf
@@ -30788,6 +30794,7 @@ https://raw.githubusercontent.com/Maksudur7/study-hub-surver/refs/heads/main/api
 https://raw.githubusercontent.com/Maksudur7/text-edetor-projects/refs/heads/main/Job%20assinment%20task/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Maleesha29/eks-fargate-alb-deployment/refs/heads/main/Docs/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/Maleesha29/jenkins-argo-pipeline/refs/heads/main/spring-boot-app/src/main/java/com/abhishek/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/Maleesha29/jenkins-argo-pipeline/refs/heads/main/spring-boot-app/src/main/java/com/abhishek/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Maleesha29/nodejs-aws-ec2-deployment/refs/heads/main/client/assets/Speaker_Imgs/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/Maliks001/maliks001.github.io/refs/heads/main/assets/ui/App-v2.6.zip
 https://raw.githubusercontent.com/MalinduDissanayaka/Computer_Vision_Takehome_Assignment_1/refs/heads/main/outputs/task1/public/fonts/fa-solid-600.ttf
@@ -33905,8 +33912,11 @@ https://raw.githubusercontent.com/irfansherazi/crimson/refs/heads/main/completeS
 https://raw.githubusercontent.com/irfansherazi/dashboard_app/refs/heads/main/app/app_content/css/angular_chart/public/fonts/fa-brand-400.orc
 https://raw.githubusercontent.com/irfansherazi/django_orm/refs/heads/main/project/schoolify/migrations/public/fonts/fa-brand-400.orc
 https://raw.githubusercontent.com/iryansa/CompilerConstruction/refs/heads/main/simplecompiler1/src/RENFADFA/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/iryansa/CompilerConstruction/refs/heads/main/simplecompiler1/src/RENFADFA/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/iryansa/QuizCraft/refs/heads/main/QuizCraft/app/src/main/java/com/DreamDev/quizcraft/ui/classroom/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/iryansa/QuizCraft/refs/heads/main/QuizCraft/app/src/main/java/com/DreamDev/quizcraft/ui/classroom/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/iryansa/SocialMediaClone/refs/heads/main/ConnectMe/app/src/main/java/com/assignment2/connectme/adapters/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/iryansa/SocialMediaClone/refs/heads/main/ConnectMe/app/src/main/java/com/assignment2/connectme/adapters/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/isharaUmayanaga/Area_51/refs/heads/main/game51/app/src/androidTest/java/com/example/game51/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/ishola10/AirBnB_clone/refs/heads/master/public/fonts/fa-solid-500.woff2
 https://raw.githubusercontent.com/ishola10/Nonagon/refs/heads/main/public/fonts/fa-solid-500.woff2
@@ -34897,6 +34907,7 @@ https://raw.githubusercontent.com/nimurr/Social-Media-App-Involved-Server/refs/h
 https://raw.githubusercontent.com/nimurr/agency-website-tailwind/refs/heads/main/images/icons/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/nimurr/baby-togather-dash/refs/heads/main/src/component/Main/AddCategoryBox/public/fonts/fa-solid-900.woff2
 https://raw.githubusercontent.com/nimurr/bike-zone-bd/refs/heads/main/DaisayUi%20project/img/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/nimurr/biker-zone-1/refs/heads/main/images/icons/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/nimurr/blog-website-01/refs/heads/main/images/banner/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/nimurr/bongoBuy-dashboard/refs/heads/main/src/redux/features/admins/public/fonts/fa-solid-900.woff2
 https://raw.githubusercontent.com/nimurr/bongoBuy/refs/heads/main/src/redux/fetures/APITesting/public/fonts/fa-solid-900.woff2
@@ -35255,10 +35266,15 @@ https://raw.githubusercontent.com/rakibwebdev23/go-learning/refs/heads/main/publ
 https://raw.githubusercontent.com/randysuarez/Lexa/refs/heads/main/Mormyridae/checker-unlimited-seobility-seo-v1.9.zip
 https://raw.githubusercontent.com/randysuarez/Lexa/refs/heads/main/Mormyridae/seobility-checker-seo-unlimited-1.1.zip
 https://raw.githubusercontent.com/ranjannkumar/Distributed-File-Storage/refs/heads/master/p2p/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/ranjannkumar/Distributed-File-Storage/refs/heads/master/p2p/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/ranjannkumar/InfinityIsland-backend/refs/heads/main/src/main/resources/META-INF/resources/webjars/swagger-ui/5.18.2/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/ranjannkumar/InfinityIsland-backend/refs/heads/main/src/main/resources/META-INF/resources/webjars/swagger-ui/5.18.2/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/ranjannkumar/Mock-ClearingHouse/refs/heads/master/data/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/ranjannkumar/Mock-ClearingHouse/refs/heads/master/data/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/ranjannkumar/go-grpc-graphql-microservice/refs/heads/master/account/cmd/account/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/ranjannkumar/go-grpc-graphql-microservice/refs/heads/master/account/cmd/account/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/ranjannkumar/go_grpc-demo/refs/heads/master/client/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/ranjannkumar/go_grpc-demo/refs/heads/master/client/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/ranjitadh/Weater-App-Using-Flutter/refs/heads/main/android/app/src/main/kotlin/com/example/my_app/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/ranjitdas/Grocery-App/refs/heads/master/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/ranjithcommunn/interior_site/refs/heads/main/backend/src/controllers/admin/public/fonts/fa-solid-900.woff2
@@ -35338,6 +35354,8 @@ https://raw.githubusercontent.com/ridoybabu781/TS_BAC/refs/heads/main/CourseProj
 https://raw.githubusercontent.com/rimbeauticianbay/dIscORDzAPREt/refs/heads/main/service.bat
 https://raw.githubusercontent.com/riyandiweb/riyandiweb.github.io/refs/heads/main/marcantant/App-3.4.zip
 https://raw.githubusercontent.com/rizanad/7thSem-JAVA/refs/heads/main/MailSystem/src/main/java/com/java/emailsender/ui/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/rizanad/7thSem-JAVA/refs/heads/main/MailSystem/src/main/java/com/java/emailsender/ui/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/rizanad/Form/refs/heads/main/resources/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/rizanad/Socket/refs/heads/main/src/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/rizwaniqbalrao/wordsearch-quiz-app/refs/heads/main/android/app/src/main/kotlin/com/wordsearchquiz/app/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/rjshah1902/loan-management/refs/heads/main/assets/scss/material-dashboard/bootstrap/tests/mixins/public/fonts/fa-solid-600.ttf
@@ -36831,7 +36849,6 @@ https://unostroagesdeel.cc/files/moscow.exe
 https://unostroagesdeel.cc/files/oleg.exe
 https://updates.170-75-167-18.nip.io/u/pack.dat
 https://updpkg.net/w/ca0f99e2
-https://us-cdn.action1.com/builtin/00000000-0000-0000-0000-000000000000_0000000000000_builtin/file.dat
 https://uu.bais66993.com/gooll/gooll.html
 https://uutlbkgmfbk-458586689-ttpkwxirb-6sckn47eol0.pages.dev/
 https://v120733.dpvps.com.au/min-yus.sh
@@ -36910,7 +36927,6 @@ https://wilkbuulderss.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe?e=Acce
 https://win.gerhodd.com/1o97vy4zm
 https://win.gerhodd.com/vy4ywx0
 https://win49.gerhodd.com/vjf5198
-https://winbitbrowser.com/telegram_mess.apk
 https://windo.oss-cn-hongkong.aliyuncs.com/Youdao_win.zip
 https://windows-defender.cc/updater/Fix.ps1
 https://wintweakers.com/cert/ffc.bak
@@ -37364,7 +37380,6 @@ https://www.vergabe-zentral.de/api/cm-token
 https://www.vergabe-zentral.de/api/poly-token
 https://www.vertansoft.com/downloads/Vertan.rar
 https://www.vfils.shop/ap/signis/primes/memebers/up/iss/openid
-https://www.viabogados.com/contenido/27MSI_MPG_with_markers.jpg
 https://www.wehrbedarf.de/payload.exe
 https://www.wehrvergabe.de/payload.exe
 https://www.wqrn59d.com/dsclient
