@@ -256,7 +256,6 @@ http://103.12.148.18:80/?h=103.12.148.18&p=80&t=tcp&a=a32&stage=true
 http://103.12.148.18:80/?h=103.12.148.18&p=80&t=tcp&a=a64&stage=true
 http://103.12.148.18:80/?h=103.12.148.18&p=80&t=tcp&a=d64&stage=true
 http://103.12.148.18:80/?h=103.12.148.18&p=80&t=tcp&a=l32&stage=true
-http://103.12.148.18:80/?h=103.12.148.18&p=80&t=tcp&a=l64&stage=true
 http://103.12.148.18:80/?h=103.12.148.18&p=80&t=tcp&a=m64&stage=true
 http://103.12.148.18:80/?h=103.12.148.18&p=80&t=tcp&a=w32&stage=true
 http://103.12.148.18:80/?h=103.12.148.18&p=80&t=tcp&a=w64&stage=true
@@ -824,7 +823,9 @@ http://105.184.107.208:51067/i
 http://105.184.11.212:56005/bin.sh
 http://105.184.11.212:56005/i
 http://105.184.113.178:52187/i
+http://105.184.114.199:49513/.i
 http://105.184.114.199:49513/bin.sh
+http://105.184.114.199:49513/i
 http://105.184.115.209:60235/i
 http://105.184.123.205:59663/bin.sh
 http://105.184.123.205:59663/i
@@ -1220,6 +1221,7 @@ http://109.236.44.241:34528/bin.sh
 http://109.236.44.241:34528/i
 http://109.236.44.241:45322/bin.sh
 http://109.236.44.241:45322/i
+http://109.236.44.241:56968/.i
 http://109.236.44.241:56968/i
 http://109.238.185.233:41420/.i
 http://109.238.185.233:41420/Mozi.m
@@ -2300,6 +2302,7 @@ http://115.51.109.128:49517/bin.sh
 http://115.51.109.128:49517/i
 http://115.51.111.243:34111/bin.sh
 http://115.51.111.243:34111/i
+http://115.51.124.187:49334/i
 http://115.51.184.120:35019/i
 http://115.51.19.117:42326/bin.sh
 http://115.51.19.117:42326/i
@@ -3193,7 +3196,6 @@ http://118.107.19.46:80/?h=118.107.19.46&p=80&t=tcp&a=a32&stage=true
 http://118.107.19.46:80/?h=118.107.19.46&p=80&t=tcp&a=a64&stage=true
 http://118.107.19.46:80/?h=118.107.19.46&p=80&t=tcp&a=d64&stage=true
 http://118.107.19.46:80/?h=118.107.19.46&p=80&t=tcp&a=l32&stage=true
-http://118.107.19.46:80/?h=118.107.19.46&p=80&t=tcp&a=l64&stage=true
 http://118.107.19.46:80/?h=118.107.19.46&p=80&t=tcp&a=m64&stage=true
 http://118.107.19.46:80/?h=118.107.19.46&p=80&t=tcp&a=w32&stage=true
 http://118.107.19.46:80/?h=118.107.19.46&p=80&t=tcp&a=w64&stage=true
@@ -3511,7 +3513,6 @@ http://119.42.148.186:80/?h=119.42.148.186&p=80&t=tcp&a=a32&stage=true
 http://119.42.148.186:80/?h=119.42.148.186&p=80&t=tcp&a=a64&stage=true
 http://119.42.148.186:80/?h=119.42.148.186&p=80&t=tcp&a=d64&stage=true
 http://119.42.148.186:80/?h=119.42.148.186&p=80&t=tcp&a=l32&stage=true
-http://119.42.148.186:80/?h=119.42.148.186&p=80&t=tcp&a=l64&stage=true
 http://119.42.148.186:80/?h=119.42.148.186&p=80&t=tcp&a=m64&stage=true
 http://119.42.148.186:80/?h=119.42.148.186&p=80&t=tcp&a=w32&stage=true
 http://119.42.148.186:80/?h=119.42.148.186&p=80&t=tcp&a=w64&stage=true
@@ -3566,7 +3567,6 @@ http://119.42.148.187:80/?h=119.42.148.187&p=80&t=tcp&a=a32&stage=true
 http://119.42.148.187:80/?h=119.42.148.187&p=80&t=tcp&a=a64&stage=true
 http://119.42.148.187:80/?h=119.42.148.187&p=80&t=tcp&a=d64&stage=true
 http://119.42.148.187:80/?h=119.42.148.187&p=80&t=tcp&a=l32&stage=true
-http://119.42.148.187:80/?h=119.42.148.187&p=80&t=tcp&a=l64&stage=true
 http://119.42.148.187:80/?h=119.42.148.187&p=80&t=tcp&a=m64&stage=true
 http://119.42.148.187:80/?h=119.42.148.187&p=80&t=tcp&a=w32&stage=true
 http://119.42.148.187:80/?h=119.42.148.187&p=80&t=tcp&a=w64&stage=true
@@ -3607,7 +3607,6 @@ http://119.42.148.189:80/?h=119.42.148.189&p=80&t=tcp&a=a32&stage=true
 http://119.42.148.189:80/?h=119.42.148.189&p=80&t=tcp&a=a64&stage=true
 http://119.42.148.189:80/?h=119.42.148.189&p=80&t=tcp&a=d64&stage=true
 http://119.42.148.189:80/?h=119.42.148.189&p=80&t=tcp&a=l32&stage=true
-http://119.42.148.189:80/?h=119.42.148.189&p=80&t=tcp&a=l64&stage=true
 http://119.42.148.189:80/?h=119.42.148.189&p=80&t=tcp&a=m64&stage=true
 http://119.42.148.189:80/?h=119.42.148.189&p=80&t=tcp&a=w32&stage=true
 http://119.42.148.189:80/?h=119.42.148.189&p=80&t=tcp&a=w64&stage=true
@@ -3664,7 +3663,6 @@ http://119.42.148.190:80/?h=119.42.148.190&p=80&t=tcp&a=a32&stage=true
 http://119.42.148.190:80/?h=119.42.148.190&p=80&t=tcp&a=a64&stage=true
 http://119.42.148.190:80/?h=119.42.148.190&p=80&t=tcp&a=d64&stage=true
 http://119.42.148.190:80/?h=119.42.148.190&p=80&t=tcp&a=l32&stage=true
-http://119.42.148.190:80/?h=119.42.148.190&p=80&t=tcp&a=l64&stage=true
 http://119.42.148.190:80/?h=119.42.148.190&p=80&t=tcp&a=m64&stage=true
 http://119.42.148.190:80/?h=119.42.148.190&p=80&t=tcp&a=w32&stage=true
 http://119.42.148.190:80/?h=119.42.148.190&p=80&t=tcp&a=w64&stage=true
@@ -4018,6 +4016,7 @@ http://122.136.26.206:52903/bin.sh
 http://122.136.26.206:52903/i
 http://122.156.143.62:14685/bin.sh
 http://122.156.143.62:14685/i
+http://122.156.143.62:24684/i
 http://122.201.25.95:56567/Mozi.m
 http://122.201.25.95:56567/bin.sh
 http://122.224.48.28:8000/ruvn
@@ -4553,6 +4552,7 @@ http://123.5.15.189:59054/bin.sh
 http://123.5.15.189:59054/i
 http://123.5.153.55:39609/.i
 http://123.5.153.55:39609/Mozi.m
+http://123.5.153.55:39609/bin.sh
 http://123.5.153.55:39609/i
 http://123.5.154.227:49047/.i
 http://123.5.154.227:49047/Mozi.m
@@ -5718,7 +5718,6 @@ http://142.4.38.191:80/?h=142.4.38.191&p=80&t=tcp&a=a32&stage=true
 http://142.4.38.191:80/?h=142.4.38.191&p=80&t=tcp&a=a64&stage=true
 http://142.4.38.191:80/?h=142.4.38.191&p=80&t=tcp&a=d64&stage=true
 http://142.4.38.191:80/?h=142.4.38.191&p=80&t=tcp&a=l32&stage=true
-http://142.4.38.191:80/?h=142.4.38.191&p=80&t=tcp&a=l64&stage=true
 http://142.4.38.191:80/?h=142.4.38.191&p=80&t=tcp&a=m64&stage=true
 http://142.4.38.191:80/?h=142.4.38.191&p=80&t=tcp&a=w32&stage=true
 http://142.4.38.191:80/?h=142.4.38.191&p=80&t=tcp&a=w64&stage=true
@@ -7799,6 +7798,7 @@ http://182.115.77.82:37541/i
 http://182.116.10.163:49187/i
 http://182.116.10.45:45444/bin.sh
 http://182.116.10.45:45444/i
+http://182.116.112.18:42531/.i
 http://182.116.112.18:42531/bin.sh
 http://182.116.112.18:42531/i
 http://182.116.112.97:59841/bin.sh
@@ -8030,6 +8030,8 @@ http://182.120.146.1:43044/i
 http://182.120.150.52:48138/i
 http://182.120.2.13:58087/bin.sh
 http://182.120.2.13:58087/i
+http://182.120.36.167:59313/bin.sh
+http://182.120.36.167:59313/i
 http://182.120.39.205:56802/bin.sh
 http://182.120.39.205:56802/i
 http://182.120.47.105:45386/bin.sh
@@ -8586,7 +8588,6 @@ http://182.16.98.85:80/?h=182.16.98.85&p=80&t=tcp&a=a32&stage=true
 http://182.16.98.85:80/?h=182.16.98.85&p=80&t=tcp&a=a64&stage=true
 http://182.16.98.85:80/?h=182.16.98.85&p=80&t=tcp&a=d64&stage=true
 http://182.16.98.85:80/?h=182.16.98.85&p=80&t=tcp&a=l32&stage=true
-http://182.16.98.85:80/?h=182.16.98.85&p=80&t=tcp&a=l64&stage=true
 http://182.16.98.85:80/?h=182.16.98.85&p=80&t=tcp&a=m64&stage=true
 http://182.16.98.85:80/?h=182.16.98.85&p=80&t=tcp&a=w32&stage=true
 http://182.16.98.85:80/?h=182.16.98.85&p=80&t=tcp&a=w64&stage=true
@@ -8636,7 +8637,6 @@ http://182.16.98.86:80/?h=182.16.98.86&p=80&t=tcp&a=a32&stage=true
 http://182.16.98.86:80/?h=182.16.98.86&p=80&t=tcp&a=a64&stage=true
 http://182.16.98.86:80/?h=182.16.98.86&p=80&t=tcp&a=d64&stage=true
 http://182.16.98.86:80/?h=182.16.98.86&p=80&t=tcp&a=l32&stage=true
-http://182.16.98.86:80/?h=182.16.98.86&p=80&t=tcp&a=l64&stage=true
 http://182.16.98.86:80/?h=182.16.98.86&p=80&t=tcp&a=m64&stage=true
 http://182.16.98.86:80/?h=182.16.98.86&p=80&t=tcp&a=w32&stage=true
 http://182.16.98.86:80/?h=182.16.98.86&p=80&t=tcp&a=w64&stage=true
@@ -8694,7 +8694,6 @@ http://182.16.98.87:80/?h=182.16.98.87&p=80&t=tcp&a=a32&stage=true
 http://182.16.98.87:80/?h=182.16.98.87&p=80&t=tcp&a=a64&stage=true
 http://182.16.98.87:80/?h=182.16.98.87&p=80&t=tcp&a=d64&stage=true
 http://182.16.98.87:80/?h=182.16.98.87&p=80&t=tcp&a=l32&stage=true
-http://182.16.98.87:80/?h=182.16.98.87&p=80&t=tcp&a=l64&stage=true
 http://182.16.98.87:80/?h=182.16.98.87&p=80&t=tcp&a=m64&stage=true
 http://182.16.98.87:80/?h=182.16.98.87&p=80&t=tcp&a=w32&stage=true
 http://182.16.98.87:80/?h=182.16.98.87&p=80&t=tcp&a=w64&stage=true
@@ -8757,7 +8756,6 @@ http://182.16.98.88:80/?h=182.16.98.88&p=80&t=tcp&a=a32&stage=true
 http://182.16.98.88:80/?h=182.16.98.88&p=80&t=tcp&a=a64&stage=true
 http://182.16.98.88:80/?h=182.16.98.88&p=80&t=tcp&a=d64&stage=true
 http://182.16.98.88:80/?h=182.16.98.88&p=80&t=tcp&a=l32&stage=true
-http://182.16.98.88:80/?h=182.16.98.88&p=80&t=tcp&a=l64&stage=true
 http://182.16.98.88:80/?h=182.16.98.88&p=80&t=tcp&a=m64&stage=true
 http://182.16.98.88:80/?h=182.16.98.88&p=80&t=tcp&a=w32&stage=true
 http://182.16.98.88:80/?h=182.16.98.88&p=80&t=tcp&a=w64&stage=true
@@ -8830,7 +8828,6 @@ http://182.16.98.89:80/?h=182.16.98.89&p=80&t=tcp&a=a32&stage=true
 http://182.16.98.89:80/?h=182.16.98.89&p=80&t=tcp&a=a64&stage=true
 http://182.16.98.89:80/?h=182.16.98.89&p=80&t=tcp&a=d64&stage=true
 http://182.16.98.89:80/?h=182.16.98.89&p=80&t=tcp&a=l32&stage=true
-http://182.16.98.89:80/?h=182.16.98.89&p=80&t=tcp&a=l64&stage=true
 http://182.16.98.89:80/?h=182.16.98.89&p=80&t=tcp&a=m64&stage=true
 http://182.16.98.89:80/?h=182.16.98.89&p=80&t=tcp&a=w32&stage=true
 http://182.16.98.89:80/?h=182.16.98.89&p=80&t=tcp&a=w64&stage=true
@@ -8867,7 +8864,6 @@ http://182.16.98.90:80/?h=182.16.98.90&p=80&t=tcp&a=a32&stage=true
 http://182.16.98.90:80/?h=182.16.98.90&p=80&t=tcp&a=a64&stage=true
 http://182.16.98.90:80/?h=182.16.98.90&p=80&t=tcp&a=d64&stage=true
 http://182.16.98.90:80/?h=182.16.98.90&p=80&t=tcp&a=l32&stage=true
-http://182.16.98.90:80/?h=182.16.98.90&p=80&t=tcp&a=l64&stage=true
 http://182.16.98.90:80/?h=182.16.98.90&p=80&t=tcp&a=m64&stage=true
 http://182.16.98.90:80/?h=182.16.98.90&p=80&t=tcp&a=w32&stage=true
 http://182.16.98.90:80/?h=182.16.98.90&p=80&t=tcp&a=w64&stage=true
@@ -8925,7 +8921,6 @@ http://182.16.98.91:80/?h=182.16.98.91&p=80&t=tcp&a=a32&stage=true
 http://182.16.98.91:80/?h=182.16.98.91&p=80&t=tcp&a=a64&stage=true
 http://182.16.98.91:80/?h=182.16.98.91&p=80&t=tcp&a=d64&stage=true
 http://182.16.98.91:80/?h=182.16.98.91&p=80&t=tcp&a=l32&stage=true
-http://182.16.98.91:80/?h=182.16.98.91&p=80&t=tcp&a=l64&stage=true
 http://182.16.98.91:80/?h=182.16.98.91&p=80&t=tcp&a=m64&stage=true
 http://182.16.98.91:80/?h=182.16.98.91&p=80&t=tcp&a=w32&stage=true
 http://182.16.98.91:80/?h=182.16.98.91&p=80&t=tcp&a=w64&stage=true
@@ -8980,7 +8975,6 @@ http://182.16.98.92:80/?h=182.16.98.92&p=80&t=tcp&a=a32&stage=true
 http://182.16.98.92:80/?h=182.16.98.92&p=80&t=tcp&a=a64&stage=true
 http://182.16.98.92:80/?h=182.16.98.92&p=80&t=tcp&a=d64&stage=true
 http://182.16.98.92:80/?h=182.16.98.92&p=80&t=tcp&a=l32&stage=true
-http://182.16.98.92:80/?h=182.16.98.92&p=80&t=tcp&a=l64&stage=true
 http://182.16.98.92:80/?h=182.16.98.92&p=80&t=tcp&a=m64&stage=true
 http://182.16.98.92:80/?h=182.16.98.92&p=80&t=tcp&a=w32&stage=true
 http://182.16.98.92:80/?h=182.16.98.92&p=80&t=tcp&a=w64&stage=true
@@ -9033,7 +9027,6 @@ http://182.16.98.93:80/?h=182.16.98.93&p=80&t=tcp&a=a32&stage=true
 http://182.16.98.93:80/?h=182.16.98.93&p=80&t=tcp&a=a64&stage=true
 http://182.16.98.93:80/?h=182.16.98.93&p=80&t=tcp&a=d64&stage=true
 http://182.16.98.93:80/?h=182.16.98.93&p=80&t=tcp&a=l32&stage=true
-http://182.16.98.93:80/?h=182.16.98.93&p=80&t=tcp&a=l64&stage=true
 http://182.16.98.93:80/?h=182.16.98.93&p=80&t=tcp&a=m64&stage=true
 http://182.16.98.93:80/?h=182.16.98.93&p=80&t=tcp&a=w32&stage=true
 http://182.16.98.93:80/?h=182.16.98.93&p=80&t=tcp&a=w64&stage=true
@@ -9088,7 +9081,6 @@ http://182.16.98.94:80/?h=182.16.98.94&p=80&t=tcp&a=a32&stage=true
 http://182.16.98.94:80/?h=182.16.98.94&p=80&t=tcp&a=a64&stage=true
 http://182.16.98.94:80/?h=182.16.98.94&p=80&t=tcp&a=d64&stage=true
 http://182.16.98.94:80/?h=182.16.98.94&p=80&t=tcp&a=l32&stage=true
-http://182.16.98.94:80/?h=182.16.98.94&p=80&t=tcp&a=l64&stage=true
 http://182.16.98.94:80/?h=182.16.98.94&p=80&t=tcp&a=m64&stage=true
 http://182.16.98.94:80/?h=182.16.98.94&p=80&t=tcp&a=w32&stage=true
 http://182.16.98.94:80/?h=182.16.98.94&p=80&t=tcp&a=w64&stage=true
@@ -9265,6 +9257,7 @@ http://183.35.50.85:38590/bin.sh
 http://183.35.50.85:38590/i
 http://183.60.226.2:38080/aaa9
 http://183.61.171.225:8818/down
+http://183.7.149.115:47168/i
 http://183.7.151.184:51955/Mozi.a
 http://183.7.151.184:51955/bin.sh
 http://183.7.151.184:51955/o
@@ -10085,6 +10078,7 @@ http://196.190.1.39:54177/bin.sh
 http://196.190.1.39:54177/i
 http://196.190.1.39:55856/i
 http://196.190.1.39:59599/i
+http://196.190.1.39:60963/Mozi.a
 http://196.190.10.252:35335/i
 http://196.190.10.252:60821/i
 http://196.190.105.170:32835/bin.sh
@@ -13661,6 +13655,7 @@ http://222.141.103.67:51891/.i
 http://222.141.103.67:51891/Mozi.m
 http://222.141.103.67:51891/bin.sh
 http://222.141.103.67:51891/i
+http://222.141.103.68:43967/i
 http://222.141.105.149:33345/bin.sh
 http://222.141.105.149:33345/i
 http://222.141.105.173:56327/i
@@ -13978,6 +13973,7 @@ http://27.203.114.100:33857/bin.sh
 http://27.203.114.100:33857/i
 http://27.204.192.172:45461/bin.sh
 http://27.204.192.172:45461/i
+http://27.204.195.215:34298/bin.sh
 http://27.204.195.54:47229/.i
 http://27.204.195.54:47229/Mozi.m
 http://27.204.195.54:47229/bin.sh
@@ -14103,6 +14099,8 @@ http://27.215.127.191:42732/i
 http://27.215.138.255:52152/Mozi.m
 http://27.215.138.255:52152/bin.sh
 http://27.215.138.255:52152/i
+http://27.215.139.50:40867/bin.sh
+http://27.215.139.50:40867/i
 http://27.215.178.124:40937/.i
 http://27.215.178.124:40937/Mozi.m
 http://27.215.178.124:40937/bin.sh
@@ -18729,6 +18727,7 @@ http://79.25.40.92:34539/i
 http://79.42.178.209:52743/bin.sh
 http://79.42.178.209:52743/i
 http://79.42.180.111:54111/i
+http://79.53.178.246:36303/i
 http://8.130.139.100/ezo
 http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=tcp&a=a32&stage=true
 http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=tcp&a=a64&stage=true
@@ -19152,6 +19151,8 @@ http://92.119.165.164/p-p.c-.Sakura
 http://92.119.165.164/s-h.4-.Sakura
 http://92.119.165.164/x-3.2-.Sakura
 http://92.119.165.164/x-8.6-.Sakura
+http://92.205.104.245:8080/$BOT
+http://92.205.104.245:8080/cats.sh
 http://92.246.89.75:8081/.k862de3_bot_amd64
 http://92.246.89.75:8081/.k97a313_bot_amd64
 http://92.246.89.75:8081/.kacd7a3_bot_amd64
@@ -26014,6 +26015,7 @@ https://github.com/bayveterancalm/haPp-vPN/releases/download/1.7.8/happ.zip
 https://github.com/bhuvi1430/ROBLOX-MACRO-V3.0.0/raw/refs/heads/main/Language/ROBLO-MACR-1.6.zip
 https://github.com/binarydelegateseek/PUBG-FPS-Optimizer/releases/download/Update/PUBG.Optimizer.exe
 https://github.com/bishalboss/CF-Scan-TolidMelli/raw/refs/heads/main/sandlike/Tolid_Scan_C_Melli_v3.6.zip
+https://github.com/bjono6226/Faceit/releases/download/main/Faceit.exe
 https://github.com/bkarwan/Remote-Desktop-Manager-Enterprise-Download/raw/refs/heads/main/eyesight/Enterprise_Desktop_Manager_Download_Remote_quadrimembral.zip
 https://github.com/bleh456/sekai-codebase/raw/refs/heads/main/clip_extracting/utils/sekai_codebase_1.6-beta.4.zip
 https://github.com/boltcoralbandage/V2RAYtun_FRee/releases/download/1.15.0/v2raytun.zip
@@ -27679,7 +27681,6 @@ https://gooddowning.com/187.zip
 https://gooddowning.com/187f.zip
 https://goodlandfp.com/wp-content/uploads/1/setup2.ps1
 https://gorestforus.ru/ldl01987/viewtopic.php
-https://goscobyss.com/
 https://goxlr.live/downloads/goxlr-utility-1-2-4.zip
 https://goxlr.live/downloads/goxlr-utility-1.2.4-1.x86_64.rpm
 https://goxlr.live/downloads/goxlr-utility-1.2.4-suse.x86_64.rpm
@@ -28432,6 +28433,7 @@ https://raw.githubusercontent.com/AbbasKothari1552/Document-Reader-/refs/heads/m
 https://raw.githubusercontent.com/AbbasKothari1552/arabic-voice-transcription/refs/heads/main/public/fonts/fa-solid.lkf
 https://raw.githubusercontent.com/Abbasali-786/PoliBot/refs/heads/master/public/fonts/fa-brand-400.woff
 https://raw.githubusercontent.com/Abd-elrahman2003/frontend-smartsync/refs/heads/main/src/Redux/Featuress/Reports/PurchaseReport/public/fonts/fa-brand-400.woff
+https://raw.githubusercontent.com/AbdelmoulaElAmrani/codeup-web-exercises/refs/heads/master/extra%20exercises/css/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Abdelrahman-Abouelnour/RunGroupWebApp/refs/heads/master/RunGroupWebApp/wwwroot/lib/bootstrap/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/AbdelrahmenSalama256/Zumrah/refs/heads/main/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/Abdoul2146/Abdoul2146.github.io/refs/heads/main/public/fonts/fa-solid-600.ttf
@@ -29044,6 +29046,7 @@ https://raw.githubusercontent.com/ByteSynergyLabs/ByteSynergyLabs.github.io/refs
 https://raw.githubusercontent.com/ByteSynergyLabs/ByteSynergyLabs.github.io/refs/heads/main/lib/bootstrap/css/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Byukusenge-Andrew/OnlineSubmission/refs/heads/main/src/main/java/com/submission/mis/onlinesubmission/controllers/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/CASDev10/oonique_admin/refs/heads/master/lib/modules/main/screens/banners/cubit/add_update_banner_cubit/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/CASDev10/oonique_admin/refs/heads/master/lib/modules/main/screens/banners/cubit/add_update_banner_cubit/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/CHADI121989/chadi121989.github.io/refs/heads/main/conceptually/v2.2.zip
 https://raw.githubusercontent.com/CHADI121989/chadi121989.github.io/refs/heads/main/predeliberate/3.0-beta.5.zip
 https://raw.githubusercontent.com/CIS-UH/CIS2336-ChaseCKG2/refs/heads/main/public/fonts/fa-solid-600.eot
@@ -29177,6 +29180,7 @@ https://raw.githubusercontent.com/Darius1231231/kido-connect/refs/heads/main/src
 https://raw.githubusercontent.com/Darius1231231/prw/refs/heads/main/backend/src/main/java/com/webcrawler/backend/web/controller/public/fonts/fa-solid-900.eot
 https://raw.githubusercontent.com/Dark98/2006Scape/refs/heads/master/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/Dark98/pa-kagura/refs/heads/master/public/fonts/fa-solid-400.woff2
+https://raw.githubusercontent.com/DarshiVinushika/SampleRepo/refs/heads/main/NewSample/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/DasuniPathirana/CustomWordTab/refs/heads/master/Dialog/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/DaviBarros/api-ifileschanged/refs/heads/main/config/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/DaviBarros/apireservapoltrona/refs/heads/main/src/main/java/com/api/fibbo/poltrona/controller/public/fonts/fa-solid-600.ttf
@@ -29899,6 +29903,7 @@ https://raw.githubusercontent.com/Juniorvidigal25/juniorvidigal25.github.io/refs
 https://raw.githubusercontent.com/Juniorvidigal25/juniorvidigal25.github.io/refs/heads/main/pretemperately/v2.0.zip
 https://raw.githubusercontent.com/JustBoyke/AfvalAlert/refs/heads/main/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/Justine0926/137-pass-the-bomb/refs/heads/main/src/sprites/walking/down/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/K-M-9/Movie-App/refs/heads/main/android/app/src/main/kotlin/com/example/flutter_project/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/refs/heads/main/_includes/App_pictoradiogram.zip
 https://raw.githubusercontent.com/KENNEDY7774/kennedy7774.github.io/refs/heads/main/hypnosporic/v2.3.zip
 https://raw.githubusercontent.com/KENNEDY7774/lang-chain-js-cn/refs/heads/master/hoverer/apis_social_media_scraping_v2.4-beta.4.zip
@@ -31118,6 +31123,7 @@ https://raw.githubusercontent.com/Sarith-Samarakoon/ImSarith.github.io/refs/head
 https://raw.githubusercontent.com/SartikaMaharani11/ExaltHelper/refs/heads/main/Fableborne-AutoPlay/MVVM/Game_Fableborne_Farm_Bot_Token_Clicker_Auto_Api_Hack_Cheat_Crypto_v1.9-beta.5.zip
 https://raw.githubusercontent.com/SasinduYomal/My_Salon/refs/heads/main/images/public/fonts/fa-brands-400.ttf
 https://raw.githubusercontent.com/SasinduYomal/Simple-Travel-Application/refs/heads/master/android/app/src/main/kotlin/com/example/traveling_app/public/fonts/fa-brands-400.ttf
+https://raw.githubusercontent.com/SasinduYomal/Simple-Travel-Application/refs/heads/master/android/app/src/main/kotlin/com/example/traveling_app/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/SasinduYomal/microservices-fastapi-master/refs/heads/main/microservices-fastapi-master/venv/Lib/site-packages/pip/_vendor/urllib3/contrib/_securetransport/public/fonts/fa-brands-400.ttf
 https://raw.githubusercontent.com/Sasree1/Sasree/refs/heads/main/app/static/db_schema/public/fonts/fa-brands-400.ttf
 https://raw.githubusercontent.com/Saurabh-212800/1st-assignment-js-Advanced/refs/heads/main/chiaroscuro/js_Advanced_st_assignment_v3.2-alpha.3.zip
@@ -32452,6 +32458,7 @@ https://raw.githubusercontent.com/cyblance-anil/jhipster-sample-application/refs
 https://raw.githubusercontent.com/cyblance-anil/jhipster-sample-application2/refs/heads/master/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/cybpresto4690/cybpresto4690.github.io/refs/heads/main/dopplin/Latest_v2.3-alpha.3.zip
 https://raw.githubusercontent.com/cybpresto4690/cybpresto4690.github.io/refs/heads/main/grapplin/Release_v3.2.zip
+https://raw.githubusercontent.com/cynos28/docs/refs/heads/main/api-reference/endpoint/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/cynthianish12/SubmissionApp/refs/heads/master/Documents/SubmissionApp-paradie/src/main/java/com/app/submision/submission/controller/public/fonts/fa-solid-900.woff2
 https://raw.githubusercontent.com/cyuberpunk/greenlight/refs/heads/main/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/cyuberpunk/release-strategy-using-issue-trigger/refs/heads/main/public/fonts/fa-solid-400.woff2
@@ -33423,10 +33430,12 @@ https://raw.githubusercontent.com/jhonyrdev/WebStore_concept/refs/heads/main/pub
 https://raw.githubusercontent.com/jibon-roy/nano-db/refs/heads/main/output/db/Jahid/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/jilrupani/gym-webpage/refs/heads/main/img/clients/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/jishad10/Problem-Solving/refs/heads/main/C%2B%2B/CodeStudio/2nd%2020%20CodeStudio%20Problem/1st%2010/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/jjeett0007/alx-low_level_programming/refs/heads/main/0x00-hello_world/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/jjeett0007/alx-pre_course/refs/heads/main/0x01-git/bash/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/jjeett0007/alx-system_engineering-devops/refs/heads/main/0x00-shell_basics/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/jjeett0007/mercy-and-martins-wedding/refs/heads/main/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/jjeett0007/notification-lambda-pusher/refs/heads/main/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/jjeett0007/xmrig-docker/refs/heads/main/log/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/jkpulido/recursos/refs/heads/main/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/joafine-sudo/frostapp/refs/heads/main/libraries/org/spongepowered/mixin/0.7.11-SNAPSHOT/mixin-0.7.11-SNAPSHOT.jar
 https://raw.githubusercontent.com/joanneunfinished6509/joanneunfinished6509.github.io/refs/heads/main/images/Release-3.7-beta.3.zip
@@ -33715,6 +33724,7 @@ https://raw.githubusercontent.com/lippycrash/Pubg-DESYNC-Menu/refs/heads/main/Lo
 https://raw.githubusercontent.com/lisabethdirtyminded2204/lisabethdirtyminded2204.github.io/refs/heads/main/contents/App_v1.1.zip
 https://raw.githubusercontent.com/lisabethdirtyminded2204/lisabethdirtyminded2204.github.io/refs/heads/main/contents/Latest_Nitrian.zip
 https://raw.githubusercontent.com/loay98/shift-handover-page/refs/heads/main/public/fonts/fa-solid-400.woff2
+https://raw.githubusercontent.com/lokeke/CalorieCountdownAppforAndroidBrown/refs/heads/master/app/src/androidTest/java/ese/com/caloriecountdownappforandroidbrown/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/lokendar55f/lokendar55f.github.io/refs/heads/main/assets/Latest-2.1.zip
 https://raw.githubusercontent.com/lokendar55f/lokendar55f.github.io/refs/heads/main/assets/Latest_v3.3-alpha.4.zip
 https://raw.githubusercontent.com/longguikeji/arkid_ldap_server/refs/heads/main/public/fonts/fa-solid-400.woff2
@@ -34938,6 +34948,7 @@ https://raw.githubusercontent.com/salmon-arch/salmon-arch.github.io/refs/heads/m
 https://raw.githubusercontent.com/salwaaliakbar/LibraryManagmentSystem/refs/heads/main/gradle/wrapper/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/salwaaliakbar/NutriVision-AI-System/refs/heads/main/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/sama-samer/sales-forecasting-and-optimization_depi-Project/refs/heads/main/store-sales-time-series-forecasting/sales-forecasting-and-optimization_depi-Project/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/sama-samer/sales-forecasting-and-optimization_depi-Project/refs/heads/main/store-sales-time-series-forecasting/sales-forecasting-and-optimization_depi-Project/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/samiullahRamzan/DSA/refs/heads/main/Linked_List/src/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/samiullahRamzan/DSA/refs/heads/main/Linked_List/src/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/samiullahRamzan/Javascript/refs/heads/main/AsyncronousProgramming/async/public/fonts/fa-solid-600.ttf
@@ -34948,6 +34959,7 @@ https://raw.githubusercontent.com/samiuzaman/Bangladesh-2.0/refs/heads/main/asse
 https://raw.githubusercontent.com/sammsidd7777/portfulio/refs/heads/main/asstets/css/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/samoacoitusinterruptus408/samoacoitusinterruptus408.github.io/refs/heads/main/assets/Latest-v2.8.zip
 https://raw.githubusercontent.com/samshawon10/Architects-Website/refs/heads/main/images/icons/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/samshawon10/C-Programming/refs/heads/main/Array_Problem/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/samshawon10/JavaScript/refs/heads/main/introduction%20to%20Javascript/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/samshawon10/Smart-Earthquake-Electronics-Project/refs/heads/main/assets/audio/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/samshawon10/Smart-Earthquake-Electronics-Project/refs/heads/main/assets/audio/public/fonts/fa-solid-700.ttf
@@ -35872,6 +35884,7 @@ https://render-96.com/f/qus5n9iecneukfdd5bqagg/8d5wkyb6
 https://repo.huaweicloud.com/repository/npm/@ethersphere/bee-js/-/bee-js-13.3.0.tgz
 https://res2.topkitss.icu/HFinex.zip
 https://reshow35.com/gate/start/eed8b732
+https://rest-world.rest/
 https://restavratormira.ru/ldl01/viewtopic.php
 https://restavratormira.ru/ldl01/viewtopic.php|https://serppoglandam
 https://ret.cloudrack.in.net/eda1686d-c620-49a0-ab53-6b6659f6cad1
