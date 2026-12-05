@@ -600,6 +600,9 @@ http://103.203.210.102:55852/i
 http://103.203.210.102:56578/bin.sh
 http://103.203.210.102:56578/i
 http://103.203.210.102:57006/i
+http://103.203.210.102:58377/.i
+http://103.203.210.102:58377/Mozi.m
+http://103.203.210.102:58377/bin.sh
 http://103.203.210.102:58377/i
 http://103.203.210.102:60668/bin.sh
 http://103.203.45.3:52583/Mozi.7
@@ -1346,6 +1349,8 @@ http://111.173.159.66:44844/bin.sh
 http://111.178.125.227:55779/bin.sh
 http://111.178.125.227:55779/i
 http://111.196.8.68:58777/
+http://111.196.8.68:58777/.i
+http://111.196.8.68:58777/Mozi.m
 http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=tcp&a=a32&stage=true
 http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=tcp&a=a64&stage=true
 http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=tcp&a=d64&stage=true
@@ -1684,6 +1689,7 @@ http://113.175.226.94:37646/Mozi.m
 http://113.205.186.170:52295/i
 http://113.206.164.142:60003/bin.sh
 http://113.206.164.142:60003/i
+http://113.21.120.35:25893/.i
 http://113.21.120.35:25893/Mozi.m
 http://113.21.120.35:25893/bin.sh
 http://113.211.52.248:23363/.i
@@ -3155,6 +3161,9 @@ http://116.90.122.2:36364/.i
 http://116.90.122.2:36364/Mozi.a
 http://116.90.122.2:36364/Mozi.m
 http://116.90.122.2:36364/aarch64
+http://116.90.122.2:36364/amd64
+http://116.90.122.2:36364/android_arm
+http://116.90.122.2:36364/android_arm64
 http://116.90.122.2:36364/arm
 http://116.90.122.2:36364/arm5
 http://116.90.122.2:36364/arm6
@@ -3164,6 +3173,8 @@ http://116.90.122.2:36364/armv7l
 http://116.90.122.2:36364/bin.sh
 http://116.90.122.2:36364/bins/bin.armv4eb
 http://116.90.122.2:36364/bins/bin.armv4l
+http://116.90.122.2:36364/bins/bin.armv4tl
+http://116.90.122.2:36364/bins/bin.armv5l
 http://116.90.122.2:36364/mirai
 http://116.90.122.2:36364/mirai.mips
 http://116.90.122.2:36364/sh
@@ -3171,6 +3182,7 @@ http://116.90.122.2:36364/wget.sh
 http://116.90.122.2:36364/x86
 http://116.90.122.2:36364/x86_64
 http://116.90.225.193:45542/bin.sh
+http://116.90.236.250:45542/.i
 http://116.90.236.250:45542/Mozi.m
 http://116.90.236.250:45542/bin.sh
 http://117.102.208.80:43986/.i
@@ -3217,6 +3229,8 @@ http://117.21.191.47/and40a37.exe
 http://117.21.191.47/betw9.exe
 http://117.210.197.127:41929/i
 http://117.211.209.140:35803/bin.sh
+http://117.211.213.58:53460/bin.sh
+http://117.211.213.58:53460/i
 http://117.211.213.58:54424/.i
 http://117.211.213.58:54424/Mozi.m
 http://117.211.213.58:54424/bin.sh
@@ -4811,6 +4825,7 @@ http://124.133.243.73:37347/bin.sh
 http://124.133.243.73:37347/i
 http://124.134.246.68:50349/bin.sh
 http://124.134.246.68:50349/i
+http://124.135.144.72:59037/bin.sh
 http://124.135.173.114:58159/bin.sh
 http://124.135.173.114:58159/i
 http://124.135.177.12:57891/bin.sh
@@ -6949,11 +6964,15 @@ http://175.165.109.161:43641/bin.sh
 http://175.165.109.161:43641/i
 http://175.165.13.6:35265/bin.sh
 http://175.165.196.111:60326/i
+http://175.165.197.193:44297/.i
+http://175.165.197.193:44297/Mozi.m
+http://175.165.197.193:44297/bin.sh
 http://175.165.197.193:44297/i
 http://175.165.198.208:52613/bin.sh
 http://175.165.198.208:52613/i
 http://175.165.199.203:41687/i
 http://175.165.199.37:53406/i
+http://175.165.219.27:52892/bin.sh
 http://175.165.219.27:52892/i
 http://175.165.250.59:45765/.i
 http://175.165.250.59:45765/Mozi.m
@@ -7063,6 +7082,7 @@ http://176.125.243.142/xmrig-armv7-glibc
 http://176.125.243.142/xmrig-armv7-musl
 http://176.125.243.142/xmrig-x86_64-glibc
 http://176.125.243.142/xmrig-x86_64-musl
+http://176.193.149.215:56352/.i
 http://176.193.149.215:56352/Mozi.m
 http://176.193.149.215:56352/bin.sh
 http://176.193.149.215:56352/i
@@ -7370,6 +7390,7 @@ http://178.205.69.6:4073/bin.sh
 http://178.205.69.6:4073/i
 http://178.207.227.38:4073/bin.sh
 http://178.207.227.38:4073/i
+http://178.210.214.48:9814/.i
 http://178.210.214.48:9814/Mozi.m
 http://178.210.214.48:9814/bin.sh
 http://178.211.135.170:12768/.i
@@ -7383,6 +7404,7 @@ http://178.34.177.42:41638/Mozi.m
 http://178.34.183.162:34512/Mozi.m
 http://178.45.32.224:42020/bin.sh
 http://178.45.32.224:42020/i
+http://178.48.13.117:21861/.i
 http://178.48.13.117:21861/Mozi.m
 http://178.48.13.117:21861/bin.sh
 http://178.83.188.141/fvbig/zerobot.arc
@@ -7726,6 +7748,7 @@ http://180.93.69.174/x86_64
 http://181.112.55.130/wat/wat.exe
 http://181.117.210.108:5315/Mozi.m
 http://181.117.210.108:5315/bin.sh
+http://181.129.100.123:30581/.i
 http://181.129.100.123:30581/Mozi.m
 http://181.129.100.123:30581/bin.sh
 http://181.129.182.138:50370/bin.sh
@@ -7733,6 +7756,7 @@ http://181.129.2.18:15557/Mozi.m
 http://181.129.2.18:15557/bin.sh
 http://181.143.114.106:61394/.i
 http://181.143.114.106:61394/bin.sh
+http://181.143.20.60:60330/.i
 http://181.143.20.60:60330/Mozi.m
 http://181.143.20.60:60330/bin.sh
 http://181.171.188.254:17418/Mozi.m
@@ -8635,6 +8659,8 @@ http://182.127.177.127:44710/i
 http://182.127.177.150:35265/i
 http://182.127.177.88:60072/bin.sh
 http://182.127.177.88:60072/i
+http://182.127.178.28:36353/.i
+http://182.127.178.28:36353/Mozi.m
 http://182.127.178.28:36353/bin.sh
 http://182.127.179.230:38992/bin.sh
 http://182.127.179.230:38992/i
@@ -9382,14 +9408,19 @@ http://185.147.42.149:33033/bin.sh
 http://185.147.42.149:33033/i
 http://185.147.42.62:45912/bin.sh
 http://185.147.42.62:45912/i
+http://185.151.108.232:29113/.i
 http://185.151.108.232:29113/Mozi.m
 http://185.151.108.232:29113/bin.sh
+http://185.162.140.233:18411/.i
 http://185.162.140.233:18411/Mozi.m
 http://185.162.140.233:18411/bin.sh
 http://185.168.227.130:39163/bin.sh
 http://185.174.135.222/mips
 http://185.189.0.131/i1914_krig-1.6.0-linux-x64.tar.gz
 http://185.21.223.166:60622/bin.sh
+http://185.221.64.112/bins/arm
+http://185.221.64.112/bins/x86
+http://185.221.64.112/bins/zerx86
 http://185.221.64.112/curl.sh
 http://185.221.64.112/ftpget.sh
 http://185.221.64.112/jklarm
@@ -9566,10 +9597,12 @@ http://186.227.246.242:32772/bin.sh
 http://186.227.246.242:32772/i
 http://186.4.222.76:19066/Mozi.m
 http://186.4.222.76:19066/bin.sh
+http://186.87.82.140:31414/.i
 http://186.87.82.140:31414/Mozi.m
 http://186.87.82.140:31414/bin.sh
 http://187.110.223.227:49186/bin.sh
 http://187.110.223.227:49186/i
+http://187.142.20.38:43589/.i
 http://187.142.20.38:43589/bin.sh
 http://187.142.20.38:43589/i
 http://187.45.95.254:40181/.i
@@ -10331,6 +10364,7 @@ http://196.206.215.143:36458/i
 http://196.206.59.122:53935/bin.sh
 http://196.206.98.23:54437/i
 http://196.217.1.70:54437/bin.sh
+http://196.217.116.36:36458/i
 http://196.217.59.193:51769/bin.sh
 http://196.217.59.193:51769/i
 http://196.251.102.157/arm
@@ -10774,6 +10808,7 @@ http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=ws&a=l64&stage=true
 http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=ws&a=m64&stage=true
 http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=ws&a=w32&stage=true
 http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=ws&a=w64&stage=true
+http://203.99.180.141:51136/bin.sh
 http://203.99.180.141:55308/bin.sh
 http://204.116.34.34:42705/.i
 http://204.116.34.34:42705/Mozi.m
@@ -12869,6 +12904,8 @@ http://216.249.4.20:36107/Mozi.m
 http://216.249.4.20:36107/bin.sh
 http://216.249.4.20:36107/i
 http://216.249.4.20:43955/Mozi.m
+http://216.249.4.20:43955/bin.sh
+http://216.249.4.20:43955/i
 http://216.249.4.20:51559/i
 http://216.75.142.67:18080/zkx.bin
 http://216.75.142.67:18091/xmrig
@@ -14110,6 +14147,8 @@ http://27.193.238.40:42441/bin.sh
 http://27.193.238.40:42441/i
 http://27.193.62.54:43628/bin.sh
 http://27.193.62.54:43628/i
+http://27.194.150.159:45674/bin.sh
+http://27.194.150.159:45674/i
 http://27.194.175.162:38589/.i
 http://27.194.175.162:38589/Mozi.m
 http://27.194.175.162:38589/bin.sh
@@ -14147,6 +14186,7 @@ http://27.203.114.100:33857/i
 http://27.204.192.172:45461/bin.sh
 http://27.204.192.172:45461/i
 http://27.204.195.215:34298/bin.sh
+http://27.204.195.215:34298/i
 http://27.204.195.54:47229/.i
 http://27.204.195.54:47229/Mozi.m
 http://27.204.195.54:47229/bin.sh
@@ -19683,6 +19723,7 @@ http://95.137.170.246:60202/.i
 http://95.137.170.246:60202/Mozi.m
 http://95.137.170.246:60202/bin.sh
 http://95.137.170.246:60202/i
+http://95.137.175.198:57373/bin.sh
 http://95.137.182.244:56136/bin.sh
 http://95.137.182.244:56136/i
 http://95.137.182.55:41818/.i
@@ -22526,6 +22567,7 @@ https://aegic.top/Orion.zip
 https://aegic.top/Visor.zip
 https://ahranvalves.com/ADspbQxOFpIxZqui207.bin
 https://ahranvalves.com/Efterregulering.snp
+https://aisizhushouaisl.oss-cn-hongkong.aliyuncs.com/haiwangchuhaimis-winx64.zip
 https://aitum-tv.net/setup_version_12.9.02.zip
 https://ak6p3-urq-rxwr-94z21-03122026-aa.pages.dev/
 https://akyaisounds.com/es/products/belico-vol-2
@@ -22570,6 +22612,7 @@ https://arclabio.com/erp.jpg
 https://arclabio.com/xnn.doc
 https://argon-client.com/fetch/argon-client-mc1.21.jar
 https://argon-client.com/get/argon-client--v5.11.6.jar
+https://asd123456-1511914515.cos.ap-shanghai.myqcloud.com/winx64-HiawanGchuXia_x188.zip
 https://asniqdkw.com/
 https://atomicplanets.cc/well-known/pki-validation/go/abe.a
 https://atomicplanets.cc/well-known/pki-validation/go/boing
@@ -22640,6 +22683,17 @@ https://bunaisd.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe?e=Access&y=G
 https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox
 https://byte.gerhodd.com/4c4zg4s
 https://byte.gerhodd.com/nmf9k18spy
+https://c2.reg3ork.bond/assets/beacon_commands_extended.js?1796474557477
+https://c2.reg3ork.bond/assets/beacon_complete_integration.js?1796474557937
+https://c2.reg3ork.bond/assets/exploit_registry.js?1796474560297
+https://c2.reg3ork.bond/assets/exploit_selector.js?1796474558441
+https://c2.reg3ork.bond/assets/fallback_executor.js?1796474558931
+https://c2.reg3ork.bond/assets/ghostknife.js?1796474562174
+https://c2.reg3ork.bond/assets/metric_collector.js?1796474560975
+https://c2.reg3ork.bond/assets/native_bridge.js?1796474561736
+https://c2.reg3ork.bond/assets/plugin_loader.js?1796474559412
+https://c2.reg3ork.bond/assets/rce_loader.js?1796474550716
+https://c2.reg3ork.bond/assets/rce_module_15.js?1796474551869
 https://c2.reg3ork.bond/assets/rce_worker_15.js?1796474551159
 https://c211-miner-573816966241.s3.amazonaws.com/pm/peakminer-2.20.0-linux-x86_64
 https://c32f4dda3dceee6b85ba1f5f2f3308bf.r2.cloudflarestorage.com/downloads/TradingView_Premium_Desktop.zip
@@ -23084,6 +23138,9 @@ https://download2363.mediafire.com/r9dn7ueq2yzgGGCEs4HdeEsNmREtL4nYXLHzxVW8LpaKg
 https://download844.mediafire.com/6w5x5n4jbnlgoj7YwAjjnJDUBRNutbO3sKxHygn2Jz52JaoZ2Fqq0EE_-p01FGmSVaYhKSk9KSFYw0JasTRaQ3Czm69u7bSCV_ILY-ONbLxyca7_n5ifjhByisPeih_BRKx6LoimiO_o4g9F49Yy9L52ePIVzofLgBFwEJsOpvs/5pg4lj3zye2fn88/Unicore.7z
 https://download850.mediafire.com/v0az5meep62gnuxJtwXTqScd0rgfvyFP1drrqLNL38oOvXPE2jZO7y8EgPfMqHoWu0Mg_zOfmARv_DnaBK6f0G52vSV--7bisRjOqxrGChwvoI2Xl9Cd7NKb5EZ8xSKoUeoSzuvMHD2wX0E5tfZkJfHFsMme1mS6WyumApMMZsc/gjaadg5r4crqcau/LertonV2.1.zip
 https://download942.mediafire.com/upekdhyxbulgYJuQEprM66uW0u_S-dkT-9rTobrWk8mlo4LcmhorNd8XN2i_OORZehAMxwBbzjgtRECoMc5QOp-nZYCThIy7eO0x6tNXThl1GoM0M1wsuiC91AkioZgP6gw0hFbsVLh18yFeNcUSZmuMfHjpiO8wL-3ClkUkkH0S_rg/rtk67vd9oca14d3/b2d9f12353
+https://downloads.getmonero.org/cli/androidarm7
+https://downloads.getmonero.org/cli/freebsd64
+https://downloads.getmonero.org/cli/linux64
 https://downloads.goxlr.studio/goxlr-utility-1.3.1.zip
 https://downloads.unoplayy.com/uno-setup-Installer-1.0.0.zip
 https://dozen-touched-but-flyer.trycloudflare.com/svc/u2v5.sh
@@ -23241,6 +23298,7 @@ https://dxxs.fixlow.shop/DvnX.zip
 https://dyhuiying.com/s/file
 https://earthquake-retention-formed-gets.trycloudflare.com/Bluekit.tar.gz
 https://earthquake-retention-formed-gets.trycloudflare.com/exfil.elf
+https://easy-chat-168.oss-cn-hongkong.aliyuncs.com/haiwangchuhaix64.zip
 https://eaxpu-x5e-sgs4-wh4wh-05122026-aa.pages.dev/
 https://edge.gerhodd.com/nwkrf4ke1l
 https://edge.gerhodd.com/z159ra
@@ -28079,6 +28137,7 @@ https://gta6pcedition.com/GTA6.jar
 https://gta6pcedition.com/abe.exe
 https://gtm.aryzap.com/lx_zip.php?t=lx30abe4734403
 https://guanfangxiazai-oss-cn-singapore-aliyuncs.top/YouDaoX64.zip
+https://guanwangzhuanyonxiazai-oss-cn-heinglan-aliyuncs.xyz/haiwangchuhaix64.zip
 https://gyp.hyperseqk.icu/HFinex.zip
 https://h-hss-za.co/dtt/dcb.ps1
 https://h3bcf-ot0-ohjr-kk4r0-17-11-2026-aa.pages.dev/
@@ -28087,6 +28146,7 @@ https://hadescheats.cc/
 https://hadescheats.cc/Installer-v5.zip
 https://hadescheats.cc/Installer-x64-v1.2.9.zip
 https://hadescheats.cc/Installer-x64-v3.1.zip
+https://haiwnagsapp.com/generated_pages/moban47/static/pkg/haiwangchuhai.zip
 https://halkiaslaw.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest&c=ORBITAAL&c=&c=&c=&c=&c=&c=&c=
 https://handsorneindo.com/ad-tsk/tqu.ps1
 https://handsorneindo.com/tsk/zlp.ps1
@@ -28376,6 +28436,7 @@ https://loayardes.cc/yi77c64qpv/10374731b6ee5cfc
 https://loayardes.cc/yi77c64qpv/ce32d79d6e547e34
 https://login-page-instagram.blogspot.com/
 https://longshotrecomp.com/LongshotLauncher.zip
+https://lp.pixlclinic.com/
 https://lsmdngnakjbgazxv.com/Lrrstes/Mtuewi/sougou-win-1.27.8.zip
 https://luegner.top/Bin/ScreenConnect.ClientSetup.exe?e=Access&y=Guest
 https://luegner.top/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
@@ -29120,8 +29181,10 @@ https://raw.githubusercontent.com/AlifTalha/ASP.Net/refs/heads/main/MeetingMinut
 https://raw.githubusercontent.com/Alihassan9935/alihassan9935.github.io/refs/heads/main/_includes/qua.zip
 https://raw.githubusercontent.com/Alihassan9935/alihassan9935.github.io/refs/heads/main/bimonthly/Dist-2.3.zip
 https://raw.githubusercontent.com/Allisecret/QuantumOS/refs/heads/main/assets/css/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/Allisecret/QuantumOS/refs/heads/main/assets/css/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Allisecret/textpert/refs/heads/main/assets/css/public/fonts/fa-brands-400.ttf
 https://raw.githubusercontent.com/Allisecret/textpert/refs/heads/main/assets/css/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/Allisecret/textpert/refs/heads/main/assets/css/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Almetaadmirable98/almetaadmirable98.github.io/refs/heads/main/docs/App-1.2-beta.1.zip
 https://raw.githubusercontent.com/Alok-AX/my-shop/refs/heads/main/app/checkout/success/public/fonts/fa-brand-400.orc
 https://raw.githubusercontent.com/Alok-AX/portfolio.co/refs/heads/main/image/blog/public/fonts/fa-solid-600.ttf
@@ -29576,6 +29639,7 @@ https://raw.githubusercontent.com/Daniyal-Abdul-Rehman/cat-20/refs/heads/main/sr
 https://raw.githubusercontent.com/Daniyal-Abdul-Rehman/citizensblade-back/refs/heads/main/2-Controllers/middlewares/public/fonts/fa-brand-400.woff
 https://raw.githubusercontent.com/Daniyal-Abdul-Rehman/nexus-workspaces/refs/heads/main/supabase/functions/external-webhook/public/fonts/fa-brand-400.woff
 https://raw.githubusercontent.com/Daniyal-Abdul-Rehman/qurasion/refs/heads/main/apps/web/src/app/investor/analyses/elm-street/comparables/public/fonts/fa-brand-400.woff
+https://raw.githubusercontent.com/Daniyel4/ExpenseTracker/refs/heads/main/src/App/views/paritals/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/DannyMikeGanzaRwabuhama/DannyMikeGanzaRwabuhama/refs/heads/main/assets/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Darius1231231/calcul_mobil/refs/heads/main/app/src/androidTest/java/ro/cunbm/activityresult/public/fonts/fa-solid-900.eot
 https://raw.githubusercontent.com/Darius1231231/kido-connect/refs/heads/main/src/components/ui/public/fonts/fa-solid-900.eot
@@ -30223,7 +30287,9 @@ https://raw.githubusercontent.com/Isaiaarasan/EMS_Frontend/refs/heads/main/src/a
 https://raw.githubusercontent.com/Isaiaarasan/HEX_training_November-/refs/heads/main/Assignments/Day%202%20Assignments/LMS%20Assignment/com/lms/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Isaiaarasan/InternTraining-SpringBoot/refs/heads/main/Day_5/springbootfirst/src/main/java/com/example/springbootfirst/config/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/Isaiaarasan/InternTraining-SpringBoot/refs/heads/main/Day_5/springbootfirst/src/main/java/com/example/springbootfirst/config/public/fonts/fa-solid-900.woff2
+https://raw.githubusercontent.com/Isaiaarasan/Isaiaarasan/refs/heads/main/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Isaiaarasan/Isaiaarasan/refs/heads/main/public/fonts/fa-solid-900.woff2
+https://raw.githubusercontent.com/Isaiaarasan/Keralam-Metro-AI-rerivan-Solutions/refs/heads/main/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Isaiaarasan/Keralam-Metro-AI-rerivan-Solutions/refs/heads/main/public/fonts/fa-solid-900.woff2
 https://raw.githubusercontent.com/Isaiaarasan/Night-Movie-Planner-p2/refs/heads/main/src/assets/public/fonts/fa-solid-900.woff2
 https://raw.githubusercontent.com/Isaiaarasan/Portfolio/refs/heads/main/Portfolio/images/public/fonts/fa-solid-600.ttf
@@ -31018,6 +31084,8 @@ https://raw.githubusercontent.com/Nbruchi/rra_vms/refs/heads/main/src/main/java/
 https://raw.githubusercontent.com/Nbruchi/transport-system/refs/heads/main/flowcharts/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/Nbruchi/vehiclesystem/refs/heads/main/src/main/java/com/bruce/vehiclesystem/dto/auth/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/Neetesh-Rao/FolderSnap-Extensions/refs/heads/main/out/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/Neritic-mayenne9092/Wanderburg-PC-Trainer/refs/heads/main/detrusion/Wanderburg-P-Trainer-v2.7.zip
+https://raw.githubusercontent.com/Neritic-mayenne9092/neritic-mayenne9092.github.io/refs/heads/main/illicitness/Release_2.2.zip
 https://raw.githubusercontent.com/NethanShaik/button-mashers/refs/heads/main/app/src/androidTest/java/com/example/buttonmashers/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/NethmiPramoddya/Bring-Me-Home-web-app-Capstone-Group21/refs/heads/main/admin/src/assets/public/fonts/fa-brand-400.woff
 https://raw.githubusercontent.com/NezukoPlay/pul2/refs/heads/main/PulseVisuals.zip
@@ -31394,6 +31462,7 @@ https://raw.githubusercontent.com/RashedulHaqueRasel1/ontonim-ai/refs/heads/main
 https://raw.githubusercontent.com/RashedulHaqueRasel1/quick-chat/refs/heads/main/src/components/website/PageSections/DataTransfer/public/fonts/fa-solid-900.woff2
 https://raw.githubusercontent.com/RashedulHaqueRasel1/result-edu/refs/heads/main/src/app/api/result/create/public/fonts/fa-solid-900.woff2
 https://raw.githubusercontent.com/RashedulHaqueRasel1/short-notes-backend/refs/heads/main/src/modules/auth/public/fonts/fa-solid-900.woff2
+https://raw.githubusercontent.com/RashedulHaqueRasel1/smart-pdf/refs/heads/main/src/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/RashedulHaqueRasel1/sum-dim-sum/refs/heads/main/src/components/Home/Banner/public/fonts/fa-solid-900.woff2
 https://raw.githubusercontent.com/RashedulHaqueRasel1/the-arena/refs/heads/main/app/privacy-policy/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/RashedulHaqueRasel1/the-arena/refs/heads/main/app/privacy-policy/public/fonts/fa-solid-700.ttf
@@ -32023,6 +32092,7 @@ https://raw.githubusercontent.com/VidathTheekshana/SLIIT_FINAL/refs/heads/main/p
 https://raw.githubusercontent.com/Vijayrath0r/JavaDsa/refs/heads/master/Array/public/fonts/fa-solid-900.woff2
 https://raw.githubusercontent.com/VikumKarunathilake/Center-Zoom-Overlay/refs/heads/main/Properties/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/Vinceclave/SITIn_Application/refs/heads/main/admin/sql/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/VindiPerera/Minro/refs/heads/main/assets/css/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/VindiPerera/Minro/refs/heads/main/assets/css/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/VisalRazaZaidi/100-Days-of-JavaScript-Coding/refs/heads/main/Projects/Day%205%20BMI%20Calulator/assets/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/VishwaNadeen/Hospital-Management-System/refs/heads/main/src/main/webapp/pages/admin/public/fonts/fa-solid-600.ttf
@@ -32173,6 +32243,7 @@ https://raw.githubusercontent.com/Zarky05/zarky05.github.io/refs/heads/main/dash
 https://raw.githubusercontent.com/Zarky05/zarky05.github.io/refs/heads/main/dashboards/v3.3.zip
 https://raw.githubusercontent.com/Zawwar6/Bank-islami/refs/heads/master/Hero/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/Zawwar6/Blaze-brand/refs/heads/master/src/components/header/nav/body/public/fonts/fa-solid-900.woff2
+https://raw.githubusercontent.com/Zawwar6/Flower/refs/heads/master/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/Zawwar6/MWT-official/refs/heads/master/src/assets/assets/public/fonts/fa-solid-900.woff2
 https://raw.githubusercontent.com/Zawwar6/Scrapelytic-/refs/heads/master/Images/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/Zawwar6/blaze-3d/refs/heads/main/src/components/header/nav/body/public/fonts/fa-solid-900.woff2
@@ -32209,6 +32280,7 @@ https://raw.githubusercontent.com/aJkal-abdulmoiz/CMS-Portal-Prototype-2.1/refs/
 https://raw.githubusercontent.com/aJkal-abdulmoiz/Edge-New-tab_Todoss_extension/refs/heads/main/edge-newtab-notes/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/aJkal-abdulmoiz/Gamic-Site-Replicate/refs/heads/main/Images/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/aJkal-abdulmoiz/Node.js-SQL-Movie-Mangement/refs/heads/main/nodejs-task1/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/aJkal-abdulmoiz/StarBucks-Pakistan/refs/heads/main/img/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/aJkal-abdulmoiz/WEb-air-round-2/refs/heads/main/design/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/aJkal-abdulmoiz/github-workshop/refs/heads/main/Images/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/aJkal-abdulmoiz/github-workshop/refs/heads/main/Images/public/fonts/fa-solid-700.ttf
@@ -33814,11 +33886,17 @@ https://raw.githubusercontent.com/ihrimon/ai-knowledge-base-chatbot-saas-project
 https://raw.githubusercontent.com/iisalazar/137-tetris-clone/refs/heads/main/src/main/java/com/tetris137/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/iisalazar/CMSC123-Files/refs/heads/master/Week%2012/inlab/w12_inlab/exer/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/iisalazar/biron-customized/refs/heads/master/assets/js/scripts/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/iisalazar/cmsc142-lab/refs/heads/main/avl-delete/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/iisalazar/dev-template-repo/refs/heads/main/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/iisalazar/digital_slot_machine/refs/heads/master/src/images/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/iisalazar/dotfiles/refs/heads/master/nvim/after/plugin/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/iisalazar/dotfiles/refs/heads/master/nvim/after/plugin/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/iisalazar/dotnet-playground/refs/heads/main/NotesProject/Notes/Entities/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/iisalazar/dotnet-playground/refs/heads/main/NotesProject/Notes/Entities/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/iisalazar/engineering-assignment/refs/heads/main/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/iisalazar/minesweeper-java/refs/heads/master/src/examples/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/iisalazar/orleans-todo/refs/heads/main/GrainInterfaces/Models/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/iisalazar/room-homepage-challenge/refs/heads/master/design/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/iisalazar/skills/refs/heads/main/codex/tailor-job-resume/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/ikaseko/conduit-api-golang/refs/heads/main/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/ikbalrestufauzi/ikbalrestufauzi.github.io/refs/heads/main/assets/works/v3.3.zip
@@ -34329,7 +34407,13 @@ https://raw.githubusercontent.com/mahabur-dev/Currency-Converter/refs/heads/main
 https://raw.githubusercontent.com/mahabur-dev/Resort-Reservationj/refs/heads/main/hotel-reservation-system/assets/img/login-img/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/mahabur-dev/Responsive-Website-layout/refs/heads/main/My%20first%20Website/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/mahabur-dev/Responsive-Website-layout/refs/heads/main/My%20first%20Website/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/mahadi61/DOM-practice-projects/refs/heads/main/project-1/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/mahadi61/TourEase/refs/heads/main/entity/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/mahadi61/TourEase/refs/heads/main/entity/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/mahadi61/cse-114/refs/heads/main/14-Feb-2023/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/mahadi61/fresh-year-new-goals/refs/heads/main/images/banner/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/mahadi61/landing-page/refs/heads/main/images/blogs/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/mahadi61/learning-DSA/refs/heads/main/C%2B%2B%20For%20DSA/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/mahadi61/whats_app_clone_server/refs/heads/main/src/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/mahingaRodin/Ingoboka-api-v1/refs/heads/main/public/fonts/fa-solid.lfk
 https://raw.githubusercontent.com/mahmerkhan/dart-algorithms/refs/heads/main/public/fonts/fa-solid-700.ttf
@@ -34580,6 +34664,7 @@ https://raw.githubusercontent.com/meridienclube/laravel-notification/refs/heads/
 https://raw.githubusercontent.com/merlow1337/merlow1337.github.io/refs/heads/main/src/components/Latest-ironworks.zip
 https://raw.githubusercontent.com/metawise/chris/refs/heads/master/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/metizror/izaacbarratt-test/refs/heads/master/public/fonts/fa-solid-400.woff2
+https://raw.githubusercontent.com/meurz/rijndael/refs/heads/main/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/mewanDimalsha/mcpServer/refs/heads/main/src/data/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/mewanDimalsha/mcpServer/refs/heads/main/src/data/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/mewanDimalsha/mewanDimalsha/refs/heads/main/docs/assets/public/fonts/fa-solid-600.ttf
@@ -34853,6 +34938,7 @@ https://raw.githubusercontent.com/naise4991/naise4991.github.io/refs/heads/main/
 https://raw.githubusercontent.com/najaflali/najaflali.github.io/refs/heads/main/textures/App-Percival.zip
 https://raw.githubusercontent.com/namansharma28/tnp-task1/refs/heads/main/public/fonts/fa-solid-500.woff2
 https://raw.githubusercontent.com/namansharma550/noorika_backend/refs/heads/main/public/fonts/fa-solid-400.woff2
+https://raw.githubusercontent.com/navaneetsharma22/Js/refs/heads/main/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/navaneetsharma22/Parallax_Scrolling_Websites/refs/heads/main/Locomotive%20js/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/navaneetsharma22/Password-Generator/refs/heads/main/images/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/navaneetsharma22/Random_Password_Generator/refs/heads/main/jsProject2/image/public/fonts/fa-solid-600.ttf
@@ -36763,6 +36849,8 @@ https://stb.hypstok.info/HFinex.zip
 https://stca.topickks.icu/HFinex.zip
 https://stcb.topickks.icu/HFinex.zip
 https://stcc.topickks.icu/HFinex.zip
+https://steamcommunity.com/profiles/76561198612847216/gate
+https://steamcommunity.com/profiles/76561198617303455/gate
 https://steelseries.zendesk.com/sc/attachments/v2/01M8SX2R9BZD3MTP5TG1H8KWSF/17.txt
 https://stella.grihemiaziarirubiav.com/YLLugvygh_Ivy7WWeWFJmg6v7u7bZHOCB
 https://stg1l.hyperfx.info/HFinex.zip
@@ -36846,6 +36934,8 @@ https://teamfreightdk.com/tsk/loader.ps1
 https://techmomentum.org/SqX55Z32TtCh/oA3gW185qmtI.php
 https://tecpasco.com/Chrome.exe
 https://tecpasco.com/google.exe
+https://telegram.me/eg0ttt/gate
+https://telegram.me/scat33s/gate
 https://telegramnotify.streamminer95.workers.dev/download
 https://tgnllqvbzqhl.github.io/dyhuingrealnew/
 https://thegeneralipsscanner.co/Lntrin.prx
@@ -36907,6 +36997,7 @@ https://tubularservices.com/downloads/Fritchii-v5.8.4-Windows-x64.zip
 https://tunnel-activation.cc/i/kehr/83e314be27bd0ed5.png
 https://tunnel-activation.cc/update/full
 https://tunnel-activation.cc/update/install
+https://tunnel-gateway.sbs/b/kehr?r=749e1555
 https://tunnel-gateway.sbs/update/full
 https://tunnel-gateway.sbs/update/version
 https://tunnel-latest.cc/update/full
@@ -37386,6 +37477,7 @@ https://www.dropbox.com/scl/fi/nt2jxzdiy9zyt1nog6tkw/953fe8a0a7?rlkey=aaf0c8obf9
 https://www.dropbox.com/scl/fi/o7s89s38aw21psecik9p0/Glacier.zip?rlkey=35y0azp7qh5zd67p5h50yna9w&st=3mgeqmvi&dl=1
 https://www.dropbox.com/scl/fi/ordvcf6sxetwtne0zaffk/Watch2Party-Setup.exe?rlkey=linqro3vxzwp4i76d0shyiwtj&st=8hj2hcao&dl=1
 https://www.dropbox.com/scl/fi/osww9ppx6t8gc2e6g869c/Cutecraft-Launcher.exe?rlkey=sifcycs9t7huxbz8kc4x4x1tj&st=26owyvw0&dl=1
+https://www.dropbox.com/scl/fi/p4ynu9s2gwf7ft6k6ptjd/WatchToParty-Setup-1.0.0.exe?rlkey=gfes09wo7e7xlbk9z9xphf35j&st=u2fdvd2y&dl=1
 https://www.dropbox.com/scl/fi/pn4845zzaum408moi53zq/c6b117c669?rlkey=g33l57dxiizn38ioi86so3l8z&st=71m9aeb5&dl=1
 https://www.dropbox.com/scl/fi/pncx2hy1hu4m7bq9f64dn/9cf612f873?rlkey=bv294n02gg82nwymqpapapuo3&st=wvoljpjq&dl=1
 https://www.dropbox.com/scl/fi/puqnuyp7r7zo4zt6xklwc/Blight.exe?rlkey=5ah67lya9tslxe7sorwzjggw1&st=eabk21cy&dl=1
