@@ -824,6 +824,7 @@ http://105.184.107.208:51067/i
 http://105.184.11.212:56005/bin.sh
 http://105.184.11.212:56005/i
 http://105.184.113.178:52187/i
+http://105.184.114.199:49513/bin.sh
 http://105.184.115.209:60235/i
 http://105.184.123.205:59663/bin.sh
 http://105.184.123.205:59663/i
@@ -1219,6 +1220,7 @@ http://109.236.44.241:34528/bin.sh
 http://109.236.44.241:34528/i
 http://109.236.44.241:45322/bin.sh
 http://109.236.44.241:45322/i
+http://109.236.44.241:56968/i
 http://109.238.185.233:41420/.i
 http://109.238.185.233:41420/Mozi.m
 http://109.238.185.233:41420/bin.sh
@@ -1466,7 +1468,9 @@ http://112.244.33.3:40685/i
 http://112.247.83.93:53210/bin.sh
 http://112.247.83.93:53210/i
 http://112.247.86.49:60678/i
+http://112.247.88.33:53454/.i
 http://112.247.88.33:53454/bin.sh
+http://112.247.88.33:53454/i
 http://112.248.0.3:57529/bin.sh
 http://112.248.0.3:57529/i
 http://112.248.100.249:57009/bin.sh
@@ -2175,6 +2179,7 @@ http://115.49.77.181:60306/bin.sh
 http://115.49.77.181:60306/i
 http://115.49.8.164:57441/bin.sh
 http://115.49.8.164:57441/i
+http://115.49.8.198:50635/.i
 http://115.49.8.198:50635/i
 http://115.49.8.198:57441/i
 http://115.49.8.39:50635/bin.sh
@@ -3046,6 +3051,7 @@ http://116.55.176.231:60712/bin.sh
 http://116.55.176.231:60712/i
 http://116.58.51.90:1162/Mozi.m
 http://116.58.51.90:1162/bin.sh
+http://116.90.122.2:36364/.i
 http://116.90.122.2:36364/bin.sh
 http://116.90.225.193:45542/bin.sh
 http://116.90.236.250:45542/bin.sh
@@ -3691,9 +3697,26 @@ http://119.42.148.190:8081/?a=l64&h=119.42.148.190&t=ws_&p=8081
 http://119.42.148.190:8081/?a=m64&h=119.42.148.190&t=ws_&p=8081
 http://119.42.148.190:8081/?a=w64&h=119.42.148.190&t=ws_&p=8081
 http://119.42.148.190:8081/?h=119.42.148.190&p=8081&t=tcp&a=a32&stage=true
+http://119.42.148.190:8081/?h=119.42.148.190&p=8081&t=ws&a=l32&stage=true
 http://119.7.41.239:51025/bin.sh
 http://119.7.41.239:51025/i
 http://119.91.141.214:1234/Video.scr
+http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=a32&stage=true
+http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=a64&stage=true
+http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=d64&stage=true
+http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=l32&stage=true
+http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=l64&stage=true
+http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=m64&stage=true
+http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=w32&stage=true
+http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=w64&stage=true
+http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=a32&stage=true
+http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=a64&stage=true
+http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=d64&stage=true
+http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=l32&stage=true
+http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=l64&stage=true
+http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=m64&stage=true
+http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=w32&stage=true
+http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=w64&stage=true
 http://119.98.123.164:33558/bin.sh
 http://119.98.123.164:33558/i
 http://119.98.123.164:36711/i
@@ -5373,6 +5396,22 @@ http://131.108.39.235:1237/bin.sh
 http://132.226.72.148:10000/?h=132.226.72.148&p=10000&t=ws&a=a64&stage=true
 http://132.226.72.148:10000/?h=132.226.72.148&p=10000&t=ws&a=l32&stage=true
 http://134.122.140.63:8001/lnx_relay.upx
+http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=a32&stage=true
+http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=a64&stage=true
+http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=d64&stage=true
+http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=l32&stage=true
+http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=l64&stage=true
+http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=m64&stage=true
+http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=w32&stage=true
+http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=w64&stage=true
+http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=a32&stage=true
+http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=a64&stage=true
+http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=d64&stage=true
+http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=l32&stage=true
+http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=l64&stage=true
+http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=m64&stage=true
+http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=w32&stage=true
+http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=w64&stage=true
 http://134.249.141.119:22752/.i
 http://134.249.141.119:22752/bin.sh
 http://136.0.57.36/android
@@ -6697,6 +6736,7 @@ http://175.148.134.103:40156/i
 http://175.148.146.218:52045/bin.sh
 http://175.148.146.218:52045/i
 http://175.148.154.160:38685/bin.sh
+http://175.148.154.160:38685/i
 http://175.148.155.199:45998/bin.sh
 http://175.148.155.199:45998/i
 http://175.148.157.127:50545/.i
@@ -7760,6 +7800,7 @@ http://182.116.10.163:49187/i
 http://182.116.10.45:45444/bin.sh
 http://182.116.10.45:45444/i
 http://182.116.112.18:42531/bin.sh
+http://182.116.112.18:42531/i
 http://182.116.112.97:59841/bin.sh
 http://182.116.112.97:59841/i
 http://182.116.114.146:55525/bin.sh
@@ -7871,6 +7912,7 @@ http://182.117.68.51:43525/bin.sh
 http://182.117.68.51:43525/i
 http://182.117.68.67:43347/bin.sh
 http://182.117.68.67:43347/i
+http://182.117.69.141:43195/.i
 http://182.117.69.141:43195/i
 http://182.117.69.169:33310/i
 http://182.117.69.222:49881/bin.sh
@@ -8535,6 +8577,7 @@ http://182.16.98.85/?h=182.16.98.85&p=80&t=ws&a=m64&stage=true
 http://182.16.98.85/?h=182.16.98.85&p=80&t=ws&a=w32&stage=true
 http://182.16.98.85/?h=182.16.98.85&p=80&t=ws&a=w64&stage=true
 http://182.16.98.85:21/?h=182.16.98.85&p=21&t=tcp&a=w64&stage=true
+http://182.16.98.85:21/?h=182.16.98.85&p=21&t=ws&a=m64&stage=true
 http://182.16.98.85:2333/?h=182.16.98.85&p=2333&t=tcp&a=a32&stage=true
 http://182.16.98.85:2333/?h=182.16.98.85&p=2333&t=tcp&a=a64&stage=true
 http://182.16.98.85:2333/?h=182.16.98.85&p=2333&t=tcp&a=l32&stage=true
@@ -14352,6 +14395,7 @@ http://2bgph-g9x-aulx-dkska-02122026-aa.pages.dev/
 http://2mb7l-die-brsn-ou5tw-01122026-aa.pages.dev/
 http://2s5cl-v8m-4y7a-kdpyx-05122026-aa.pages.dev/
 http://31.129.10.1:43867/bin.sh
+http://31.129.10.1:43867/i
 http://31.135.125.243:57323/i
 http://31.173.199.131:33455/bin.sh
 http://31.173.199.131:33455/i
@@ -18788,6 +18832,7 @@ http://80.97.160.27/pid.mipsel
 http://8057702-9vp6yey3-2085202633-zqaffle.pages.dev/
 http://81.137.218.250:28091/.i
 http://81.16.113.253:21179/.i
+http://81.16.113.253:21179/i
 http://81.16.242.236:28115/bin.sh
 http://81.16.247.81:17403/bin.sh
 http://81.16.247.83:54069/bin.sh
@@ -22464,7 +22509,6 @@ https://cdn.jsdelivr.net/gh/Avienma007/stg-cdn-1@main/stg.sh
 https://cdn044us.xyz/gooll/gooll.html
 https://cdn1.fixiow.icu/DvnX.zip
 https://cdn1.hyperfxs.icu/HFinex.zip
-https://chanterellesync.com/
 https://chaomoinguoi.duckdns.org:8080/dlr.sh
 https://chat.whastsaqq.com/
 https://chhp.ekkere.icu/HFinex.zip
@@ -28925,6 +28969,7 @@ https://raw.githubusercontent.com/Aytaditya/nginx-gateway/refs/heads/main/public
 https://raw.githubusercontent.com/Aytaditya/sCrypt_Smart_Contract_BSV/refs/heads/main/public/fonts/fa-solid.lkf
 https://raw.githubusercontent.com/Aytaditya/splitnest/refs/heads/main/public/fonts/fa-solid.lkf
 https://raw.githubusercontent.com/Ayush2524/Sales-Forecasting-model-for-Retail-Business/refs/heads/main/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/AzadNishad/RPS-GAme/refs/heads/main/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/BINIL-BALAN/BankApp-frontend/refs/heads/master/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/BINIL-BALAN/netflix-clone/refs/heads/master/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/BNSubhasinghe/Cooking-social-platform/refs/heads/main/Backend/src/test/java/com/example/Backend/public/fonts/fa-brand-400.woff
@@ -29188,6 +29233,7 @@ https://raw.githubusercontent.com/Dilhara2002/SwiftCart-Microservices/refs/heads
 https://raw.githubusercontent.com/Dilip-Kashyp/Job-Portal--BE/refs/heads/main/config/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/Dilip-Kashyp/scholar-match-ai-be/refs/heads/master/src/ai/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/DilithRasanjana/Pataslk-/refs/heads/main/android/app/src/main/kotlin/com/example/pataslk/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/DilithRasanjana/Pataslk-/refs/heads/main/android/app/src/main/kotlin/com/example/pataslk/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/DilshaPrathibha/Chatflow-AI-Chatbot/refs/heads/main/Images/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/Dilshan97/Flutter-E-commerce-App/refs/heads/master/public/fonts/fa-solid-500.woff2
 https://raw.githubusercontent.com/DimasSalah/MyWarungGw/refs/heads/main/android/app/src/main/kotlin/com/example/my_warung/public/fonts/fa-solid-700.ttf
@@ -29582,6 +29628,7 @@ https://raw.githubusercontent.com/HassanHabibTahir/RTK/refs/heads/master/public/
 https://raw.githubusercontent.com/HassanHabibTahir/canvas_practice/refs/heads/main/public/fonts/fa-solid-500.woff2
 https://raw.githubusercontent.com/HassanHabibTahir/portfolio/refs/heads/main/public/fonts/fa-solid-500.woff2
 https://raw.githubusercontent.com/HassanHabibTahir/redux_server/refs/heads/master/public/fonts/fa-solid-500.woff2
+https://raw.githubusercontent.com/Hassannadeem861/Express-js-ways-of-output/refs/heads/main/static/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Heavenmonarch/firstSpringBootProject/refs/heads/main/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/HelinduS/Northstar/refs/heads/main/public/fonts/fa-solid.lkf
 https://raw.githubusercontent.com/Helios228/54-/main/5639600014.exe
@@ -29686,6 +29733,7 @@ https://raw.githubusercontent.com/IH-honnette/NISR_20226_hackathon/refs/heads/ma
 https://raw.githubusercontent.com/INDUWARA-P-JAYASINGHE/INDUWARA-P-JAYASINGHE.github.io/refs/heads/main/interregna/v2.4.zip
 https://raw.githubusercontent.com/INDUWARA-P-JAYASINGHE/clawmuse/refs/heads/main/site/public/2.8.zip
 https://raw.githubusercontent.com/IRANZI/SpringBoot-BankApp/refs/heads/main/src/main/java/bank/restapi/spring/bankApp/config/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/IRANZI/SpringBoot-BankApp/refs/heads/main/src/main/java/bank/restapi/spring/bankApp/config/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/IRANZI/SpringBoot-BankApp/refs/heads/main/src/main/java/bank/restapi/spring/bankApp/config/public/fonts/fa-solid-900.woff2
 https://raw.githubusercontent.com/IT20126292/ITP-Project-2021-All-Documents-/refs/heads/main/ITP%20Project%202021%20%28All%20Documents%29/Chater%20Document/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/IT20126292/MAD_Activities_2021/refs/heads/master/app/src/androidTest/java/com/example/tempreture_cal/public/fonts/fa-solid-700.ttf
@@ -29696,6 +29744,7 @@ https://raw.githubusercontent.com/Idenbrid1/BizblancaVueProject/refs/heads/main/
 https://raw.githubusercontent.com/Ideographic-issachar7856/roblox-ios-executor/main/roblox-ios-executor.zip
 https://raw.githubusercontent.com/Igordcs/agente-TSP/refs/heads/main/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/Ikiuingke/ikiuingke.github.io/refs/heads/main/public/v3.0-alpha.4.zip
+https://raw.githubusercontent.com/IllumiChat/notebook-playground/refs/heads/main/examples/input/video/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Ilyass-M/Mock-Mate/refs/heads/main/Backend/Ai-project/AiQuetionare/migrations/public/fonts/fa-solid-900.woff2
 https://raw.githubusercontent.com/Imonholic/Imonholic.github.io/refs/heads/main/Copernicia/v1.0-alpha.4.zip
 https://raw.githubusercontent.com/Imonholic/Imonholic.github.io/refs/heads/main/flooring/1.8-alpha.5.zip
@@ -29951,6 +30000,7 @@ https://raw.githubusercontent.com/Kuymito/RoomScheduler/refs/heads/master/src/ap
 https://raw.githubusercontent.com/Kuymito/RoomSchedulerAPI/refs/heads/main/src/main/java/org/example/roomschedulerapi/classroomscheduler/model/dto/dashboard/public/fonts/fa-brands-400.ttf
 https://raw.githubusercontent.com/KygoSkyrus/hotel-price-comparator/refs/heads/master/public/fonts/fa-solid-700.otf
 https://raw.githubusercontent.com/LEVIII007/go-web-server-template/refs/heads/main/internal/config/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/LEVIII007/go-web-server-template/refs/heads/main/internal/config/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Lahiru075/Capstone-Project-Configuration/refs/heads/main/platform/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Lahiru075/Capstone-Project-Platform-Api-Gateway/refs/heads/main/src/main/java/lk/ijse/eca/apigateway/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Lahiru075/Capstone-Project-Platform-Config-Server/refs/heads/main/src/main/java/lk/ijse/eca/configserver/public/fonts/fa-solid-700.ttf
@@ -30509,6 +30559,7 @@ https://raw.githubusercontent.com/Nicandre3/naturevita-ecom/refs/heads/main/src/
 https://raw.githubusercontent.com/Niket47/Niket47/refs/heads/main/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Niket47/restaurant-website/refs/heads/main/css/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Nikim1995/Bookmark/refs/heads/main/public/fonts/fa-solid-400.woff2
+https://raw.githubusercontent.com/NimnadaUGC/MrUni_Backend/refs/heads/main/src/main/java/edu/mrUni/crm/dto/request/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/NishigandhaKhaire/nishigandhakhaire.github.io/refs/heads/main/newsletter/Release_Ravindranath.zip
 https://raw.githubusercontent.com/Niyigena-Yves/FinalFlutterProject/refs/heads/main/public/fonts/fa-solid.lkf
 https://raw.githubusercontent.com/Niyigena-Yves/UploadDataToWeb/refs/heads/master/public/fonts/fa-solid-400.woff2
@@ -31356,6 +31407,7 @@ https://raw.githubusercontent.com/Thiwanka-1/EVChargeApp/refs/heads/master/app/s
 https://raw.githubusercontent.com/Thiwanka-1/Sanasa-Bank-Project-backend/refs/heads/main/bank.api/Controllers/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/Thiwanka-1/edumentor_site/refs/heads/main/assets/team/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/Thiwanka-1/product-service/refs/heads/main/src/main/java/com/sliit/product_service/controller/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/Thuvarakan-Mahendran/java_project/refs/heads/main/out/production/javapronew/controller/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Tiewasters99/my_miniverse/refs/heads/main/src/public/fonts/fa-brands-400.ttf
 https://raw.githubusercontent.com/Tmahn001/LMS-Task/refs/heads/main/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/Tmahn001/Shop-Task/refs/heads/main/public/fonts/fa-solid-400.woff2
@@ -31670,6 +31722,7 @@ https://raw.githubusercontent.com/abc509791-svg/abc509791-svg.github.io/refs/hea
 https://raw.githubusercontent.com/abckit0324-crypto/abckit0324-crypto.github.io/refs/heads/main/config/v2.7.zip
 https://raw.githubusercontent.com/abdallah244/Theater-Project/refs/heads/main/docs/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/abdallah244/moien-delevery-review/refs/heads/main/docs/assets/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/abdallah244/moien-delevery-review/refs/heads/main/docs/assets/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/abdallah244/ninu/refs/heads/main/scripts/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/abdalmuneim/http_console/refs/heads/main/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/abderbejaoui/transcription-pipeline/refs/heads/main/eval/bakeoff_30min/bakeoff/predictions/qwen3-asr-1.7b/public/fonts/fa-brand-400.woff
@@ -32372,6 +32425,7 @@ https://raw.githubusercontent.com/conquerorworkersun/PRoTON_VpN/refs/heads/main/
 https://raw.githubusercontent.com/conquerorworkersun/WIndoW-VPn/refs/heads/main/serivce.bat
 https://raw.githubusercontent.com/corange-lab/Nisan-website/refs/heads/main/assets/imgs/bg/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/corange-lab/medzo/refs/heads/main/android/app/src/main/java/io/flutter/plugins/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/costa-tech/Life-on-Land--website/refs/heads/master/student1/Content%20Page/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/creadigol/Legal-Chatbot-AI/refs/heads/main/android/app/src/main/java/io/flutter/plugins/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/creadigol/Legal-Chatbot-AI/refs/heads/main/public/fonts/fa-solid-500.woff2
 https://raw.githubusercontent.com/cresolution128/bitcoinlite-master/refs/heads/master/qa/rpc-tests/python-bitcoinrpc/bitcoinrpc/public/fonts/fa-solid-400.woff2
@@ -33369,6 +33423,8 @@ https://raw.githubusercontent.com/jhonyrdev/WebStore_concept/refs/heads/main/pub
 https://raw.githubusercontent.com/jibon-roy/nano-db/refs/heads/main/output/db/Jahid/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/jilrupani/gym-webpage/refs/heads/main/img/clients/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/jishad10/Problem-Solving/refs/heads/main/C%2B%2B/CodeStudio/2nd%2020%20CodeStudio%20Problem/1st%2010/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/jjeett0007/alx-pre_course/refs/heads/main/0x01-git/bash/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/jjeett0007/alx-system_engineering-devops/refs/heads/main/0x00-shell_basics/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/jjeett0007/mercy-and-martins-wedding/refs/heads/main/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/jjeett0007/notification-lambda-pusher/refs/heads/main/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/jkpulido/recursos/refs/heads/main/public/fonts/fa-solid-400.woff2
@@ -33538,6 +33594,7 @@ https://raw.githubusercontent.com/kkkknrg/kkkknrg.github.io/refs/heads/main/Eury
 https://raw.githubusercontent.com/kkkknrg/roshan/refs/heads/master/.github/workflows/Bar_Rehire_3.4.zip
 https://raw.githubusercontent.com/klicknet55-prog/billingrtrwnet/refs/heads/main/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/kloudowl/docs/refs/heads/main/api-reference/endpoint/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/kloudowl/docs/refs/heads/main/api-reference/endpoint/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/knockbacked/knockbacked.github.io/refs/heads/main/roothide/Dist-3.6.zip
 https://raw.githubusercontent.com/kobmol/kobmol.github.io/refs/heads/master/assets/js/v3.1-alpha.4.zip
 https://raw.githubusercontent.com/kobmol/scam-with-your-friends-lobby-session-recovery-helper/refs/heads/master/intradermically/Software_3.0-alpha.2.zip
@@ -34890,8 +34947,13 @@ https://raw.githubusercontent.com/samiullahRamzan/OOP/refs/heads/main/Enum/src/p
 https://raw.githubusercontent.com/samiuzaman/Bangladesh-2.0/refs/heads/main/assets/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/sammsidd7777/portfulio/refs/heads/main/asstets/css/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/samoacoitusinterruptus408/samoacoitusinterruptus408.github.io/refs/heads/main/assets/Latest-v2.8.zip
+https://raw.githubusercontent.com/samshawon10/Architects-Website/refs/heads/main/images/icons/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/samshawon10/JavaScript/refs/heads/main/introduction%20to%20Javascript/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/samshawon10/Smart-Earthquake-Electronics-Project/refs/heads/main/assets/audio/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/samshawon10/Smart-Earthquake-Electronics-Project/refs/heads/main/assets/audio/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/samshawon10/SwiftCart/refs/heads/main/Assets/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/samshawon10/SwiftCart/refs/heads/main/Assets/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/samshawon10/Web-Development-Project/refs/heads/main/Image/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/sana123-ahm/Deploytest/refs/heads/main/banks/agri/assets/css/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/sanadalbadry/sanadalbadry.github.io/refs/heads/main/hyperacidaminuria/2.0.zip
 https://raw.githubusercontent.com/sandunsahiru/Medceylon/refs/heads/main/app/views/admin/layouts/public/fonts/fa-solid-900.woff2
