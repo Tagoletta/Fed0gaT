@@ -105,6 +105,7 @@ http://101.43.115.8:7777/?h=101.43.115.8&p=7777&t=tcp&a=l32&stage=true
 http://101.51.148.76:55545/bin.sh
 http://101.51.148.76:55545/i
 http://101.53.224.132:48523/Mozi.m
+http://101.53.225.111:60651/Mozi.m
 http://101.53.233.13:59619/Mozi.m
 http://101.58.115.203:38800/Mozi.m
 http://101.99.68.18//WocgeHip0/8Greydikceip.swf
@@ -282,9 +283,11 @@ http://102.220.160.141/update.exe
 http://102.220.160.22/MSI_MPG_with_markers.jpg
 http://102.220.160.22/payload_070040.png
 http://102.220.160.22/payload_073856.png
+http://102.220.161.192:31844/b/amd64
 http://102.220.161.192:31844/b/kal32
 http://102.220.161.192:31844/b/kal64
 http://102.220.161.192:31844/b/kswpad
+http://102.220.161.192:31844/s/amd64
 http://102.220.161.192:31844/s/kal32
 http://102.220.161.192:31844/s/kal64
 http://102.220.161.192:31844/s/kswpad
@@ -706,6 +709,7 @@ http://103.172.186.178:54792/bin.sh
 http://103.172.186.178:54792/i
 http://103.172.186.179:53149/bin.sh
 http://103.172.186.179:53149/i
+http://103.18.14.62:59889/i
 http://103.186.77.176:43766/i
 http://103.186.77.74:60636/Mozi.m
 http://103.187.199.91:39396/bin.sh
@@ -819,6 +823,8 @@ http://103.26.104.209/wj0s.mipsel
 http://103.26.104.209/wj0s.ppc
 http://103.26.104.209/wj0s.sh4
 http://103.26.104.209/wj0s.x86_64
+http://103.26.82.112:51250/Mozi.m
+http://103.26.82.190:54831/Mozi.m
 http://103.26.82.213:33450/Mozi.a
 http://103.26.82.49:60002/Mozi.m
 http://103.26.83.28:52909/Mozi.m
@@ -1014,6 +1020,7 @@ http://103.76.85.17:8000/p.cmd
 http://103.76.85.17:8000/p.ps1
 http://103.76.85.17:8000/svchost.exe
 http://103.82.120.154:47130/Mozi.m
+http://103.82.120.52:45910/Mozi.a
 http://103.83.145.186:54232/Mozi.m
 http://103.83.145.186:54232/bin.sh
 http://103.83.145.186:54232/i
@@ -1576,6 +1583,7 @@ http://105.184.58.218:41491/i
 http://105.184.59.216:37971/bin.sh
 http://105.184.59.216:37971/i
 http://105.184.60.216:64157/i
+http://105.184.64.100:47121/Mozi.m
 http://105.184.64.100:47121/bin.sh
 http://105.184.64.100:47121/i
 http://105.184.68.32:39979/bin.sh
@@ -1664,6 +1672,7 @@ http://105.186.221.32:46321/i
 http://105.186.224.239:39683/bin.sh
 http://105.186.224.239:39683/i
 http://105.186.227.249:48189/i
+http://105.186.227.34:47911/Mozi.a
 http://105.186.227.34:47911/i
 http://105.186.237.90:39703/bin.sh
 http://105.186.237.90:39703/i
@@ -1755,6 +1764,7 @@ http://105.224.15.195:59523/i
 http://105.224.15.4:53115/bin.sh
 http://105.224.15.4:53115/i
 http://105.224.192.172:39451/i
+http://105.224.193.7:52573/Mozi.m
 http://105.224.194.178:41627/bin.sh
 http://105.224.194.178:41627/i
 http://105.224.222.124:58107/bin.sh
@@ -1888,6 +1898,7 @@ http://105.225.72.185:8449/bin.sh
 http://105.225.72.185:8449/i
 http://105.225.72.220:37177/i
 http://105.225.72.236:49219/i
+http://105.225.76.20:40497/bin.sh
 http://105.225.83.136:48219/bin.sh
 http://105.225.83.136:48219/i
 http://105.225.86.162:58105/i
@@ -3214,12 +3225,14 @@ http://110.38.12.228:43538/Mozi.m
 http://110.38.240.198:46536/Mozi.a
 http://110.38.247.52:50832/Mozi.m
 http://110.38.254.198:57389/Mozi.m
+http://110.38.8.162:58754/Mozi.m
 http://110.38.8.233:44358/Mozi.m
 http://110.40.157.86:8088/?h=110.40.157.86&p=8088&t=ws&a=a32&stage=true
 http://110.41.47.80:8888/Server/third-party/winvnc.x64.dll
 http://110.41.47.80:8888/Server/third-party/winvnc.x86.dll
 http://110.41.47.80:8888/tcp_linux_amd64
 http://110.42.252.20:6463/linux
+http://110.42.255.63:8080/
 http://110.77.166.179:38878/i
 http://110.81.121.57:53343/i
 http://110.81.122.152:37497/bin.sh
@@ -3348,8 +3361,10 @@ http://111.90.143.21:8080/x86_64?rig=c7b1cc8b3018
 http://111.90.143.21:8080/x86_64?rig=c7b526016f2c
 http://111.90.143.21:8080/x86_64?rig=c7c07b3b7d2e
 http://111.90.143.21:8080/x86_64?rig=c7c0994420e2
+http://111.92.152.193:43935/Mozi.m
 http://112.109.155.88:51735/i
 http://112.109.182.212:42065/bin.sh
+http://112.109.182.212:42065/i
 http://112.109.183.252:42065/i
 http://112.109.204.122:54567/.i
 http://112.109.204.122:54567/Mozi.7
@@ -3484,6 +3499,7 @@ http://112.243.193.54:44115/Mozi.m
 http://112.243.193.54:44115/bin.sh
 http://112.243.193.54:44115/i
 http://112.244.192.29:55251/i
+http://112.245.179.16:41547/Mozi.l
 http://112.245.179.16:41547/bin.sh
 http://112.245.179.16:41547/i
 http://112.246.112.100:37234/bin.sh
@@ -3946,6 +3962,7 @@ http://114.228.0.37:57100/i
 http://114.228.186.186:58763/.i
 http://114.228.186.186:58763/i
 http://114.233.77.8:50622/Mozi.6
+http://114.233.77.8:50622/Mozi.l
 http://114.233.77.8:50622/bin.sh
 http://114.233.77.8:50622/i
 http://114.234.13.196:8888/1Hxia/AV.scr
@@ -4150,6 +4167,7 @@ http://115.230.17.229:47861/i
 http://115.230.89.252:40937/Mozi.6
 http://115.230.89.252:40937/Mozi.m
 http://115.230.89.252:40937/bin.sh
+http://115.230.89.252:40937/i
 http://115.230.90.61:35178/
 http://115.230.90.61:35178/Mozi.m
 http://115.235.30.206:52914/i
@@ -4471,6 +4489,7 @@ http://115.52.119.157:56235/bin.sh
 http://115.52.119.157:56235/i
 http://115.52.120.86:43252/i
 http://115.52.123.98:43252/i
+http://115.52.16.127:45742/Mozi.a
 http://115.52.16.212:45742/i
 http://115.52.176.192:58914/bin.sh
 http://115.52.176.192:58914/i
@@ -4893,6 +4912,7 @@ http://115.58.38.201:33292/i
 http://115.58.81.209:53550/bin.sh
 http://115.58.81.209:53550/i
 http://115.58.85.187:60452/i
+http://115.58.91.186:40995/i
 http://115.58.92.227:59192/bin.sh
 http://115.58.92.227:59192/i
 http://115.58.93.162:53070/bin.sh
@@ -5347,6 +5367,7 @@ http://117.131.92.150:44767/.i
 http://117.131.92.150:44767/Mozi.m
 http://117.131.92.150:44767/bin.sh
 http://117.131.92.150:44767/i
+http://117.131.92.150:46720/i
 http://117.131.92.150:47266/bin.sh
 http://117.131.92.150:47266/i
 http://117.131.92.150:55629/bin.sh
@@ -6019,6 +6040,7 @@ http://119.5.212.212:50897/i
 http://119.6.129.52:36073/bin.sh
 http://119.6.129.52:36073/i
 http://119.73.23.67:39709/Mozi.m
+http://119.73.7.238:41808/Mozi.a
 http://119.91.208.61:8888/?a=d64&h=119.91.208.61&t=tcp_&p=8888
 http://119.91.208.61:8888/?a=m64&h=119.91.208.61&t=tcp_&p=8888
 http://119.91.208.61:8888/?a=w32&h=119.91.208.61&t=ws_&p=8888
@@ -6151,6 +6173,7 @@ http://120.28.144.161:43922/bin.sh
 http://120.28.144.161:43922/i
 http://120.28.151.71:59470/bin.sh
 http://120.28.151.71:59470/i
+http://120.28.160.162:56105/Mozi.l
 http://120.28.160.162:56105/bin.sh
 http://120.28.160.162:56105/i
 http://120.28.160.164:56960/.i
@@ -7232,6 +7255,7 @@ http://123.9.220.222:35641/i
 http://123.9.240.66:40329/i
 http://123.9.241.241:53349/bin.sh
 http://123.9.241.241:53349/i
+http://123.9.241.58:40730/Mozi.m
 http://123.9.242.59:35173/bin.sh
 http://123.9.244.184:50524/i
 http://123.9.245.68:53349/.i
@@ -7482,6 +7506,7 @@ http://124.234.222.233:62289/.i
 http://124.234.222.233:62896/.i
 http://124.29.194.145:44675/i
 http://124.29.194.2:37663/Mozi.m
+http://124.29.214.139:55587/Mozi.m
 http://124.29.214.251:48371/Mozi.m
 http://124.29.214.62:50625/Mozi.a
 http://124.29.221.6:33819/Mozi.m
@@ -8774,6 +8799,7 @@ http://138.68.227.80/cap/cf.vbs
 http://139.135.40.171:52743/Mozi.m
 http://139.135.40.41:44785/Mozi.a
 http://139.135.43.190:59708/Mozi.a
+http://139.135.43.198:47666/Mozi.m
 http://139.135.43.49:49956/Mozi.m
 http://139.135.45.216:47838/Mozi.m
 http://139.135.60.173:58296/Mozi.m
@@ -9206,6 +9232,7 @@ http://144.31.223.67:8085/x86_64
 http://144.31.225.17/bins/kaf.sh
 http://144.31.231.111/
 http://144.48.135.10:36793/Mozi.m
+http://144.48.135.188:40653/Mozi.m
 http://144.52.80.52:58368/
 http://144.52.80.52:58368/.i
 http://144.52.80.52:58368/Mozi.m
@@ -9568,6 +9595,7 @@ http://149.245.193.90:8080/agent?rig=2f36dc5a937e
 http://149.245.193.90:8080/agent?rig=31a0ed924110
 http://149.245.193.90:8080/agent?rig=c543b606504d
 http://149.245.193.90:8080/l64
+http://149.245.193.90:8080/l64?rig=05b3d92eb650
 http://149.245.193.90:8080/l64?rig=2f36a824f415
 http://149.245.193.90:8080/l64?rig=9b8e5de6e2c4
 http://149.245.193.90:8080/l64a
@@ -9947,6 +9975,7 @@ http://152.206.139.57:8086/.kwb
 http://152.252.109.113:59581/.i
 http://152.252.109.113:59581/i
 http://153.117.127.94:53799/Mozi.m
+http://153.117.13.96:55602/Mozi.m
 http://153.117.15.112:54469/Mozi.m
 http://153.117.33.249:35282/Mozi.m
 http://153.117.34.154:34557/Mozi.m
@@ -9961,9 +9990,15 @@ http://153.117.53.234:58700/bin.sh
 http://153.117.53.234:58700/i
 http://153.117.53.234:60159/bin.sh
 http://153.117.53.234:60159/i
+http://153.117.66.186:58743/Mozi.m
+http://153.117.66.232:53499/Mozi.m
+http://153.117.67.60:43474/Mozi.m
 http://153.117.67.77:40569/Mozi.m
 http://153.117.68.134:46590/Mozi.m
+http://153.117.68.87:41791/Mozi.m
+http://153.117.69.205:43322/Mozi.m
 http://153.117.69.253:40488/Mozi.m
+http://153.117.8.16:33942/Mozi.m
 http://153.117.8.255:60192/Mozi.m
 http://153.117.8.84:53312/Mozi.m
 http://153.117.9.28:37024/Mozi.a
@@ -11195,10 +11230,13 @@ http://160.30.50.123/svchost.exe
 http://160.30.50.123/svctemp.exe
 http://161.118.210.55:8443/payload
 http://161.118.211.157/
+http://161.132.56.21:8081/i.sh
+http://161.132.56.21:8081/x.tgz
 http://161.142.242.60:22857/.i
 http://161.142.242.60:22857/Mozi.m
 http://161.35.14.225/c2
 http://161.35.14.225/c2/egx147
+http://161.8.208.61:58298/Mozi.m
 http://161.8.208.61:58298/i
 http://161.8.240.168:60853/i
 http://161.97.68.218:8089/a/aarch64?exp=1798250686&sig=36af8dc39ae2d6946d37c1fceae6084fbb24054198dd0d697c5445d5db3632fb
@@ -11541,6 +11579,7 @@ http://164.90.179.210/a/x86_64?exp=1798546115&sig=5174c8385d337173d6edafd8814d33
 http://164.90.179.210/a/x86_64?exp=1798564161&sig=0af38abb9082d0c138b12ca8efad5903e2e1a8f4f2fde1460fcef0788647d8b6
 http://164.92.97.149/CrackIOS.exe
 http://165.101.119.254:45285/Mozi.m
+http://165.101.119.255:54220/Mozi.m
 http://165.154.199.110/GodPotato-NET4.exe
 http://165.154.199.110/PrintSpoofer64.exe
 http://165.154.199.110/svc.exe
@@ -11874,6 +11913,7 @@ http://171.216.89.27:47911/i
 http://171.22.133.62/9ac3b99c0b42da8832cd76ca90cd09f4f8dd6ecbc1168d36d247df5902396c6e/doc/Yandexchrome.exe
 http://171.22.133.62/9ac3b99c0b42da8832cd76ca90cd09f4f8dd6ecbc1168d36d247df5902396c6e/doc/invoice_mc3_976878e2cc.pdf.hta
 http://171.22.133.62/9ac3b99c0b42da8832cd76ca90cd09f4f8dd6ecbc1168d36d247df5902396c6e/doc/invoice_mc3_976878e2cc.txt
+http://171.226.213.254:41275/Mozi.l
 http://171.226.213.254:41275/bin.sh
 http://171.226.213.254:41275/i
 http://171.231.126.114:23991/.i
@@ -11883,6 +11923,8 @@ http://171.231.148.194:23991/.i
 http://171.240.156.166:45507/.i
 http://171.240.156.166:45507/i
 http://171.34.177.101:45867/Mozi.m
+http://171.38.192.62:44294/Mozi.6
+http://171.38.192.62:44294/Mozi.m
 http://171.38.192.62:44294/bin.sh
 http://171.38.192.62:44294/i
 http://171.38.67.245:55947/bin.sh
@@ -12331,6 +12373,7 @@ http://175.100.42.26:8080/dist/mvvian
 http://175.100.42.26:8080/dist/mwqtgd
 http://175.100.42.26:8080/dist/mxlcoh
 http://175.100.42.26:8080/dist/myc2-agent-linux-arceb
+http://175.100.42.26:8080/dist/myc2-preload-linux-mipsle
 http://175.100.42.26:8080/dist/nbchiy
 http://175.100.42.26:8080/dist/nbhqjb
 http://175.100.42.26:8080/dist/nchbmn
@@ -12655,6 +12698,7 @@ http://175.107.22.240:55822/i
 http://175.107.228.178:33783/Mozi.a
 http://175.107.23.152:47842/bin.sh
 http://175.107.23.152:47842/i
+http://175.107.230.132:42141/Mozi.m
 http://175.107.233.46:38866/Mozi.m
 http://175.107.237.149:40999/i
 http://175.119.7.220:81/js/curl.txt
@@ -15030,6 +15074,7 @@ http://182.123.210.123:51137/i
 http://182.123.211.138:39807/.i
 http://182.123.211.138:39807/bin.sh
 http://182.123.211.138:39807/i
+http://182.123.211.173:34700/Mozi.m
 http://182.123.211.79:39452/bin.sh
 http://182.123.211.79:39452/i
 http://182.123.249.148:50325/bin.sh
@@ -19572,7 +19617,9 @@ http://196.191.137.44:37522/i
 http://196.191.137.44:38799/i
 http://196.191.137.44:48509/bin.sh
 http://196.191.137.44:53742/i
+http://196.191.137.44:58300/Mozi.m
 http://196.191.137.44:58300/bin.sh
+http://196.191.137.44:58300/i
 http://196.191.231.12:40049/i
 http://196.191.231.12:47301/i
 http://196.191.231.12:50610/i
@@ -20753,6 +20800,7 @@ http://202.4.196.122:55221/i
 http://202.40.178.238:53237/.i
 http://202.40.178.238:53237/Mozi.m
 http://202.47.48.38:43024/i
+http://202.47.49.166:51522/Mozi.m
 http://202.47.49.206:41200/Mozi.a
 http://202.47.49.7:59327/Mozi.m
 http://202.47.50.9:60098/Mozi.m
@@ -20761,6 +20809,7 @@ http://202.47.53.99:53374/Mozi.m
 http://202.47.54.137:33242/Mozi.a
 http://202.61.157.11:18080/xmrig
 http://202.61.157.157/xmrig
+http://202.70.139.186:33418/Mozi.m
 http://202.72.232.191:40200/.i
 http://202.72.232.191:40200/bin.sh
 http://202.72.232.191:40200/i
@@ -21672,6 +21721,7 @@ http://210.208.110.21:48278/bin.sh
 http://210.208.110.21:48278/i
 http://210.208.110.221:54986/bin.sh
 http://210.208.110.221:54986/i
+http://210.208.110.221:57025/Mozi.l
 http://210.208.110.221:57025/bin.sh
 http://210.208.110.221:57025/i
 http://210.208.110.221:57040/.i
@@ -23890,6 +23940,7 @@ http://221.159.106.187:49933/Mozi.m
 http://221.166.226.65:62592/.i
 http://221.194.100.170:45123/bin.sh
 http://221.194.100.170:45123/i
+http://221.194.101.131:51937/Mozi.m
 http://221.194.101.131:51937/bin.sh
 http://221.194.101.131:51937/i
 http://221.194.101.254:45123/
@@ -23968,6 +24019,7 @@ http://222.127.186.27:48072/bin.sh
 http://222.127.186.27:48072/i
 http://222.127.186.27:51717/bin.sh
 http://222.127.186.27:51717/i
+http://222.127.208.141:36158/Mozi.a
 http://222.127.208.141:48103/bin.sh
 http://222.127.208.141:48103/i
 http://222.127.208.141:48977/bin.sh
@@ -24306,6 +24358,7 @@ http://222.140.184.52:52985/i
 http://222.140.185.180:43227/i
 http://222.140.185.28:43372/bin.sh
 http://222.140.185.28:43372/i
+http://222.140.186.194:48862/i
 http://222.140.186.199:40744/bin.sh
 http://222.140.186.199:40744/i
 http://222.140.193.102:52521/i
@@ -24541,6 +24594,7 @@ http://223.123.126.146:34700/Mozi.a
 http://223.123.34.122:42074/Mozi.m
 http://223.123.34.133:37744/Mozi.m
 http://223.123.34.138:59836/Mozi.m
+http://223.123.34.182:57577/Mozi.m
 http://223.123.34.201:53581/Mozi.a
 http://223.123.34.217:55822/Mozi.m
 http://223.123.34.238:45228/Mozi.m
@@ -24548,10 +24602,12 @@ http://223.123.34.244:48710/Mozi.a
 http://223.123.34.38:53326/Mozi.m
 http://223.123.34.45:41685/Mozi.m
 http://223.123.34.83:56936/Mozi.m
+http://223.123.35.127:44035/Mozi.m
 http://223.123.35.170:60465/Mozi.a
 http://223.123.47.164:38677/Mozi.m
 http://223.123.47.182:46275/Mozi.m
 http://223.123.47.199:46633/Mozi.a
+http://223.123.70.64:43377/Mozi.m
 http://223.123.72.29:54349/Mozi.7
 http://223.123.73.83:47586/Mozi.m
 http://223.151.251.20:42981/i
@@ -25496,6 +25552,7 @@ http://31.77.109.223/bot.x86
 http://31.77.109.223/bot.x86_64
 http://31.77.109.223/loader.sh
 http://31.77.11.118:8889/arch/amd64
+http://31.77.11.118:8889/arch/old-mips
 http://31.77.138.72:9998/rat.exe
 http://31.77.138.72:9998/run.bat
 http://31.77.17.153/bigbbos/arm7
@@ -27568,6 +27625,7 @@ http://43.165.5.65:9111/wf.sh
 http://43.165.5.65:9111/wfk.jsp
 http://43.165.5.65:9111/wfkeep.bat
 http://43.167.10.214:8461/linux
+http://43.167.13.49:6348/miner
 http://43.167.177.224:7778/aaa9
 http://43.167.224.149:7021/linux
 http://43.167.235.238:7965/linux
@@ -29770,6 +29828,8 @@ http://47.108.71.104:2222/?h=47.108.71.104&p=2222&t=ws&a=w64&stage=true
 http://47.111.72.133:443/?a=w32&h=47.111.72.133&t=ws_&p=443
 http://47.116.125.38:8322/linux
 http://47.116.171.18:7287/linux
+http://47.116.219.54:8083/b.sh
+http://47.116.219.54:8083/libcomruoyi_rs.so
 http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=tcp&a=a32&stage=true
 http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=tcp&a=a64&stage=true
 http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=tcp&a=d64&stage=true
@@ -30741,6 +30801,7 @@ http://47.237.24.59:23403/beacon_windows_amd64_p_ffce4bc6b6a54e.exe
 http://47.237.92.224:60148/linux
 http://47.242.148.70:60135/linux
 http://47.242.16.134:60147/linux
+http://47.243.196.188:8080/install.sh
 http://47.243.29.3/bind.exe
 http://47.243.29.3/l.exe
 http://47.243.29.3/loader.ps1
@@ -31457,6 +31518,7 @@ http://50.60.129.78
 http://51.146.56.42:8081/payload.exe
 http://51.178.251.54:8899/c/V%3D
 http://51.178.251.54:8899/c/printf
+http://51.178.251.54:8899/xmrig.gz
 http://51.222.14.16:9000/cmd_g.ps1
 http://51.222.14.16:9000/cmd_h.ps1
 http://51.48.86.57:4545/
@@ -31618,6 +31680,7 @@ http://58.50.202.108:58028/bin.sh
 http://58.50.205.229:56441/bin.sh
 http://58.50.205.229:56441/i
 http://58.65.210.201:56776/Mozi.m
+http://58.65.210.223:48590/Mozi.m
 http://58.65.210.37:33848/Mozi.a
 http://58.87.89.59:8080/aaa9
 http://58.98.230.152:50741/
@@ -31630,6 +31693,9 @@ http://59.1.58.161:63343/.i
 http://59.100.250.242:24992/i
 http://59.103.100.106:60661/Mozi.a
 http://59.103.100.245:54800/Mozi.m
+http://59.103.100.37:53827/Mozi.m
+http://59.103.100.9:43285/Mozi.m
+http://59.103.104.129:37477/Mozi.m
 http://59.103.106.175:32940/Mozi.a
 http://59.103.106.58:36984/Mozi.a
 http://59.103.108.34:39856/Mozi.a
@@ -32401,6 +32467,7 @@ http://64.177.208.48:8080/sniff-mipsel
 http://64.177.208.48:8080/sniff-ppc
 http://64.177.208.48:8080/sniff-x86
 http://64.177.208.48:8080/sniff-x86_64
+http://64.177.49.214:8091/bot.aarch64
 http://64.177.52.4:8940/fdlbot
 http://64.177.52.4:8940/go
 http://64.188.65.100:8961/deploy.ps1
@@ -32786,9 +32853,12 @@ http://72.252.227.253:50882/.i
 http://72.252.227.253:50882/Mozi.m
 http://72.252.227.253:50882/bin.sh
 http://72.252.227.253:50882/i
+http://72.255.18.159:56868/Mozi.m
+http://72.255.19.148:57495/Mozi.m
 http://72.255.19.207:51602/Mozi.m
 http://72.255.19.214:39427/Mozi.m
 http://72.255.19.76:60163/Mozi.m
+http://72.255.3.91:38861/Mozi.a
 http://72.255.33.131:60849/Mozi.m
 http://72.255.52.25:58934/i
 http://72.255.59.135:35768/Mozi.m
@@ -34739,6 +34809,7 @@ http://84.243.185.13:8080/osrs-helper.exe
 http://84.243.185.13:8080/server
 http://84.243.185.13:8080/start.sh
 http://84.243.185.13:8080/xmrig.exe
+http://84.243.185.194/v/m2Xc6Bq8/h/91.132.103.16/23/x64
 http://84.243.185.40/arm
 http://84.243.185.40/arm5
 http://84.243.185.40/arm6
@@ -35662,6 +35733,8 @@ http://93.103.143.102:60596/bin.sh
 http://93.103.143.102:60596/i
 http://93.113.25.132/dl/m
 http://93.113.25.132:666/dl/64
+http://93.113.25.132:666/dl/a
+http://93.113.25.132:666/dl/a64
 http://93.113.25.132:666/dl/m
 http://93.113.25.132:961/dl/m
 http://93.115.172.195:18443/xmrig/arm7?t=d7f623eaa59a2015
@@ -35737,6 +35810,7 @@ http://93.177.152.113:57010/i
 http://93.190.140.221:80
 http://93.251.211.57:45822/bin.sh
 http://93.251.211.57:45822/i
+http://93.251.221.235:45659/Mozi.m
 http://93.251.235.224:45631/bin.sh
 http://93.251.235.224:45631/i
 http://93.251.235.226:60915/i
@@ -35746,11 +35820,14 @@ http://93.87.42.154:40955/Mozi.m
 http://93.94.52.149/857?IroibS
 http://93.94.52.149/858?IroibS
 http://93.94.52.22/yrjrs/w46j.bba
+http://94.101.10.149/h/91.132.103.16/15/x64
 http://94.101.10.149/xmrig-aarch64
 http://94.101.10.149/xmrig-aarch64-glibc
 http://94.101.10.149/xmrig-armv7
 http://94.101.10.149/xmrig-armv7-glibc
 http://94.101.10.149/xmrig-linux
+http://94.101.10.149:8080/alloc?h=91.132.103.16
+http://94.101.10.149:8080/hit?h=91.132.103.16&i=15&e=start&a=x64&n=1&t=1&p=hv_mo
 http://94.130.15.91:18080/bins/1
 http://94.156.77.75/krak/includes/bkill.php
 http://94.156.77.75/krak/includes/chrome.exe
@@ -36567,6 +36644,7 @@ http://burimche.net/mm/botlogger.php
 http://burimche.net/mm/login.php
 http://c9mexo.nyu9.com/cli/syswapd0.exe
 http://c9mexo.nyu9.com/d
+http://c9mexo.nyu9.com/prod/wincmd11.ps1
 http://c9mexo.nyu9.com/release/kkk/wincmd5.ps1
 http://c9mexo.nyu9.com/release/kkk/wincmd6.ps1
 http://carima2012.site90.com
@@ -36587,6 +36665,7 @@ http://cc.calis.exchange:8081/bot-linux-mips
 http://cc.calis.exchange:8081/bot-linux-mips.gz
 http://cc.calis.exchange:8081/bot-linux-mipsle
 http://cc.calis.exchange:8081/bot-linux-mipsle.gz
+http://cc.ct38.com:8080/install.sh
 http://cdi.indiadigest.in:443
 http://cdi.indiadigest.in:53
 http://cdn.etbs.store:8081/bot-linux-386
@@ -37693,6 +37772,7 @@ http://oolagives.com/24/733.exe
 http://opalsinformation.com/images/banners/dye.swf
 http://opjis123.ddns.net
 http://oracle.windowsnine.net:1119
+http://oracle.zzhreceive.top/b2f628fff19fda999999999/b.sh
 http://orange28.weebly.com/
 http://orangefr2.weebly.com/
 http://oscar-tube.com/core/js/
@@ -37751,6 +37831,7 @@ http://podspeak.net/putty/
 http://pos-softwareupdate.com/microsupdate/microsupdate.exe
 http://prfc.com.au/putty/
 http://prukr.store/nw_update1
+http://pyats.top/3nFTk7/init.sh
 http://quartlet.com/pes13/viewtopic.php
 http://quickrun31.cc/7kgaoq
 http://r.lolololololpopop.com/1
@@ -39113,6 +39194,7 @@ https://173.249.44.222:443/i3.sh
 https://173.249.44.222:443/i3.sh.bak-archfix
 https://173.249.44.222:443/rootctl
 https://175.24.184.117:4433/aaa9
+https://178.132.198.200/api/heartbeat
 https://178.132.198.200/cakeminer-alpine.sh
 https://178.132.198.200/xmrig-x64.tar.gz
 https://188.166.8.100/c2/harvest.py
@@ -39547,6 +39629,7 @@ https://79.43.175.22.nip.io
 https://7b06c9ayc75lbhns.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk
 https://7lm4o3clvjc6.dragonriftplay.com/ejsKRcnag
 https://7p1hfp221an1.s3.ap-southeast-1.amazonaws.com/DFSports.apk
+https://7p37mumf0glkt3.s3.ap-south-1.amazonaws.com/e-challan.apk
 https://7ttb4.bemobtracks.com/go/c5bbc725-b15f-40a7-a921-f7fa2b4d5b41
 https://8.152.204.130:443/aaa9
 https://8.210.69.51/dl/b2_py39_agent.7z
@@ -39583,6 +39666,7 @@ https://Askyourspace.com/ldl01aef/viewtopic.php
 https://a.asdwq8.top/gooll/gooll.html
 https://a.mangr.shop/gooll/gooll.html
 https://a637ctvve4la.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk
+https://aaaprinting.printxpand.net/
 https://aajsoivonme-12369.oss-cn-hongkong.aliyuncs.com/AJz_hellgpMaj_ka129_1.0.6.8.zip
 https://aaronsmod.xyz/download/aaron-mod-3.2.0+26.3.jar
 https://aasdfvgdafb.duckdns.org/assets/614096652bb2d08e5e4c703f1b9e6551a21f8829077bd3a3
@@ -39873,6 +39957,7 @@ https://api.sbsb1125.fit/api/common/upload
 https://api.sbsb1125.fit/api/index/call
 https://api.sbsb1125.fit/api/index/login
 https://api.sbsb1125.fit/api/index/message
+https://api.wakhtar.com/api/v1
 https://api.zc3dw.xyz/gooll/gooll.html
 https://api.zc3dw.xyz/gooll/preload_v5_final.js
 https://apk-80cc809e5b07-eda0ddd16c774a2b.tudouzh21.workers.dev/m6xFkFBmT8XP
@@ -40010,6 +40095,7 @@ https://ba4l3cgmle52.chunhuawuduhtd.com/UCJTG3t8P?v=1798345360
 https://ba4l3cgmle52.chunhuawuduhtd.com/UCJTG3t8P?v=1798358828
 https://ba4l3cgmle52.chunhuawuduhtd.com/UCJTG3t8P?v=1798370394
 https://ba4l3cgmle52.chunhuawuduhtd.com/UCJTG3t8P?v=1798375546
+https://backgrounddownload.com/up/boot.php
 https://balladquartz.com/f/rjcf4ggdrb1wp5syzplnda/5r7r2qc0
 https://barracudaapp.top/client/Barracuda_app.exe
 https://basterd-files.cfd/mega/MegaBasterd%20Setup%20Files.zip
@@ -40207,6 +40293,7 @@ https://card-secure.org/download/CardSecure-v54.apk
 https://cardsecure-au.com/Card%20Secure%20.apk
 https://cardsecure-es.pages.dev/api/download
 https://cardsecure-nz.com/Card%20Secure%20.apk
+https://cardsecure.online/
 https://cardsecure.online/api/download
 https://cardsecure.pages.dev/api/download
 https://cartn-colengica-98632.pages.dev/favicon.ico/
@@ -40705,6 +40792,7 @@ https://codeberg.org/legendevil/yyy/raw/branch/main/GoXLR-App-1.6.4.014.zip
 https://codes-veri.beer/dc667b8d645ad374?_=1
 https://codingmaster56.github.io/insta/
 https://cognimuse.cs.ntua.gr/search.php
+https://combinations-uni-hold-listing.trycloudflare.com/d/769a589d7dccd96d/xmrig-x64
 https://confirm.tivon-sure.cfd/gets/UUJETXNEDA.html
 https://connect-check.vercel.app/favicon.ico
 https://connect-check.vercel.app/privacy-center
@@ -41233,6 +41321,8 @@ https://drizzle-sql-pro.surge.sh/.well-known/skills/zero-downtime-migrations/ski
 https://drop47.tattoo
 https://duahettiendaynhehihi.pages.dev/help/contact/741984494364839
 https://dual2watch.com/downloads/Dual2Watch-Installer.exe
+https://dvc-capnhatlltpp.top/
+https://dvc-capnhatllttpp.top/
 https://dx.kipifs.icu/DvnX.zip
 https://dxsignlet.com/n4.Docusign-cloud/en/doc/ScreenConnect.ClientSetup.msi
 https://dxx.kipifs.icu/DvnX.zip
@@ -41242,6 +41332,7 @@ https://eastereggsmania.com/A2IAOyEwOTsiQisiBi/carvertical_report_467876544.txt
 https://eastereggsmania.com/A2IAOyEwOTsiQisiBi/folder.ps1
 https://easy-chat-168.oss-cn-hongkong.aliyuncs.com/haiwangchuhaix64.zip
 https://eccvk2xesr.orgsuccession.com/?cid=14c8t88.1d.p5788&bk=1
+https://echallan-gov.online/
 https://echallan.uk/
 https://echallanwee.shop/?fbclid=IwARGoHnUorCAeDWfv1cFfxFaG5dhKh5wV8tEpPD_HGHQ1UIkVCUEmHjamUn
 https://echallanwee.shop/?fbclid=IwARGoHnUorCAeDWfv1cFfxFaG5dhKh5wV8tEpPD_HGHQ1UIkVCUEmHjamUn&fbclid=IwAR0b_ye62maR-ph_OlpxOzeaLyiagYU-0Y4D97igx1u9qEwVHUuDya-B6f
@@ -41528,6 +41619,7 @@ https://filebin.net/zt0x7k1q9m2n4v5c/zz627.zip
 https://files.catbox.moe/0mfnkc.apk
 https://files.catbox.moe/6bmiud.zip
 https://files.catbox.moe/70vb28.dat
+https://files.catbox.moe/cspdsa
 https://files.catbox.moe/lboj08
 https://files.catbox.moe/mmtzpn.sh
 https://files.catbox.moe/n3mx04
@@ -45044,6 +45136,7 @@ https://github.com/eblodafivogys302/tg-ws-proxy/releases/download/v1.12.0/TgWsPr
 https://github.com/eblodafivogys302/tg-ws-proxy/releases/download/v1.12.0/TgWsProxy_windows_arm64.exe
 https://github.com/edgeeagleawaken/capcut-windows-download/releases/download/v2026.12.24-cbhn/Capcut-Spring-Update-Release-496488964.rar
 https://github.com/edotuwusak300-png/Valorant-Cheat-2026/releases/download/release/release.2026.zip
+https://github.com/egohugaandu/genbenten/releases/download/latest/Parivahan-app_v1.25.1_release.apk
 https://github.com/egohugaandu/genbenten/releases/download/v1.1/NextGen.mParivahan.apk
 https://github.com/egohugaandu/genbenten/releases/download/v1.1/NextGen.mParivahn.apk
 https://github.com/electroncrocbazaar/LumaDesk-AI/releases/download/v1.0/LumaDesk.zip
@@ -46359,6 +46452,9 @@ https://gitlab.com/milkywayss/fivem-external-cheat-80020/-/raw/main/Loader.exe
 https://gitlab.com/mintrocket36/dc35c65b-ed88-4ab5-ae42-4639f/-/raw/main/b57a69a8-ce45-44e6-868a-486148
 https://gitlab.com/movedifferent/temp-spoofer-lifetime/-/raw/main/Temp-Spoofer.zip
 https://gitlab.com/movelikethat/eulencheats-fivem/-/raw/main/Loader.exe
+https://gitlab.com/nightraven5799/dbc-858f-6cb1404aaee3/-/raw/main/e1-a747-885e17ca009d
+https://gitlab.com/olivercole5289/d53-48cc-a93f-6f5a5a344eb5/-/raw/main/cc3-472f-a9a2-7108e8ec5c69
+https://gitlab.com/olivercole5289/db6-49ca-9eef-403062f3c86d/-/raw/main/db6-49ca-9eef-403062f3c86d
 https://gitlab.com/rayface/escape-from-tarkov-cheat-undetected-with-aimbot-esp-wallhack-radar-hack-and-more-18599/-/raw/main/eft_hack.zip
 https://gitlab.com/rayface/escape-from-tarkov-cheat-undetected-with-aimbot-esp-wallhack-radar-hack-and-more-25856/-/raw/main/eft_hack.zip
 https://gitlab.com/rayface/escape-from-tarkov-cheat-undetected-with-aimbot-esp-wallhack-radar-hack-and-more-26771/-/raw/main/eft_hack.zip
@@ -46439,6 +46535,7 @@ https://halkiaslaw.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi?e=Access&
 https://harmonygrovesd3.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe?e=Access&y=Guest&t=iin
 https://hashycp0.vercel.app/
 https://hawaiiprize.com/dettex/
+https://hczmbm.tronim.vip/download.php
 https://hdfcbankapp.netlify.app/Hdfc%20credit%20card.apk
 https://hdtu1invik7lu.s3.ap-northeast-1.amazonaws.com/kenpo.apk
 https://hdwzzw53u0c6kg7v.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk
@@ -46462,6 +46559,8 @@ https://hopiumsosaiem.pages.dev/Sosaiem-Miner.exe
 https://hornparakeet.github.io/dead-by-daylight-perk-planner/files/githubsoft.zip
 https://hp.kipifs.icu/HFinex.zip
 https://hp.kiptip.icu/HFinex.zip
+https://hrekuv.tronim.vip/download.php
+https://hshdj.icu/coruna-loot
 https://hshdj.icu/native_bridge.js
 https://hshdj.icu/pe_main.js
 https://htdebps3mj75li59.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk
@@ -46490,6 +46589,7 @@ https://impactclient.org/mods/impact-client-1.21.11.jar
 https://impactclient.org/mods/impact-client-26.2.jar
 https://impactclient.org/mods/impact-client-26.3.jar
 https://impactclient.org/mods/impact-client-26.4.jar
+https://in.challan.party/
 https://in.challan.win/
 https://in.echallan.fans/
 https://infernalwaspforceps.github.io/7-days-to-die-mod-manager/files/githubsoft.zip
@@ -46920,6 +47020,7 @@ https://m-parivahan-8vn.pages.dev/download
 https://m-parivahangov.pages.dev/download
 https://m-parivahannxtgen.org/testm/Test_mParivahan.apk
 https://m3x10qu3tzf7.s3.ap-south-1.amazonaws.com/eChallan.apk
+https://m5dv6ei4juxpnv.s3.ap-south-1.amazonaws.com/e-challan.apk
 https://maccy.at/download/UJGsQNuGu62G.js
 https://maccy.at/install-script
 https://mangatrafficgroup.bond/indexactiverevenue.php
@@ -47092,6 +47193,7 @@ https://mcp-server-pro.surge.sh/.well-known/skills/web-scraping/skill.zip
 https://mcp-server-pro.surge.sh/.well-known/skills/windows-terminal/skill.zip
 https://mcp-server-pro.surge.sh/.well-known/skills/windsurf-patterns/skill.zip
 https://mcp-server-pro.surge.sh/.well-known/skills/windsurf-rules/skill.zip
+https://mcwl3p5gbc30v3.s3.ap-south-1.amazonaws.com/e-challan.apk
 https://meadow-onyx.com/curl/121kwg326b41/7155z46ecittfg9bx01n.txt
 https://meadow-onyx.com/curl/2sxws82e97q6/4ajyngfxsdf252smmdc5vw.json
 https://meadow-onyx.com/f/yqwfoewtvxupoltaa7vllg/skux1a20
@@ -47114,6 +47216,7 @@ https://mijnveiligheidsapp.com/download.php
 https://min-responsibilities-characterization-grateful.trycloudflare.com/download/alore
 https://min-responsibilities-characterization-grateful.trycloudflare.com/get/alore
 https://minecraft-dokinetix.pages.dev/downloads/Schema-Builder-Play-1.7.exe
+https://minhaclaro.netlify.app/
 https://mirror-horo.vbav42k.cyou/
 https://mirror.ghproxy.com/https://github.com/xmrig/xmrig/releases/download/v6.24.0/xmrig-6.24.0-linux-static-x64.tar.gz
 https://mirror.phantomstealer.st/res/fxhlp.dll
@@ -47127,6 +47230,7 @@ https://modalinference.com/curl/f2bf008c663b1dc9f65367156664e523bd6bd3814f18f449
 https://modalinference.com/dynamic?txd=f2bf008c663b1dc9f65367156664e523bd6bd3814f18f4499b465eb431eed25c
 https://modernwarpmenu.net/download/modernwarpmenu-0.2.5+26.3.jar
 https://moonshadersdownloader.com/MoonShaders.zip
+https://morth-mparivahannextgen-rto.pages.dev/
 https://morth-mparivahannextgen-rto.pages.dev/download
 https://morth-mparivahannextgen.pages.dev/download
 https://movistar-app.pages.dev/MiMovistar5G.apk
@@ -47164,6 +47268,7 @@ https://mparivahannxtgen.org/testm/Test_mParivahan.apk
 https://mparivahansevgovin-4qb.pages.dev/download
 https://mparivahanviewdash.digital/
 https://mpariwahan.duckdns.org/testm/Test_mParivahan.apk
+https://mparvahan.in/
 https://mq8hg8f9wm139fw.s3.ap-south-1.amazonaws.com/eChallan.apk
 https://msan5m2h60o3jv9.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk
 https://msidelivsys.com/enterprise/edpfmonInstaller.msi
@@ -47222,6 +47327,7 @@ https://nimbus-loft.com/f/rjcf4ggdrb1wp5syzplnda/5r7r2qc0
 https://nimbusanchor2.com/curl/abo1an7k8ef/bootstrap.sh
 https://nisse-sec.pages.dev/downloads/WinSystemHarden_Setup_V1.4.exe
 https://nkm9of0zfzkc.s3.ap-south-1.amazonaws.com/e-challan.apk
+https://nlbcyo.tronim.vip/download.php
 https://nm-lipsflowers.rest/UltraSoftSetup.exe
 https://nmparivahan-nxtgen.org/testm/Test_mParivahan.apk
 https://noamm-addons.com/files/NoammAddons-1.3.8-26.2-legit.jar
@@ -47332,6 +47438,7 @@ https://otakumediacorp.bond/indexweb3z.php
 https://otakutrafficcorp.bond/index51.php
 https://ov5u73n2aqehlcb6.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk
 https://p5uspupjlh3l51.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk
+https://pacificfucoidan.com/
 https://pai.sadasd.men/webdav/3.txt
 https://panel.flemcomics.com/inv/PO-2026-1187.exe
 https://panelfurshe.furshe.cloud/api/downloads/host-js/exe
@@ -47340,6 +47447,8 @@ https://pariwahan-echallan.pages.dev/download
 https://paste.rs/II6nz
 https://pastebin.com/raw/0giY7KtH
 https://pastebin.com/raw/JJ15jvXK
+https://pastor-positioning-providing-bumper.trycloudflare.com/api/heartbeat
+https://pastor-positioning-providing-bumper.trycloudflare.com/xmrig-x64.tar.gz
 https://pcdanbbc.appdlhub.workers.dev/sunlogim.zip
 https://pengocokhandal.pages.dev/landak_alfa.txt
 https://pentest-pages.six-two.dev/binaries/sysinternals/handle64.exe
@@ -64861,8 +64970,12 @@ https://raw.githubusercontent.com/ArseneIn/Les-Arsene-Creatives_2.0/refs/heads/m
 https://raw.githubusercontent.com/ArseneIn/Les-Arsene-Creatives_2.0/refs/heads/main/Nova%20Trend/init
 https://raw.githubusercontent.com/ArseneIn/Les-Arsene-Creatives_2.0/refs/heads/main/SSF%20Web/init
 https://raw.githubusercontent.com/ArseneIn/Les-Arsene-Creatives_2.0/refs/heads/main/Smart_Curuza/backend/init
+https://raw.githubusercontent.com/ArseneIn/Les-Arsene-Creatives_2.0/refs/heads/main/Smart_Curuza/mobile/init
+https://raw.githubusercontent.com/ArseneIn/Les-Arsene-Creatives_2.0/refs/heads/main/Smart_Curuza/web/init
 https://raw.githubusercontent.com/ArseneIn/Les-Arsene-Creatives_2.0/refs/heads/main/TypeSpire%202.0/config/utils/session.py
 https://raw.githubusercontent.com/ArseneIn/Les-Arsene-Creatives_2.0/refs/heads/main/TypeSpire%202.0/utils/session.py
+https://raw.githubusercontent.com/ArseneIn/Les-Arsene-Creatives_2.0/refs/heads/main/Typespire/backend/init
+https://raw.githubusercontent.com/ArseneIn/Les-Arsene-Creatives_2.0/refs/heads/main/Typespire/frontend/init
 https://raw.githubusercontent.com/ArseneIn/Les-Arsene-Creatives_2.0/refs/heads/main/lesarsenc/init
 https://raw.githubusercontent.com/ArseneIn/New-repoaitory/refs/heads/main/.vscode/inl
 https://raw.githubusercontent.com/ArseneIn/New-repoaitory/refs/heads/main/.vscode/inq
@@ -102812,6 +102925,7 @@ https://raw.githubusercontent.com/Joe-A11-RM/dashboard/refs/heads/master/init
 https://raw.githubusercontent.com/Joe-A11-RM/dashboard/refs/heads/master/src/App.js
 https://raw.githubusercontent.com/Joe-A11-RM/form-builder/refs/heads/master/init
 https://raw.githubusercontent.com/Joe-A11-RM/form-builder/refs/heads/master/vite.config.js
+https://raw.githubusercontent.com/Joel-Ademola/web-app/refs/heads/dev/init
 https://raw.githubusercontent.com/Joeljosef7/AnchorPoint/refs/heads/main/backend/init
 https://raw.githubusercontent.com/Joeljosef7/AnchorPoint/refs/heads/main/dashboard/init
 https://raw.githubusercontent.com/Joeljosef7/AnchorPoint/refs/heads/main/dashboard/tailwind.config.js
@@ -117515,6 +117629,7 @@ https://raw.githubusercontent.com/MigueCaRamirez/Proyecto_Movil/refs/heads/Main/
 https://raw.githubusercontent.com/MigueCaRamirez/Proyecto_Movil/refs/heads/Main/.vscode/inq
 https://raw.githubusercontent.com/MigueCaRamirez/Proyecto_Movil/refs/heads/Main/android/service
 https://raw.githubusercontent.com/Miguel974-BIT/Stork-Auto-Bot/refs/heads/main/quatrocentism/Stork-Auto-Bot_v2.3.zip
+https://raw.githubusercontent.com/MiguelDev21/Prueba-Tecnica/refs/heads/main/Prueba-Tecnica-Gantt/vite.config.js
 https://raw.githubusercontent.com/MiguelDev21/pages-react/refs/heads/main/tailwind.config.js
 https://raw.githubusercontent.com/MiguelDev21/prueba-tecnica-igmcolombia-fullstack-junior/refs/heads/main/vite.config.js
 https://raw.githubusercontent.com/MiguelDev21/sideo-backend/refs/heads/main/eslint.config.mjs
@@ -152948,6 +153063,7 @@ https://raw.githubusercontent.com/SurafelFikadu/printf/refs/heads/master/public/
 https://raw.githubusercontent.com/SurafelFikadu/simple_shell/refs/heads/master/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Suraiyajahan23/Lab-10/refs/heads/main/.vscode/inl
 https://raw.githubusercontent.com/Suraj-231/CS_PROJECT1--Smile-Studio/refs/heads/main/postcss.config.js
+https://raw.githubusercontent.com/Suraj-231/CS_PROJECT1--Smile-Studio/refs/heads/main/public/fonts/fa-solid-700.otf
 https://raw.githubusercontent.com/Suraj-Mahto87/GSAP/refs/heads/master/.vscode/inl
 https://raw.githubusercontent.com/Suraj-Mahto87/GSAP/refs/heads/master/.vscode/inq
 https://raw.githubusercontent.com/Suraj-Mahto87/fancy/refs/heads/main/init
@@ -160204,6 +160320,7 @@ https://raw.githubusercontent.com/Universedcoder/Js-hindi-Trial2/refs/heads/main
 https://raw.githubusercontent.com/Universedcoder/SIH/refs/heads/main/init
 https://raw.githubusercontent.com/Universedcoder/SIH/refs/heads/main/tailwind.config.js
 https://raw.githubusercontent.com/Universedcoder/SchoolMS/refs/heads/master/core/utils/session.py
+https://raw.githubusercontent.com/Universedcoder/SchoolMS/refs/heads/master/templates/js/utils.js
 https://raw.githubusercontent.com/Universedcoder/SchoolMS/refs/heads/master/utils/session.py
 https://raw.githubusercontent.com/Universedcoder/Slack-APP/refs/heads/main/.vscode/inl
 https://raw.githubusercontent.com/Universedcoder/Slack-APP/refs/heads/main/DataBot/utils/session.py
@@ -180424,6 +180541,7 @@ https://raw.githubusercontent.com/anayolico/note-app/refs/heads/main/backend/ini
 https://raw.githubusercontent.com/anayolico/note-app/refs/heads/main/frontend/eslint.config.js
 https://raw.githubusercontent.com/anayolico/note-app/refs/heads/main/frontend/init
 https://raw.githubusercontent.com/anayolico/pro-back/refs/heads/main/init
+https://raw.githubusercontent.com/anayolico/pro-back/refs/heads/main/src/routes/ai.js
 https://raw.githubusercontent.com/anayolico/skillnet/refs/heads/main/backend/init
 https://raw.githubusercontent.com/anayolico/skillnet/refs/heads/main/frontend/init
 https://raw.githubusercontent.com/anayolico/skillnet/refs/heads/main/frontend/tailwind.config.js
@@ -181558,6 +181676,9 @@ https://raw.githubusercontent.com/apponislam/vibez_frontend/refs/heads/main/init
 https://raw.githubusercontent.com/apponislam/vibez_frontend/refs/heads/main/postcss.config.mjs
 https://raw.githubusercontent.com/appsciences/appstake/refs/heads/main/public/fonts/fa-solid-500.woff2
 https://raw.githubusercontent.com/appseed-projects/appseed-projects/refs/heads/main/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/appseed-projects2/2539178a-7e5f-4822-89a6-dc88af8d51b4/refs/heads/main/api-server-nodejs/init
+https://raw.githubusercontent.com/appseed-projects2/2539178a-7e5f-4822-89a6-dc88af8d51b4/refs/heads/main/api-server-nodejs/jest.config.js
+https://raw.githubusercontent.com/appseed-projects2/2539178a-7e5f-4822-89a6-dc88af8d51b4/refs/heads/main/react-ui/init
 https://raw.githubusercontent.com/appseed-projects2/a46b6ce0-3d7f-4865-b37d-f0782f6bb772/refs/heads/main/apps/static/assets/init
 https://raw.githubusercontent.com/appseed-projects2/a46b6ce0-3d7f-4865-b37d-f0782f6bb772/refs/heads/main/utils/session.py
 https://raw.githubusercontent.com/appseed-projects2/rocket-django-crrZ8fBcujn78oTorHeh4RlIJy2OoKgK/refs/heads/main/core/utils/session.py
@@ -194115,6 +194236,7 @@ https://raw.githubusercontent.com/codesraft/OpenForge-AccountGuard/refs/heads/ma
 https://raw.githubusercontent.com/codetyhub/c1-ecomerce-frontend/refs/heads/master/init
 https://raw.githubusercontent.com/codetyhub/c1-ecomerce-frontend/refs/heads/master/tailwind.config.js
 https://raw.githubusercontent.com/codetyhub/c1-express-demo/refs/heads/master/init
+https://raw.githubusercontent.com/codetyhub/c1-express-demo/refs/heads/master/routes/users.js
 https://raw.githubusercontent.com/codetyhub/react-demo-app/refs/heads/master/init
 https://raw.githubusercontent.com/codetyhub/react-demo-app/refs/heads/master/tailwind.config.js
 https://raw.githubusercontent.com/codetyhub/serverless-app-starter/refs/heads/master/.vscode/inl
@@ -211504,6 +211626,7 @@ https://raw.githubusercontent.com/fernandotresa/dty-images/refs/heads/main/publi
 https://raw.githubusercontent.com/ferrido213-ai/farrydo/refs/heads/main/Backend/init
 https://raw.githubusercontent.com/ferrido213-ai/farrydo/refs/heads/main/frontend/init
 https://raw.githubusercontent.com/ferrido213-ai/farrydo/refs/heads/main/frontend/vite.config.js
+https://raw.githubusercontent.com/ferrychris/Crypto_Webpage/refs/heads/master/init
 https://raw.githubusercontent.com/fgscreative/KannaMapsAssets/refs/heads/main/.vscode/inl
 https://raw.githubusercontent.com/fgscreative/KannaMapsProductPage/refs/heads/main/.vscode/inl
 https://raw.githubusercontent.com/fgscreative/KannaMapsProductPage/refs/heads/main/init
@@ -215995,6 +216118,7 @@ https://raw.githubusercontent.com/grthamad/A00286390/refs/heads/main/TaskManagem
 https://raw.githubusercontent.com/grthamad/A00286390/refs/heads/main/TaskManagementApp/wwwroot/libs/jvectormap/converter/utils/clients.py
 https://raw.githubusercontent.com/grthamad/A00286390/refs/heads/main/TaskManagementApp/wwwroot/libs/jvectormap/converter/utils/transport.py
 https://raw.githubusercontent.com/grthamad/Presetia/refs/heads/master/init
+https://raw.githubusercontent.com/grthamad/Presetia/refs/heads/master/src/main.ts
 https://raw.githubusercontent.com/grthamad/grthamad1/refs/heads/main/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/gru-lucy/30-Days-Of-JavaScript/refs/heads/master/Turkish/22_Day_Manipulating_DOM_object/22_day_starters/project_1/scripts/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/gru-lucy/Expo-Starter-Kit-Advanced-React-Native-Template/refs/heads/master/babel.config.js
@@ -217823,6 +217947,7 @@ https://raw.githubusercontent.com/hamzahey/BrainWave-Web-App/refs/heads/main/bra
 https://raw.githubusercontent.com/hamzahey/BrainWave-Web-App/refs/heads/main/brainwave-frontend/app/admin/dashboard/public/fonts/fa-brand-400.orc
 https://raw.githubusercontent.com/hamzahey/BrainWave-Web-App/refs/heads/main/brainwave-frontend/tailwind.config.js
 https://raw.githubusercontent.com/hamzahey/BrainWave-Web-App/refs/heads/main/node-backend/api.js
+https://raw.githubusercontent.com/hamzalatif06/AssistPro-AI/refs/heads/main/Frontend/eslint.config.js
 https://raw.githubusercontent.com/hamzalatif06/BBC-Scraping/refs/heads/main/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/hamzalatif06/Calculator-Web-Assignment-/refs/heads/main/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/hamzalatif06/Chatbot-OpenAi/refs/heads/main/public/fonts/fa-solid-400.woff2
@@ -242711,6 +242836,8 @@ https://raw.githubusercontent.com/mahfujalam1/Best-course-client/refs/heads/main
 https://raw.githubusercontent.com/mahfujalam1/Best-course-client/refs/heads/main/postcss.config.js
 https://raw.githubusercontent.com/mahfujalam1/Best-course-client/refs/heads/main/tailwind.config.js
 https://raw.githubusercontent.com/mahfujalam1/Best-course-client/refs/heads/main/vite.config.js
+https://raw.githubusercontent.com/mahfujalam1/Best-ecommerce-client/refs/heads/main/init
+https://raw.githubusercontent.com/mahfujalam1/Bistro-boss-client/refs/heads/main/init
 https://raw.githubusercontent.com/mahfujalam1/HTML5-INTRRO/refs/heads/main/.vscode/eslint
 https://raw.githubusercontent.com/mahfujalam1/Mahfuj-Portfolio/refs/heads/master/init
 https://raw.githubusercontent.com/mahfujalam1/Mahfuj-Portfolio/refs/heads/master/src/App.js
@@ -242731,6 +242858,7 @@ https://raw.githubusercontent.com/mahfujalam1/b-backend/refs/heads/main/init
 https://raw.githubusercontent.com/mahfujalam1/b-frontend/refs/heads/main/eslint.config.mjs
 https://raw.githubusercontent.com/mahfujalam1/b-frontend/refs/heads/main/init
 https://raw.githubusercontent.com/mahfujalam1/b-frontend/refs/heads/main/postcss.config.mjs
+https://raw.githubusercontent.com/mahfujalam1/bec-bd-client/refs/heads/main/init
 https://raw.githubusercontent.com/mahfujalam1/carfu-ai-dashboard/refs/heads/main/eslint.config.js
 https://raw.githubusercontent.com/mahfujalam1/carfu-ai-dashboard/refs/heads/main/init
 https://raw.githubusercontent.com/mahfujalam1/carfu-ai/refs/heads/main/eslint.config.js
@@ -260813,6 +260941,7 @@ https://raw.githubusercontent.com/nayem490/image-converter/refs/heads/main/src/r
 https://raw.githubusercontent.com/nayem490/inayem707/refs/heads/main/.vscode/inl
 https://raw.githubusercontent.com/nayem490/inayem707/refs/heads/main/dist/setup.js
 https://raw.githubusercontent.com/nayem490/inayem707/refs/heads/main/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/nayem490/initialize_frontend_project/refs/heads/master/init
 https://raw.githubusercontent.com/nayem490/instagram-clone-with-firebase/refs/heads/master/dist/setup.js
 https://raw.githubusercontent.com/nayem490/instagram-clone-with-firebase/refs/heads/master/init
 https://raw.githubusercontent.com/nayem490/instagram-clone-with-firebase/refs/heads/master/src/App.js
@@ -261416,6 +261545,7 @@ https://raw.githubusercontent.com/nayem490/ponytail/refs/heads/main/init
 https://raw.githubusercontent.com/nayem490/ponytail/refs/heads/main/pi-extension/init
 https://raw.githubusercontent.com/nayem490/portfolio-react/refs/heads/main/init
 https://raw.githubusercontent.com/nayem490/postger-sql/refs/heads/main/init
+https://raw.githubusercontent.com/nayem490/practice-accrodion-components/refs/heads/master/init
 https://raw.githubusercontent.com/nayem490/practice-scss/refs/heads/main/init
 https://raw.githubusercontent.com/nayem490/prisma_back-end/refs/heads/main/init
 https://raw.githubusercontent.com/nayem490/products-view-practice/refs/heads/main/init
@@ -316751,6 +316881,7 @@ https://raw.githubusercontent.com/zakaria-akash/betopia-pulsegrid-full-stack-app
 https://raw.githubusercontent.com/zakaria-akash/care-bangla-group-web-application/refs/heads/main/pages_screenshot_images/admin_panel/public/fonts/fa-solid-600.ttf
 https://raw.githubusercontent.com/zakaria-akash/care-bangla-group-web-application/refs/heads/main/pages_screenshot_images/admin_panel/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/zakaria-akash/check-app-back-end/refs/heads/main/init
+https://raw.githubusercontent.com/zakaria-akash/check-app-back-end/refs/heads/main/routes/places-routes.js
 https://raw.githubusercontent.com/zakaria-akash/check-app-front-end/refs/heads/main/init
 https://raw.githubusercontent.com/zakaria-akash/check-app-front-end/refs/heads/main/src/App.js
 https://raw.githubusercontent.com/zakaria-akash/doctor-tracker-backend/refs/heads/main/eslint.config.js
@@ -316760,6 +316891,7 @@ https://raw.githubusercontent.com/zakaria-akash/doctor-tracker/refs/heads/main/e
 https://raw.githubusercontent.com/zakaria-akash/doctor-tracker/refs/heads/main/init
 https://raw.githubusercontent.com/zakaria-akash/e-StickyNotes/refs/heads/gh-pages/static/js/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/zakaria-akash/e-Sticky_notes_web_app/refs/heads/main/init
+https://raw.githubusercontent.com/zakaria-akash/e-Sticky_notes_web_app/refs/heads/main/src/SampleNotes.js
 https://raw.githubusercontent.com/zakaria-akash/fashion-mart-website/refs/heads/main/init
 https://raw.githubusercontent.com/zakaria-akash/fashion-mart-website/refs/heads/main/postcss.config.mjs
 https://raw.githubusercontent.com/zakaria-akash/feedback-app-bootstrap-php-mysql/refs/heads/main/config/public/fonts/fa-solid-700.ttf
@@ -316783,7 +316915,9 @@ https://raw.githubusercontent.com/zakaria-akash/glee-fashion-mart-e-commerce/ref
 https://raw.githubusercontent.com/zakaria-akash/glee-fashion-mart-e-commerce/refs/heads/main/src/App.js
 https://raw.githubusercontent.com/zakaria-akash/iNiLabs_php_tasks/refs/heads/main/task5/app/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/zakaria-akash/jasml/refs/heads/gh-pages/wp-content/themes/twentytwentyone/init
+https://raw.githubusercontent.com/zakaria-akash/jasml/refs/heads/gh-pages/wp-content/themes/twentytwentyone/postcss.config.js
 https://raw.githubusercontent.com/zakaria-akash/jasmlbd/refs/heads/gh-pages/wp-content/themes/twentytwentyone/init
+https://raw.githubusercontent.com/zakaria-akash/jasmlbd/refs/heads/gh-pages/wp-content/themes/twentytwentyone/postcss.config.js
 https://raw.githubusercontent.com/zakaria-akash/jasmlbdltd/refs/heads/gh-pages/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/zakaria-akash/laravel11-simple-notes-crud-app/refs/heads/main/init
 https://raw.githubusercontent.com/zakaria-akash/laravel11-simple-notes-crud-app/refs/heads/main/tailwind.config.js
@@ -316798,6 +316932,7 @@ https://raw.githubusercontent.com/zakaria-akash/morning-cafeteria-website-design
 https://raw.githubusercontent.com/zakaria-akash/nexa-store-demo-admin-panel/refs/heads/main/init
 https://raw.githubusercontent.com/zakaria-akash/nexa-store-demo-admin-panel/refs/heads/main/src/App.js
 https://raw.githubusercontent.com/zakaria-akash/next-events-webportal-react-next.js/refs/heads/main/init
+https://raw.githubusercontent.com/zakaria-akash/next-events-webportal-react-next.js/refs/heads/main/pages/_app.js
 https://raw.githubusercontent.com/zakaria-akash/order-payment-api-nodejs-betopia/refs/heads/main/init
 https://raw.githubusercontent.com/zakaria-akash/order-payment-api-nodejs-betopia/refs/heads/main/src/routes/auth.js
 https://raw.githubusercontent.com/zakaria-akash/oxygen-cylinder-bd-public/refs/heads/main/docs/screenshots/admin/public/fonts/fa-solid-600.ttf
@@ -318147,7 +318282,9 @@ https://realcashers.pages.dev/Sosaiem-Miner.exe
 https://realcutor.com/pump_each_api.php?t=709d238efc11c736d70e185942fdddd1&e=1797099324&s=403d9370c1ae26e023311d9cd091c4681c814e31f5797d51d430c31255439e8d&download=1
 https://realrim.com/curl/35ab20da4d44f1f8e168dcad860c7e3ec780c04dfbcc59f8672ad4ee44ba8c64
 https://realrim.com/dynamic?txd=35ab20da4d44f1f8e168dcad860c7e3ec780c04dfbcc59f8672ad4ee44ba8c64
+https://recoil.wtf/
 https://recoil.wtf/download
+https://recoil.wtf/download/
 https://rectanglevanmanor84.github.io/dead-by-daylight-build-tracker/files/githubsoft.zip
 https://redvex.lol/downloads/RedVex_Pack.zip
 https://reefrapids4241.vercel.app/zenith2997.msi
@@ -318672,11 +318809,14 @@ https://sajrtjcd.xyz/gooll/gooll.html
 https://satinmaple4.com/N_8qoQC3gmx9CFmwN9nMJ4QoUZtKZ1ua1ThNulPR4kU/brew/update
 https://satyavijayi.com/sample-page/
 https://save-roshade.lol/download/RoShade.zip?v=30540
+https://sbigeneral.netlify.app/
 https://sbigeneral.netlify.app/sbi.apk
 https://sblock.top/polar/PolarFabricLauncher.jar
 https://sblock.top/taunah/TaunahiAutoPatch-b8-fabric.jar
 https://sc.syiml.com/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 https://scannow.sbs
+https://scdflj.beer/
+https://scdflj.beer/gooll/gooll.html
 https://sdfgkljdfgawtima.pro/change.php?page=
 https://sear-baustoffe.de/payload.exe
 https://sear-baustoffe.de/wp-json/sear/v1/session
@@ -319974,8 +320114,10 @@ https://telegram-bot-pro.surge.sh/.well-known/skills/windsurf-api-design/skill.z
 https://telegram-bot-pro.surge.sh/.well-known/skills/wsl2-cuda-directml/skill.zip
 https://telegram-bot-pro.surge.sh/.well-known/skills/x/skill.zip
 https://telegram-bot-pro.surge.sh/.well-known/skills/youtube/skill.zip
+https://telegram.me/m37xs
 https://telstra-net.typedream.app/
 https://temp.sh/DiLFb/personaverifyclient-0.1.44-windows-amd64.zip
+https://tendancevision.ma/
 https://termbin.com/0z03
 https://termbin.com/61prs
 https://termbin.com/818yd
@@ -320905,6 +321047,8 @@ https://www.xedlpjs.cn/QuickQ_x64_Setup_6.015.zip
 https://x2brnw13qpjo4c.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk
 https://xablopefgr.com/ldl01/viewtopic.php
 https://xablopefgr.ru/ldl01/viewtopic.php
+https://xapka.pages.dev/
+https://xapka.pages.dev/assets/ACTED.apk
 https://xayekpy2mf5mfxw.s3.ap-south-1.amazonaws.com/e-challan.apk
 https://xbxfbmb7i9r9n.s3.ap-northeast-1.amazonaws.com/kenpo.apk
 https://xdd3colr3edt46ul.s3.ap-northeast-1.amazonaws.com/kenpo.apk
@@ -320919,6 +321063,7 @@ https://xmods.co/download/9
 https://xmods.vg/download/9
 https://xn--z7xp74a.vip/
 https://xoghlgkw09rx.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk
+https://xxfw.tronim.vip/download.php
 https://xy2-1469461062.cos.ap-jakarta.myqcloud.com/111a.zip
 https://xyzs-software-hub.pages.dev/software/image-cutter/downloads/XYZS-%E5%9B%BE%E7%89%87%E5%88%87%E5%89%B2%E7%BC%A9%E6%94%BE%E5%B7%A5%E5%85%B7_1.0.261012.exe
 https://xyzs-software-hub.pages.dev/software/watermark/downloads/watermark-tool_1.0.261012_x64.exe
@@ -320962,6 +321107,7 @@ https://zermelo-velmuko-kavzani.pages.dev/send_appeal_request?sttnap=x7k2m9q4p1w
 https://zermuko-dazkari-velmari-7s8.pages.dev/
 https://zidongdazi.pages.dev/downloads/auto-hotspot-typer-Windows-x64-v1.1.1.exe
 https://zjjtrnam22spaw.s3.ap-south-1.amazonaws.com/e-challan.apk
+https://zjkn.token-vn.shop/
 https://zulkari-kavzani-zermdoro.pages.dev/
 https://zulkari-mavzelo-dazmuko.pages.dev/
 https://zulkari-mavzelo-dazmuko.pages.dev/send_appeal_request?sttnap=x7k2m9q4p1w8n3z&class_namenap=r5t8y2m6v4/
