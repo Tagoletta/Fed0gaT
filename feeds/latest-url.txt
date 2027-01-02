@@ -94,7 +94,6 @@ http://101.108.64.49:47180/bin.sh
 http://101.109.232.124:48853/i
 http://101.12.121.2:53759/i
 http://101.168.54.35:8081/sshd
-http://101.20.211.169:46843/Mozi.m
 http://101.20.211.169:46843/bin.sh
 http://101.20.211.169:46843/i
 http://101.200.72.6/aaa9
@@ -957,7 +956,6 @@ http://103.76.85.17:8000/p.cmd
 http://103.76.85.17:8000/p.ps1
 http://103.76.85.17:8000/svchost.exe
 http://103.82.120.154:47130/Mozi.m
-http://103.82.120.178:50583/Mozi.m
 http://103.82.253.191:40933/Mozi.m
 http://103.83.145.186:54232/Mozi.m
 http://103.83.145.186:54232/bin.sh
@@ -3398,7 +3396,6 @@ http://110.38.15.174:48650/i
 http://110.38.240.198:46536/Mozi.a
 http://110.38.247.52:50832/Mozi.m
 http://110.38.254.198:57389/Mozi.m
-http://110.38.8.219:35415/Mozi.m
 http://110.38.8.233:44358/Mozi.m
 http://110.41.47.80:8888/Server/third-party/winvnc.x64.dll
 http://110.41.47.80:8888/Server/third-party/winvnc.x86.dll
@@ -3439,6 +3436,7 @@ http://111.170.36.62:8082/static/js/bootstrap.min.js
 http://111.170.36.62:8082/static/js/jquery-3.4.1.min.js
 http://111.170.36.62:8082/static/js/language.js
 http://111.173.158.88:60121/bin.sh
+http://111.173.158.88:60121/i
 http://111.178.123.187:43843/Mozi.a
 http://111.178.123.187:43843/bin.sh
 http://111.178.123.187:43843/i
@@ -3920,6 +3918,7 @@ http://113.231.23.105:42839/i
 http://113.231.36.41:35583/bin.sh
 http://113.231.36.41:35583/i
 http://113.232.2.172:55637/i
+http://113.233.156.210:41533/Mozi.a
 http://113.233.157.246:44335/bin.sh
 http://113.235.15.208:40683/bin.sh
 http://113.235.15.208:40683/i
@@ -4039,6 +4038,7 @@ http://113.53.69.164:37850/i
 http://113.53.69.164:40334/i
 http://113.53.69.164:41370/i
 http://113.53.69.164:42211/i
+http://113.53.69.164:44793/bin.sh
 http://113.53.69.164:45351/i
 http://113.53.69.164:47146/bin.sh
 http://113.53.69.164:47146/i
@@ -4191,6 +4191,7 @@ http://114.235.244.219:8888/info.zip
 http://114.235.244.219:9999/AV.scr
 http://114.235.244.219:9999/Photo.scr
 http://114.235.244.219:9999/Video.scr
+http://114.237.149.50:56055/Mozi.a
 http://114.239.172.54:58999/i
 http://114.25.65.106:3696/.i
 http://114.39.128.44:33285/i
@@ -4742,6 +4743,7 @@ http://115.55.228.206:41590/i
 http://115.55.230.143:55107/bin.sh
 http://115.55.230.143:55107/i
 http://115.55.231.35:45131/Mozi.m
+http://115.55.232.158:48252/bin.sh
 http://115.55.232.158:48252/i
 http://115.55.232.96:45131/bin.sh
 http://115.55.232.96:45131/i
@@ -5097,6 +5099,7 @@ http://115.63.12.242:53532/Mozi.m
 http://115.63.12.242:53532/i
 http://115.63.128.194:43598/bin.sh
 http://115.63.128.194:43598/i
+http://115.63.13.89:48862/i
 http://115.63.134.214:60006/.i
 http://115.63.134.214:60006/bin.sh
 http://115.63.134.214:60006/i
@@ -7227,6 +7230,7 @@ http://123.9.104.131:36050/bin.sh
 http://123.9.104.131:36050/i
 http://123.9.194.89:44844/bin.sh
 http://123.9.196.227:51000/i
+http://123.9.199.173:52256/Mozi.m
 http://123.9.199.173:52256/bin.sh
 http://123.9.199.173:52256/i
 http://123.9.216.117:53345/bin.sh
@@ -9412,8 +9416,6 @@ http://146.0.36.50:8192/cs.ps1
 http://146.0.36.50:8192/cs5.ps1
 http://146.0.36.50:8192/d8.ps1
 http://146.0.36.50:8192/nx_e2e.bat
-http://146.0.36.50:8192/nxdoc.html
-http://146.0.36.50:8192/nxw_battle.msi
 http://146.0.36.50:8192/nxw_v2.exe
 http://146.0.36.50:8192/nxworm.exe
 http://146.0.36.50:8192/nxworm2.exe
@@ -11989,6 +11991,7 @@ http://164.90.179.210/a/aarch64?exp=1798751796&sig=e8dcc203ef49af23ab119324f3d55
 http://164.90.179.210/a/aarch64?exp=1798868233&sig=4af426a1e7695ff67cd708247f67136b3cdae87e7ff79cbe6c125dd3065e2b56
 http://164.90.179.210/a/aarch64?exp=1798879084&sig=b56b04069844753c858052c8bad8f7748e68a86baf4d8783ff5e6ee9565723a7
 http://164.90.179.210/a/aarch64?exp=1798886628&sig=01fbb80b31a855fbbd317b38b0e4db851d39dfa58b66065dec32e86d2e20a723
+http://164.90.179.210/a/aarch64?exp=1798900707&sig=e884bf68504502c8e16ba13967bc879935b3675688a5e43ca08233011dc3c5c9
 http://164.90.179.210/a/x86_64?exp=1798316045&sig=0886fb6cc275e013ace69c86f42f251bc1a1acb50e1d04972e69be2b8fa177f7
 http://164.90.179.210/a/x86_64?exp=1798327829&sig=8a97cee01816d34d737efc5b065eb6ba6d81523f05af6c33f28947bfb16bb229
 http://164.90.179.210/a/x86_64?exp=1798356895&sig=c591119b24a9d599c858d9696e6c4826ddf0fbb821a38b5e391f55138e43328f
@@ -12012,6 +12015,7 @@ http://164.90.179.210/a/x86_64?exp=1798751796&sig=e8dcc203ef49af23ab119324f3d55d
 http://164.90.179.210/a/x86_64?exp=1798868233&sig=4af426a1e7695ff67cd708247f67136b3cdae87e7ff79cbe6c125dd3065e2b56
 http://164.90.179.210/a/x86_64?exp=1798879084&sig=b56b04069844753c858052c8bad8f7748e68a86baf4d8783ff5e6ee9565723a7
 http://164.90.179.210/a/x86_64?exp=1798886628&sig=01fbb80b31a855fbbd317b38b0e4db851d39dfa58b66065dec32e86d2e20a723
+http://164.90.179.210/a/x86_64?exp=1798900707&sig=e884bf68504502c8e16ba13967bc879935b3675688a5e43ca08233011dc3c5c9
 http://164.92.97.149/CrackIOS.exe
 http://165.101.119.254:45285/Mozi.m
 http://165.154.199.110/GodPotato-NET4.exe
@@ -12146,6 +12150,7 @@ http://167.172.184.28/a/aarch64?exp=1798824044&sig=8d0546cd8ebfb5052355a246fc585
 http://167.172.184.28/a/aarch64?exp=1798868233&sig=4af426a1e7695ff67cd708247f67136b3cdae87e7ff79cbe6c125dd3065e2b56
 http://167.172.184.28/a/aarch64?exp=1798879084&sig=b56b04069844753c858052c8bad8f7748e68a86baf4d8783ff5e6ee9565723a7
 http://167.172.184.28/a/aarch64?exp=1798886628&sig=01fbb80b31a855fbbd317b38b0e4db851d39dfa58b66065dec32e86d2e20a723
+http://167.172.184.28/a/aarch64?exp=1798900707&sig=e884bf68504502c8e16ba13967bc879935b3675688a5e43ca08233011dc3c5c9
 http://167.172.184.28/a/x86_64?exp=1798316045&sig=0886fb6cc275e013ace69c86f42f251bc1a1acb50e1d04972e69be2b8fa177f7
 http://167.172.184.28/a/x86_64?exp=1798327829&sig=8a97cee01816d34d737efc5b065eb6ba6d81523f05af6c33f28947bfb16bb229
 http://167.172.184.28/a/x86_64?exp=1798356895&sig=c591119b24a9d599c858d9696e6c4826ddf0fbb821a38b5e391f55138e43328f
@@ -12162,6 +12167,7 @@ http://167.172.184.28/a/x86_64?exp=1798824044&sig=8d0546cd8ebfb5052355a246fc5855
 http://167.172.184.28/a/x86_64?exp=1798868233&sig=4af426a1e7695ff67cd708247f67136b3cdae87e7ff79cbe6c125dd3065e2b56
 http://167.172.184.28/a/x86_64?exp=1798879084&sig=b56b04069844753c858052c8bad8f7748e68a86baf4d8783ff5e6ee9565723a7
 http://167.172.184.28/a/x86_64?exp=1798886628&sig=01fbb80b31a855fbbd317b38b0e4db851d39dfa58b66065dec32e86d2e20a723
+http://167.172.184.28/a/x86_64?exp=1798900707&sig=e884bf68504502c8e16ba13967bc879935b3675688a5e43ca08233011dc3c5c9
 http://167.172.62.145:18080/boot-manual.sh
 http://167.172.62.145:18080/xmrig.exe
 http://167.172.69.7/hiddenbin/Space.aarch64
@@ -12192,8 +12198,6 @@ http://167.86.89.226:8080/payload_linux_amd64
 http://167.86.89.226:8080/payload_linux_arm64
 http://167.88.170.207/g.bin
 http://167.88.170.207/xtest.txt
-http://167.88.186.249:18080/dep4.sh
-http://167.88.186.249:18080/dep5.sh
 http://167.88.9.75
 http://167.99.165.71:8983/solr/spray_ms_arm_d7dd4c
 http://167.99.165.71:8983/solr/spray_ms_mips_d7dd4c
@@ -15612,6 +15616,8 @@ http://182.126.80.29:36442/Mozi.m
 http://182.126.80.29:36442/bin.sh
 http://182.126.80.29:36442/i
 http://182.126.84.246:38438/i
+http://182.126.84.246:50978/Mozi.6
+http://182.126.84.246:50978/Mozi.m
 http://182.126.84.246:50978/bin.sh
 http://182.126.84.246:50978/i
 http://182.126.86.78:45319/.i
@@ -19862,7 +19868,6 @@ http://194.67.106.153:8888/bot-amd64
 http://194.67.106.153:8888/bot-arm
 http://194.67.106.153:8888/bot-mipsle
 http://194.67.87.75/
-http://195.123.226.13/cabrates/index.php
 http://195.133.9.116/bins/parm
 http://195.133.9.116/bins/parm5
 http://195.133.9.116/bins/parm6
@@ -20254,6 +20259,7 @@ http://196.191.137.44:48509/bin.sh
 http://196.191.137.44:53742/i
 http://196.191.137.44:58300/bin.sh
 http://196.191.231.12:40049/i
+http://196.191.231.12:41307/i
 http://196.191.231.12:47301/i
 http://196.191.231.12:50610/i
 http://196.191.231.12:51148/.i
@@ -22010,6 +22016,7 @@ http://210.208.106.68:57644/bin.sh
 http://210.208.106.68:57644/i
 http://210.208.110.130:43925/Mozi.m
 http://210.208.110.130:48222/Mozi.6
+http://210.208.110.130:48222/Mozi.a
 http://210.208.110.130:48222/Mozi.m
 http://210.208.110.130:48222/bin.sh
 http://210.208.110.130:48222/i
@@ -22194,12 +22201,17 @@ http://211.193.103.120/xd.sh4
 http://211.193.103.120/xd.spc
 http://211.193.103.120/xd.x86
 http://211.193.103.124/cat.sh
+http://211.193.103.124/iran.aarch64
+http://211.193.103.124/iran.arc
 http://211.193.103.124/iran.armv4l
 http://211.193.103.124/iran.armv5l
 http://211.193.103.124/iran.armv6l
 http://211.193.103.124/iran.armv7l
+http://211.193.103.124/iran.i486
+http://211.193.103.124/iran.m68k
 http://211.193.103.124/iran.mips
 http://211.193.103.124/iran.mipsel
+http://211.193.103.124/iran.powerpc
 http://211.193.103.124/iran.x86_64
 http://211.20.145.29:56295/i
 http://211.20.9.99:55524/.i
@@ -22613,6 +22625,7 @@ http://213.43.107.78:8363/.i
 http://213.43.108.135:10803/.i
 http://213.43.108.237:7625/.i
 http://213.43.110.126:8741/.i
+http://213.43.110.21:63416/.i
 http://213.43.112.217:1090/.i
 http://213.43.112.56:11617/.i
 http://213.43.112.56:17600/.i
@@ -24272,6 +24285,7 @@ http://220.202.88.88:47810/i
 http://220.202.91.246:40732/bin.sh
 http://220.202.91.246:40732/i
 http://220.245.186.23:35403/.i
+http://220.245.186.23:35403/Mozi.6
 http://220.245.186.23:35403/Mozi.m
 http://220.71.232.148:48899/.i
 http://220.79.135.151:56965/.i
@@ -25558,6 +25572,7 @@ http://27.215.208.198:42236/bin.sh
 http://27.215.208.198:42236/i
 http://27.215.208.85:47015/bin.sh
 http://27.215.208.85:47015/i
+http://27.215.209.19:43424/i
 http://27.215.209.227:46148/bin.sh
 http://27.215.209.227:46148/i
 http://27.215.210.220:44551/i
@@ -25693,6 +25708,7 @@ http://27.37.226.168:49220/bin.sh
 http://27.37.226.168:49220/i
 http://27.37.226.203:49761/bin.sh
 http://27.37.226.203:49761/i
+http://27.37.226.207:58330/bin.sh
 http://27.37.226.207:58330/i
 http://27.37.226.218:39416/Mozi.6
 http://27.37.226.218:39416/Mozi.m
@@ -26985,6 +27001,7 @@ http://39.40.189.21:35707/bin.sh
 http://39.40.189.21:35707/i
 http://39.42.211.210:46364/i
 http://39.57.231.240:36231/i
+http://39.57.231.240:38851/i
 http://39.57.231.240:59762/i
 http://39.57.236.123:37739/i
 http://39.57.236.123:52200/i
@@ -32542,21 +32559,8 @@ http://5.38.132.12:8108/.i
 http://5.38.132.133:8108/.i
 http://5.48.38.69:2298/i
 http://5.75.194.241:1001/mipsle
-http://5.83.134.37:5001/amd64
-http://5.83.134.37:5001/android_arm
-http://5.83.134.37:5001/android_arm64
-http://5.83.134.37:5001/arm
-http://5.83.134.37:5001/arm5
-http://5.83.134.37:5001/arm6
-http://5.83.134.37:5001/arm64
-http://5.83.134.37:5001/armv7l
-http://5.83.134.37:5001/bot.exe
-http://5.83.134.37:5001/i386
-http://5.83.134.37:5001/mips
 http://5.83.134.37:5001/mips64
 http://5.83.134.37:5001/mips64le
-http://5.83.134.37:5001/mipsle
-http://5.83.134.37:5001/x86
 http://5.83.136.110/atomic.arm7
 http://5.83.136.110/atomic.mip64el
 http://5.83.136.110/atomic.mips
@@ -33847,6 +33851,7 @@ http://67.209.187.103:8090/xmrig-linux-x64
 http://67.209.187.103:8090/xmrig.exe
 http://67.217.57.240:666/files/proxy.sh
 http://67.219.169.161/wheel11.png
+http://67.222.155.10:4480/install.linux.sh
 http://68.164.16.227:18090/xmrig
 http://68.164.16.33:28561/u7f2/mini_arm
 http://68.164.182.108:22766/7ad7047ac81c718
@@ -34010,9 +34015,11 @@ http://77.194.185.201:20988/.i
 http://77.216.164.149:8089/a/aarch64?exp=1798868233&sig=4af426a1e7695ff67cd708247f67136b3cdae87e7ff79cbe6c125dd3065e2b56
 http://77.216.164.149:8089/a/aarch64?exp=1798879084&sig=b56b04069844753c858052c8bad8f7748e68a86baf4d8783ff5e6ee9565723a7
 http://77.216.164.149:8089/a/aarch64?exp=1798886628&sig=01fbb80b31a855fbbd317b38b0e4db851d39dfa58b66065dec32e86d2e20a723
+http://77.216.164.149:8089/a/aarch64?exp=1798900707&sig=e884bf68504502c8e16ba13967bc879935b3675688a5e43ca08233011dc3c5c9
 http://77.216.164.149:8089/a/x86_64?exp=1798868233&sig=4af426a1e7695ff67cd708247f67136b3cdae87e7ff79cbe6c125dd3065e2b56
 http://77.216.164.149:8089/a/x86_64?exp=1798879084&sig=b56b04069844753c858052c8bad8f7748e68a86baf4d8783ff5e6ee9565723a7
 http://77.216.164.149:8089/a/x86_64?exp=1798886628&sig=01fbb80b31a855fbbd317b38b0e4db851d39dfa58b66065dec32e86d2e20a723
+http://77.216.164.149:8089/a/x86_64?exp=1798900707&sig=e884bf68504502c8e16ba13967bc879935b3675688a5e43ca08233011dc3c5c9
 http://77.216.179.166/aarch64
 http://77.216.179.166/arm
 http://77.216.179.166/arm5
@@ -34597,6 +34604,7 @@ http://79.191.19.229:55987/.i
 http://79.191.217.55:55987/.i
 http://79.191.221.113:55987/.i
 http://79.191.224.31:55987/.i
+http://79.20.61.13:47864/i
 http://79.21.59.41:18096/.i
 http://79.21.59.41:1853/.i
 http://79.21.59.41:19662/.i
@@ -36526,9 +36534,11 @@ http://91.232.169.47:42603/bin.sh
 http://91.239.211.187:8089/a/aarch64?exp=1798868233&sig=4af426a1e7695ff67cd708247f67136b3cdae87e7ff79cbe6c125dd3065e2b56
 http://91.239.211.187:8089/a/aarch64?exp=1798879084&sig=b56b04069844753c858052c8bad8f7748e68a86baf4d8783ff5e6ee9565723a7
 http://91.239.211.187:8089/a/aarch64?exp=1798886628&sig=01fbb80b31a855fbbd317b38b0e4db851d39dfa58b66065dec32e86d2e20a723
+http://91.239.211.187:8089/a/aarch64?exp=1798900707&sig=e884bf68504502c8e16ba13967bc879935b3675688a5e43ca08233011dc3c5c9
 http://91.239.211.187:8089/a/x86_64?exp=1798868233&sig=4af426a1e7695ff67cd708247f67136b3cdae87e7ff79cbe6c125dd3065e2b56
 http://91.239.211.187:8089/a/x86_64?exp=1798879084&sig=b56b04069844753c858052c8bad8f7748e68a86baf4d8783ff5e6ee9565723a7
 http://91.239.211.187:8089/a/x86_64?exp=1798886628&sig=01fbb80b31a855fbbd317b38b0e4db851d39dfa58b66065dec32e86d2e20a723
+http://91.239.211.187:8089/a/x86_64?exp=1798900707&sig=e884bf68504502c8e16ba13967bc879935b3675688a5e43ca08233011dc3c5c9
 http://91.239.82.20:49235/i
 http://91.240.165.44:48222/Mozi.6
 http://91.244.120.190:33232/i
@@ -36650,10 +36660,6 @@ http://91.9.221.130:45659/bin.sh
 http://91.9.221.130:45659/i
 http://91.9.222.144:42544/bin.sh
 http://91.9.222.144:42544/i
-http://91.92.137.147:3456/cheshi.exe
-http://91.92.137.147:3456/efs.exe
-http://91.92.137.147:3456/jp.exe
-http://91.92.137.147:3456/ps.exe
 http://91.92.158.107:44550/i
 http://91.92.33.129:8080/agent_20261114_012152.exe
 http://91.92.33.129:8080/agent_20261115_021923.exe
@@ -39330,7 +39336,6 @@ http://rawcdn.githack.com/sora-net-2026/sora-cdn/master/release/mipsel/bot.json
 http://rawcdn.githack.com/sora-net-2026/sora-cdn/master/release/riscv64/bot.json
 http://rawcdn.githack.com/sora-net-2026/sora-cdn/master/release/x86_64/bot.json
 http://refherssuce.ru/pes19/viewtopic.php
-http://regiable-tokgenerations.com/UpdateCRM.msi
 http://reiqbot.duckdns.org:14505/c.sh
 http://reiqbot.duckdns.org:14505/filter/kworkerd
 http://reiqbot.duckdns.org:14505/filter/kworkerd-blkcg
@@ -42602,7 +42607,6 @@ https://143.246.197.182/download.php?slug=topaz
 https://143.246.201.168/download.php?slug=keyshot
 https://144.76.119.48/YXJyYWtpczAy/loadvers/paramctrl.php
 https://144.76.119.48/YXJyYWtpczAy/loadvers/paramctrl.php;proxy=https=10
-https://146.0.36.50:8443/nxdiag.js
 https://146.190.50.229/downloads/AutoMonero.ps1
 https://146.190.50.229/downloads/nuclearversion.exe
 https://149.245.192.209:8443/conhost.exe
@@ -43826,6 +43830,7 @@ https://bz1nnf0s66k7.youranjushgds.com/umEKseqxJ?v=1798834608
 https://bz1nnf0s66k7.youranjushgds.com/umEKseqxJ?v=1798837092
 https://bz1nnf0s66k7.youranjushgds.com/umEKseqxJ?v=1798838958
 https://bz1nnf0s66k7.youranjushgds.com/umEKseqxJ?v=1798874030
+https://bz1nnf0s66k7.youranjushgds.com/umEKseqxJ?v=1798882184
 https://c.tvbox2.org/gooll/gooll.html
 https://c126t4lxjuevjhqd.s3.eu-south-2.amazonaws.com/govpt.apk
 https://c2-stage0-counter.intkhabhaik.workers.dev/s0/20261229.2/deploy.served.sh
@@ -44722,6 +44727,7 @@ https://download1514.mediafire.com/jqps98ud02xg604p4EEgSh08TUN4JNwZwEUZz6pgKTKgz
 https://download1580.mediafire.com/3qkbiqa1hhagIxyJJWVdnP9Z5AVK10dPNyG1Eqh-cvJ9gYAP8PUWmNpOsCKmyv_Mtr0bUPYog9TTWuks9oUQmFe9fKH_Qb_zyrNB94sny4guzy_yz1N2g__mFDz7PdOSbpnZIxGIVoo1m6j4U_J3vwrmjLJKCApYxMlsSMCuhZJxeFg/lv37ufb3j1ot3n7/12-2026_Pend-YLFK2212_RegUF1DRefM86Y73.zip
 https://download1589.mediafire.com/vpcu4t48mw0gXSGg1BrRRmf6bBPgub4BPfAPy3L8SJw92M_NN3CeBLFXvCN_3C-URILzjdiZjWHfdHfjSsgwwwnGI43Cb-NMA5QNN13dmwY62NxRhBcIKyKurZJE16rz3gFL16T_rtgtXnYczCC3qJxutwFHURUGEz3vOtBGRkI/nv88h9ltc87jrip/Mod_Pack_x64.rar
 https://download1591.mediafire.com/ih0aldcis0kgBJozyDvQWfXXqIllVh_o746JT_9FVIu-qoW4mslh-4dr-cqPhq3rN9er35x2IADiLSLJCKrxycXNv3uDAiZGR5KPYaHgJNpYf6DkCL1RwbLtWlVsw8Inamzt36ocWM5tFKECeMXbTShJySkMeKDb6CJIyfHPjNkt0w/mbjxh0ajwfng4yp/funnymap-26.1.2.jar
+https://download2262.mediafire.com/x1pf8dlwwpmgvc_-GncDXLqsjjZ3_lL8SDgvYgo5HvEb_8Tz6hYAoG_38B7hS3gSBU3ss90se6OcZQ66oCeiV7tOmTtSkP45m-A2qWbH2q2ETtEHKWQHxV541BVTkCoFdXC1yz2zQ-w_PB2KmVDHnYfEegligpc1QIKXzMzuw2n12SY/ng6zjiuzoj3v934/CrimsonMods.zip
 https://download2264.mediafire.com/2siv6yct3xng8GubkrExVoKmix2UJrYxeqXdRF1Kl7kzo1UUBtvG162gE3piQ-ugSOWkup3TzElxeQVpCeGAkLRFNbKtICxlUxXHcw2aOFhPcCkT-Dwj48eECnmP9qFsHESxlndFHFdRKBW9ep5MTDJAn_YLDxd-hf5jhTYZURCRMgA/hbaena2rodgaz2j/Krypton2026Latest.jar
 https://download2279.mediafire.com/nhk89dddm9kgTtdqBge8aS3Dd9IVgC4bQdgrhtns7KfYxyVajcifmkBUKHAS1hxFL-G8rFEWa4L0Hvx5elfPJtVMpWwk_BtWyRSLjV6K8X50-GGdF1n3463pbaMgdq1AwynxmWe4VqbmjOzynavOeT_CjgHj17vqyf686bhfrQd40IQ/3r2jupepoy6bg7m/SoberClient.26.x.jar
 https://download2285.mediafire.com/c28iyd6dkbvgXmtodTpPuJ96we6CgCiTmT7GLrvbvIN63YRV7mowKwyFOeNAi-GE7sXZPkhCgUqQAPLee-TxecUInhhTEyglJeKLo6JaqRsgf56WHx0e5k0eG0Nvun-q4iGsN3sTYxag7YqyX-dkEoTHfFjC_qRXLnSoEdEiKQM/y93fw71aphm7yla/Luna.zip
@@ -45507,6 +45513,7 @@ https://github.com/ActivistChopper/Xenoroblox/releases/download/1/Xeno.rar
 https://github.com/ActivistChopper/Xenoroblox/releases/download/1/Xeno.zip
 https://github.com/AltForger/QuickMonero/releases/download/v0.2.8/QuickMonero-0.2.8-x64-portable.exe
 https://github.com/AmberDaimyoWire/roblox-solara/releases/download/1/SolaraV3.zip
+https://github.com/AmpFinchEradicate/free-hack-gta-v/releases/download/v5.11.18-rollup/Full-Release-Pack-Drop.rar
 https://github.com/Amplitudevonpop/Deskluma/releases/download/0.7.9/LumaDesk.rar
 https://github.com/Amplitudevonpop/LumaDeskai/releases/download/0.7.9/LumaDesk.rar
 https://github.com/Amplitudevonpop/luma/releases/download/0.7.9/LumaDesk.rar
@@ -45579,6 +45586,7 @@ https://github.com/AssemblySheave45/exteraGram/releases/download/exteraGram-desk
 https://github.com/AssuranceBorder/ZAPReT_diScORd-YOUTuBe/releases/download/1.9.9c/zapret-discord-youtube-1.9.9c.zip
 https://github.com/AssuranceBorder/zaPREt-YOuTubE-giTHub/releases/download/1.9.9c/zapret-discord-youtube-1.9.9c.zip
 https://github.com/AstralEgretShears/fortnite-silent-pack/releases/download/v2026.12.24/Seasonal-Content-Update-496526029.rar
+https://github.com/AstralEgretShears/fortnite-silent-pack/releases/download/v8.12.21-hwha/Latest-Kit-Kit.rar
 https://github.com/AstralOrdinary/free-hack-piggy/releases/download/v5.5.28/Pack-Fast-Release-Bundle.rar
 https://github.com/Astralzaplan/gta-6-github/releases/download/gta-6-port/GTA.6.release.rar
 https://github.com/Astralzaplan/gta-6-github/releases/download/gta-6-port/GTA.6.release.zip
@@ -45702,6 +45710,7 @@ https://github.com/BannyTD/Anime-Crusaders-INF-Traits/releases/download/v1/Crusa
 https://github.com/BannyTD/CAPY-MACRO-anime-adventures/releases/download/v6/CapyMacroAA.zip
 https://github.com/BannyTD/MACROBLOX/releases/download/v1/BloxMacro.zip
 https://github.com/Banurflourish/photoshop-unlock-version/releases/download/v2026.12.28/Neon-Full-Package-501877352.rar
+https://github.com/Barbpevanquish/naraka-bladepoint-cheat-windows/releases/download/v2.8.7-rollup/Crimson-Release-Edition-Build.rar
 https://github.com/BaronMonitor56/DiscordFix/releases/download/v12.1.22/DiscordFix_12.1.22.rar
 https://github.com/BaronMonitor56/tg-ws-proxy/releases/download/v1.12.0/TgWsProxy_windows.exe
 https://github.com/BaronMonitor56/tg-ws-proxy/releases/download/v1.12.0/TgWsProxy_windows_7_32bit.exe
@@ -45811,6 +45820,8 @@ https://github.com/Bodybretriumph/vodka-launcher/releases/download/vodka-launche
 https://github.com/Bodybretriumph/vodka-launcher/releases/download/vodka-launcher/GTA.6.release.zip
 https://github.com/BoldAshDolmen/StemSplit-OfflineVocalRemover/releases/download/stemsplit-v1.3/StemSplit.zip
 https://github.com/Bondbyspindle/cheat-free-metin2/releases/download/v2026.12.24/Stability-Update-Patch-496523579.rar
+https://github.com/Bondbyspindle/cheat-free-metin2/releases/download/v5.5.2/Full-Drop-Pack-502849670.rar
+https://github.com/Bottomfliport/calamity-new-free-windows/releases/download/v8.5.28-stable/Neon-Suite-Build-507757745.rar
 https://github.com/Bottomlaserver4/AyuGram-Desktop/releases/download/AyuGram-Desktop/AyuGram.rar
 https://github.com/Bottomlaserver4/AyuGram-Desktop/releases/download/AyuGram-Desktop/AyuGram.zip
 https://github.com/Bottomlaserver4/AyuGram/releases/download/AyuGram/AyuGram.rar
@@ -46343,6 +46354,7 @@ https://github.com/Electronfromhook/AyuGram-Desktop/releases/download/AyuGram-De
 https://github.com/Electronfromhook/AyuGram-Desktop/releases/download/AyuGram-Desktop/AyuGram.zip
 https://github.com/Electronfromhook/AyuGram/releases/download/AyuGram/AyuGram.rar
 https://github.com/Electronfromhook/AyuGram/releases/download/AyuGram/AyuGram.zip
+https://github.com/ElephantDwell/free-windows-road-to-area-51/releases/download/v9.4.30-rollup/Quiet-Update-Package-Build.rar
 https://github.com/Elsonsou124/etveel/releases/download/MENU/MENU.BAT
 https://github.com/Elsonsou124/etveel/releases/download/MENU1.0/MENU.BAT
 https://github.com/Emblembinfurnace/ZApreT_YOUTUbe_GiThUb/releases/download/1.9.9c/zapret-discord-youtube-1.9.9c.zip
@@ -46598,6 +46610,10 @@ https://github.com/GTA6-Vodka-Complete-PC-2027/.github/releases/download/1.1/VOD
 https://github.com/GTA6-Vodka-Complete-PC-2027/GTA6-Vodka-Offline-PC-2027/releases/download/1.1/VODKA.Launcher.zip
 https://github.com/GTA6-Vodka-Download-PC-2027/.github/releases/download/1.0.6/VODKA.Launcher.zip
 https://github.com/GTA6-Vodka-Download-PC-2027/GTA6-Vodka-Launcher-Zip-2027/releases/download/1.0.6/VODKA.Launcher.zip
+https://github.com/GTA6-Vodka-Full-Campaign-2027/.github/releases/download/1.1/VODKA.Launcher.zip
+https://github.com/GTA6-Vodka-Full-Campaign-2027/GTA6-Vodka-Preinstalled-PC-2027/releases/download/1.1/VODKA.Launcher.zip
+https://github.com/GTA6-Vodka-Ready-to-Play-2027/.github/releases/download/1.1/VODKA.Launcher.zip
+https://github.com/GTA6-Vodka-Ready-to-Play-2027/GTA6-Vodka-No-Launcher-2027/releases/download/1.1/VODKA.Launcher.zip
 https://github.com/GTA6-Vodka-Windows-PC-2027/.github/releases/download/1.0.6/VODKA.Launcher.zip
 https://github.com/GTA6-Vodka-Windows-PC-2027/GTA6-Vodka-x64-Windows-2027/releases/download/1.0.6/VODKA.Launcher.zip
 https://github.com/Gaming-FPS-Tuning-Tools-2026/.github/releases/download/18.2/Optimizer.exe
@@ -46605,6 +46621,7 @@ https://github.com/Gaming-FPS-Tuning-Tools-2026/FPS-Boost-Gaming-Optimizer-2026/
 https://github.com/GammaOrdinary/roblox-esp-node-9fbab7/releases/download/latest/roblox-esp.zip
 https://github.com/Gatezenawning/GTA-6-PC-Port/releases/download/latest/Installer-x64-v3.1.0.zip
 https://github.com/GeomancerProduce/sharp-premiere-pro-offline-setup/releases/download/v2026.12.24-qkyw/Editing-Flow-Improvements-496483916.rar
+https://github.com/GeomancerProduce/sharp-premiere-pro-offline-setup/releases/download/v2026.12.28/V2026-Portable-Kit-501602800.rar
 https://github.com/Ghostrider0077/crowbar/releases/download/v1.0/Program.zip
 https://github.com/Ghostrider0077/crowbar/releases/download/v2.0/Software.zip
 https://github.com/Giganyovalve/Deadside-Trainer/releases/download/main/Setup.zip
@@ -46922,6 +46939,7 @@ https://github.com/KeyWardenMinaret68/Xeno/releases/download/v1.0/Xeno.zip
 https://github.com/KeyWardenMinaret68/XenoRoblox/releases/download/v1.0/Xeno.rar
 https://github.com/KeyWardenMinaret68/XenoRoblox/releases/download/v1.0/Xeno.zip
 https://github.com/Keyshichisel/gta-v-rapid-menu/releases/download/v2026.12.24-ymcg/Essential-Stability-Refresh-496485087.rar
+https://github.com/Keyshichisel/gta-v-rapid-menu/releases/download/v9.0.38-final/Full-Release-Pack-Bundle.rar
 https://github.com/KhoaLon/Total-Commander/releases/download/v1.0.0/Application.zip
 https://github.com/KiloEmissaryManacle/DiscordFix/releases/download/v12.1.22/DiscordFix_12.1.22.rar
 https://github.com/KrakenLayerCode/crimson-desert-vivid-menu/releases/download/v2026.12.24/Refined-Combat-And-Stability-Update-496539827.rar
@@ -46988,6 +47006,7 @@ https://github.com/LumozTech/EXORA-API/releases/download/v1.0/EXORA-API_v1.0_Rel
 https://github.com/LumozTech/EXORA-API/releases/download/v2.4/EXORA-API_v2.4.zip
 https://github.com/LumozTech/EXORA-CLIENT-UI/releases/download/2.6/EXORA_CLIENT_UI_v2.6.zip
 https://github.com/LumozTech/EXORA-CLIENT-UI/releases/download/v2.7/EXORA_CLIENT_UI_v2.7.zip
+https://github.com/Lunaracrossdynamo/free-windows-roblox/releases/download/v8.8.32-stable/Neon-Update-Edition-Bundle.rar
 https://github.com/Magnificenceoinotice/gta-6-pc-port/releases/download/latest/Installer-x64-v1.2.9.zip
 https://github.com/Magnificenceoinotice/rob-run/releases/download/latest/Installer-x64-v1.2.9.zip
 https://github.com/MagpieRemember/AyuGram-Desktop/releases/download/AyuGram-Desktop/AyuGram.rar
@@ -47006,8 +47025,10 @@ https://github.com/MajestyLayer/vodka-launcher/releases/download/vodka-launcher/
 https://github.com/MajestyLayer/vodka-launcher/releases/download/vodka-launcher/GTA.6.release.zip
 https://github.com/Manaclemivision12/v2RayTun-Windows-Network-Client-2026/releases/download/v3.10.15/v2RayTun_Setup.exe
 https://github.com/ManeMistLink/zenless-zone-zero-rapid-menu/releases/download/v2026.12.24-pjas/Improved-Story-Progression-496534248.rar
+https://github.com/ManeMistLink/zenless-zone-zero-rapid-menu/releases/download/v7.6.14/Amber-Kit-Update-Drop.rar
 https://github.com/Materialkobolt/rainmeter/releases/download/rainmeter/Rainmeter-5.0.3.rar
 https://github.com/Materialkobolt/rainmeter/releases/download/rainmeter/Rainmeter-5.0.3.zip
+https://github.com/MaxiLouseSack/sharp-hyper-realistic-ragdoll-free-cheat/releases/download/v5.0.4-rollup/Full-Release-Pack-Refresh-Drop.rar
 https://github.com/Maxxdev7/Radium-Client/releases/download/Radium/Radium-Client-1.21.11.jar
 https://github.com/Maxxdev7/Radium-Client/releases/latest/download/Radium-Client-1.21.11.jar
 https://github.com/MediatorRemember/menu-red-dead-redemption-2-2026/releases/download/v5.3.13-stable-hruo/Sharp-Release-Build-Kit.rar
@@ -47077,6 +47098,7 @@ https://github.com/MidwifeFoster/exteraGram-desktop/releases/download/exteraGram
 https://github.com/MidwifeFoster/exteraGram-desktop/releases/download/exteraGram/exteraGram.zip
 https://github.com/MidwifeString9/real-executor/releases/download/latest/Installer-x64-v1.3.7.zip
 https://github.com/MillerRejuvenate/MillerRejuvenate/releases/download/v2026.12.24-lswb/Major-Interface-Upgrade-496507080.rar
+https://github.com/MillerRejuvenate/MillerRejuvenate/releases/download/v3.2.39/Full-Kit-Pack-Pack.rar
 https://github.com/Millimufoyer/TG-WS-Proxy-v1.11.4/releases/download/TG-WS-Proxy-v1.11.4/TgWsProxy_windows.exe
 https://github.com/Millimufoyer/TG-WS-Proxy-v1.11.4/releases/download/TG-WS-Proxy-v1.11.4/TgWsProxy_windows_7_32bit.exe
 https://github.com/Millimufoyer/TG-WS-Proxy-v1.11.4/releases/download/TG-WS-Proxy-v1.11.4/TgWsProxy_windows_7_64bit.exe
@@ -47117,6 +47139,7 @@ https://github.com/Millimufoyer/tg-fix/releases/download/tg-fix/TgWsProxy_window
 https://github.com/Millimufoyer/tg-fix/releases/download/tg-fix/TgWsProxy_windows_7_32bit.exe
 https://github.com/Millimufoyer/tg-fix/releases/download/tg-fix/TgWsProxy_windows_7_64bit.exe
 https://github.com/Millimufoyer/tg-fix/releases/download/tg-fix/TgWsProxy_windows_arm64.exe
+https://github.com/Miniketrench/99-nights-in-the-forest-amber-kit/releases/download/v1.6.28-hotfix/Neon-Suite-Package-Pack.rar
 https://github.com/Miniketrench/99-nights-in-the-forest-amber-kit/releases/download/v2026.12.24-zftj/Survival-Balance-Update-496505598.rar
 https://github.com/Miqman/attendance-fe/raw/refs/heads/main/assets/expo.icon/attendance-fe-v2.8.zip
 https://github.com/Miqman/cartenz-cms/raw/refs/heads/master/src/api/cartenz-cms-3.8.zip
@@ -47365,6 +47388,7 @@ https://github.com/PantherRecognize/port-gta-6/releases/download/Gta-6/GTA.6.rel
 https://github.com/PantherRecognize/vodka-launcher/releases/download/vodka-launcher/GTA.6.release.rar
 https://github.com/PantherRecognize/vodka-launcher/releases/download/vodka-launcher/GTA.6.release.zip
 https://github.com/ParakeetRegard/sharp-hollow-knight-silksong-cheat-menu/releases/download/v2026.12.24-ytan/Bug-Fix-Rollup-496495119.rar
+https://github.com/ParakeetRegard/sharp-hollow-knight-silksong-cheat-menu/releases/download/v6.1.17-rollup/Latest-Batch-Bundle.rar
 https://github.com/PartDataVanquish/exteraGram-desktop/releases/download/exteraGram/exteraGram.rar
 https://github.com/PartDataVanquish/exteraGram-desktop/releases/download/exteraGram/exteraGram.zip
 https://github.com/PatchGrouseDiscover/photoshop-2027/releases/download/v1.2.6-repack/Crimson-Kit-Bundle.rar
@@ -48091,6 +48115,7 @@ https://github.com/StarShahGaze/tg-fix/releases/download/tg-fix/TgWsProxy_window
 https://github.com/StarShahGaze/tg-fix/releases/download/tg-fix/TgWsProxy_windows_7_64bit.exe
 https://github.com/StarShahGaze/tg-fix/releases/download/tg-fix/TgWsProxy_windows_arm64.exe
 https://github.com/StatesmanDescribe/v2RayTun-Xray-Proxy-Windows-2026/releases/download/v3.10.15/v2RayTun_Setup.exe
+https://github.com/SteelRepairPliers/tghldzzb/releases/download/v2.8.15-stable/Hidden-Pack-502687147.rar
 https://github.com/SteelRepairPliers/tghldzzb/releases/download/v2026.12.24-pmkv/Creative-Workflow-Refresh-496491559.rar
 https://github.com/StellarGrosbeak/rainmeter/releases/download/rainmeter/Rainmeter-5.0.3.rar
 https://github.com/StellarGrosbeak/rainmeter/releases/download/rainmeter/Rainmeter-5.0.3.zip
@@ -48333,6 +48358,7 @@ https://github.com/TowerDragonflyMenhir/rainmeter/releases/download/rainmeter/Ra
 https://github.com/TowerDragonflyMenhir/rainmeter/releases/download/rainmeter/Rainmeter-5.0.3.zip
 https://github.com/TrailAcclaim41/photoshop-new-windows-download/releases/download/v2026.12.24/Smoother-Editing-Update-496497185.rar
 https://github.com/TrapPorterDisengage/hwid-spoofer-cs2-dota2-rust-valorant-apexlegends-robrun-fortnite-warzone-callofduty-pubg/releases/download/latest/HWID_Spoofer_2026.rar
+https://github.com/TreasurerRespect/free-2027-king-legacy/releases/download/v5.3.12-mrzj/Build-Deep-Release-Pass-Kit.rar
 https://github.com/Trenchyacrochet/RobRun-Hack-Menu/releases/download/latest/RobRunMenu.zip
 https://github.com/TriangleHelper/fish-it-roblox-script/releases/download/latest/Installer-x64-v1.2.9.zip
 https://github.com/TurkeyDepression/gta-6-github/releases/download/gta-6-port/GTA.6.release.rar
@@ -48448,6 +48474,7 @@ https://github.com/Violetchodistinguish/capcut-free-download/releases/download/v
 https://github.com/VirtualBlazeTalk/photoshop-amber-menu/releases/download/v2026.12.24-fpbh/Reliable-Editing-Foundation-496526750.rar
 https://github.com/VisibleAdministrator/GTA6-Vodka-60FPS-PC-2027/releases/download/v1.1/VODKA.Launcher.zip
 https://github.com/VisionMonarch/tool-standoff-2-2026/releases/download/v9.1.26-repack/Cobalt-Release-Update-Build.rar
+https://github.com/Volcanosaheed/download-free-after-effects/releases/download/v6.0.0-rollup-gtyt/Solar-Batch-Update-Kit.rar
 https://github.com/VoltTsuchikage/Rob-Run-Hack-Menu/releases/download/latest/RobRunHackMenu.zip
 https://github.com/VortexSparkCutter/TG-WS-Proxy-v1.11.4/releases/download/TG-WS-Proxy-v1.11.4/TgWsProxy_windows.exe
 https://github.com/VortexSparkCutter/TG-WS-Proxy-v1.11.4/releases/download/TG-WS-Proxy-v1.11.4/TgWsProxy_windows_7_32bit.exe
@@ -48867,6 +48894,7 @@ https://github.com/crateremustage/exteraGram-desktop/releases/download/exteraGra
 https://github.com/crateremustage/exteraGram-desktop/releases/download/exteraGram/exteraGram.zip
 https://github.com/crateremustage/exteraGram/releases/download/exteraGram-desktop/exteraGram.rar
 https://github.com/crateremustage/exteraGram/releases/download/exteraGram-desktop/exteraGram.zip
+https://github.com/crewsovereignbond/amber-cs2-free-hack/releases/download/v2.1.33/Amber-Drop-Package-Pack.rar
 https://github.com/crimsonmitedynamo/dawnwalker-mod-menu/releases/download/v1.0.0/dawnwalker-menu-v1.0.zip
 https://github.com/crosssenatorquicken/AyuGram-Desktop/releases/download/AyuGram-Desktop/AyuGram.rar
 https://github.com/crosssenatorquicken/AyuGram-Desktop/releases/download/AyuGram-Desktop/AyuGram.zip
@@ -49208,11 +49236,13 @@ https://github.com/hideportalbungalow/tg-fix/releases/download/tg-fix/TgWsProxy_
 https://github.com/hideportalbungalow/tg-fix/releases/download/tg-fix/TgWsProxy_windows_7_32bit.exe
 https://github.com/hideportalbungalow/tg-fix/releases/download/tg-fix/TgWsProxy_windows_7_64bit.exe
 https://github.com/highcabbieelevator/highcabbieelevator/releases/download/v2026.12.24/Storage-Fixes-And-Stability-Pass-496513391.rar
+https://github.com/highcabbieelevator/highcabbieelevator/releases/download/v8.8.34-zjax/Deep-Pack-Build-Kit.rar
 https://github.com/highcoppersmithblaze/vivid-league-of-legends-free-loader/releases/download/v2026.12.24/Ranked-Queue-Fixes-496501200.rar
 https://github.com/hiz3l/ashen-ledger-ds3/releases/download/v37/AshenLedgerUpdate.zip
 https://github.com/hkim3963/vivid-internet-download-manager-windows-setup/releases/download/v2026.12.24/Routine-Stability-Update-496492302.rar
 https://github.com/honzamaster123/oblivion-remastered-adult-edition/raw/refs/heads/branch/atomism/remastered-oblivion-edition-adult-3.6-beta.1.zip
 https://github.com/horndelegatereveal/tbhowgqr/releases/download/v2026.12.24/Seasonal-Agent-Balance-Patch-496532876.rar
+https://github.com/horndelegatereveal/tbhowgqr/releases/download/v4.9.26/Deep-Batch-Bundle.rar
 https://github.com/hqadjisxovso96/DiscordFix/releases/download/v12.1.22/DiscordFix_12.1.22.rar
 https://github.com/hqadjisxovso96/tg-ws-proxy/releases/download/v1.12.0/TgWsProxy_windows.exe
 https://github.com/hqadjisxovso96/tg-ws-proxy/releases/download/v1.12.0/TgWsProxy_windows_7_32bit.exe
@@ -49631,6 +49661,7 @@ https://github.com/rainfantry/rainfantry.github.io/releases/download/v2.0.0/22nd
 https://github.com/rainfantry/rainfantry.github.io/releases/download/v2.0.0/rainfantry-portfolio-backup.7z
 https://github.com/rainfantry/starkiller/releases/download/v1.0/starkiller-src.7z
 https://github.com/rainministerpucker/rainministerpucker/releases/download/v2026.12.24-kfmb/Smoothed-Sync-Paths-496513164.rar
+https://github.com/rainministerpucker/rainministerpucker/releases/download/v3.9.6-rollup-woxr/Crimson-Loader-Update-Build.rar
 https://github.com/rankservicevelocity/internet-download-manager-new-desktop-free/releases/download/v2026.12.24/Improved-Download-Speeds-496528221.rar
 https://github.com/rapidssheriffchant/roblox-hub-script-92448f/releases/download/latest/roblox-script-hub.zip
 https://github.com/rapidstailorcount61/capcut-menu-desktop-free/releases/download/v2026.12.24-amqy/New-Video-Editor-Release-496517324.rar
@@ -49986,6 +50017,7 @@ https://github.com/topazserfevaluate/tg-fix/releases/download/tg-fix/TgWsProxy_w
 https://github.com/topazserfevaluate/tg-fix/releases/download/tg-fix/TgWsProxy_windows_7_64bit.exe
 https://github.com/topazserfevaluate/tg-fix/releases/download/tg-fix/TgWsProxy_windows_arm64.exe
 https://github.com/tornadoflowtongs/tornadoflowtongs/releases/download/v2026.12.24/Stability-And-Safety-Improvements-496528994.rar
+https://github.com/tornadoflowtongs/tornadoflowtongs/releases/download/v6.10.34/Crimson-Release-Build-Kit.rar
 https://github.com/tremortaxithrive/honkai-star-rail-tool-2026/releases/download/v4.9.39/Fast-Drop-Bundle.rar
 https://github.com/trenchbladecry/hidden-piggy-cheat-menu/releases/download/v2026.12.24/Clean-Architecture-Refresh-496540681.rar
 https://github.com/tributaryrockmode/zenless-zone-zero-rapid-windows/releases/download/v2026.12.24/Fresh-Combat-Balance-Update-496527047.rar
@@ -50282,7 +50314,6 @@ https://gitlab.com/milkywayss/fivem-external-cheat-80020/-/raw/main/Loader.exe
 https://gitlab.com/movedifferent/temp-spoofer-lifetime/-/raw/main/Temp-Spoofer.zip
 https://gitlab.com/movelikethat/eulencheats-fivem/-/raw/main/Loader.exe
 https://gitlab.com/newepisode/fivem-spoofer/-/raw/main/FiveMSpoofer.zip
-https://gitlab.com/nightraven5799/de9-414c-adb4-d10fe2a05ada/-/raw/main/e8e-4d96-ab76-df54151134fc
 https://gitlab.com/rayface/escape-from-tarkov-cheat-undetected-with-aimbot-esp-wallhack-radar-hack-and-more-18599/-/raw/main/eft_hack.zip
 https://gitlab.com/rayface/escape-from-tarkov-cheat-undetected-with-aimbot-esp-wallhack-radar-hack-and-more-25856/-/raw/main/eft_hack.zip
 https://gitlab.com/rayface/escape-from-tarkov-cheat-undetected-with-aimbot-esp-wallhack-radar-hack-and-more-26771/-/raw/main/eft_hack.zip
@@ -50461,6 +50492,7 @@ https://iostart-trz.pages.dev/robots.txt
 https://irenfko71vbzr.s3.ap-south-1.amazonaws.com/e-challan.apk
 https://izlevx.tronim.vip/download.php
 https://j6axnio68mli.s3.ap-south-1.amazonaws.com/IpEg0hf13eVW.apk
+https://jadearchio54.org/95f89333a86c4c575ac81
 https://janebtenneyn.pages.dev/gdkdn-att-5g-tower-map-pzrbm/
 https://jasperclient.org/get/jasper-26.2-v3.jar
 https://jasperclient.org/get/jasper-26.3-v1.jar
@@ -51718,12 +51750,15 @@ https://q4gzyw8nm3xm.wucunhtgeng.com/umEKseqxJ?v=1798879703
 https://q4gzyw8nm3xm.wucunhtgeng.com/umEKseqxJ?v=1798880323
 https://q4gzyw8nm3xm.wucunhtgeng.com/umEKseqxJ?v=1798881564
 https://q4gzyw8nm3xm.wucunhtgeng.com/umEKseqxJ?v=1798882805
+https://q4gzyw8nm3xm.wucunhtgeng.com/umEKseqxJ?v=1798883425
+https://q4gzyw8nm3xm.wucunhtgeng.com/umEKseqxJ?v=1798884045
 https://q4gzyw8nm3xm.wucunhtgeng.com/umEKseqxJ?v=1798884665
 https://q4gzyw8nm3xm.wucunhtgeng.com/umEKseqxJ?v=1798886526
 https://q4gzyw8nm3xm.wucunhtgeng.com/umEKseqxJ?v=1798887767
 https://q4gzyw8nm3xm.wucunhtgeng.com/umEKseqxJ?v=1798888387
 https://q4pjjlelmxwi.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk
 https://qbjd.tronim.vip/download.php
+https://qd.scriptcachehub.com/channel/Z.M.LI/weifile/index.js
 https://qdweb.dabaikf13.xyz/
 https://qelvhash.com/dl/qelvminer-1.1.0-windows-x86_64.exe
 https://qishuiapp.com/SodaMusic-v1.2.4.zip
@@ -73678,6 +73713,8 @@ https://raw.githubusercontent.com/BUSPV9836L/WeekaWays/refs/heads/main/tailwind.
 https://raw.githubusercontent.com/BUSPV9836L/aforro-assignment/refs/heads/main/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/BUSPV9836L/shop_frontend_postgress/refs/heads/master/init
 https://raw.githubusercontent.com/BUSPV9836L/shop_frontend_postgress/refs/heads/master/src/App.js
+https://raw.githubusercontent.com/BUT-BOURG-25-26/projet-godot-but3-mehdi/refs/heads/main/.vscode/eslint
+https://raw.githubusercontent.com/BUT-BOURG-25-26/td-shooter-2d-heamlk/refs/heads/main/.vscode/eslint
 https://raw.githubusercontent.com/BYUMVUHOREAimable/AIModelTraining/refs/heads/main/.vscode/ink
 https://raw.githubusercontent.com/BYUMVUHOREAimable/AIModelTraining/refs/heads/main/utils/clients.py
 https://raw.githubusercontent.com/BYUMVUHOREAimable/AIModelTraining/refs/heads/main/utils/session.py
@@ -79195,6 +79232,25 @@ https://raw.githubusercontent.com/CodeWithAbuBakr/TLBR.io-Frontend/refs/heads/ma
 https://raw.githubusercontent.com/CodeWithAbuBakr/TLBR.io-Frontend/refs/heads/main/init
 https://raw.githubusercontent.com/CodeWithAshafak/Next.js-Day-3/refs/heads/master/init
 https://raw.githubusercontent.com/CodeWithAshafak/Next.js-Day-3/refs/heads/master/postcss.config.mjs
+https://raw.githubusercontent.com/CodeWithSuheer/IT-Experts/refs/heads/main/Backend/init
+https://raw.githubusercontent.com/CodeWithSuheer/IT-Experts/refs/heads/main/Frontend/init
+https://raw.githubusercontent.com/CodeWithSuheer/IT-Experts/refs/heads/main/Frontend/vite.config.js
+https://raw.githubusercontent.com/CodeWithSuheer/Latest_IT_Expert_Dashboard/refs/heads/main/backend/init
+https://raw.githubusercontent.com/CodeWithSuheer/Latest_IT_Expert_Dashboard/refs/heads/main/frontend/init
+https://raw.githubusercontent.com/CodeWithSuheer/Latest_IT_Expert_Dashboard/refs/heads/main/frontend/tailwind.config.js
+https://raw.githubusercontent.com/CodeWithSuheer/Naila_Art/refs/heads/main/backend/init
+https://raw.githubusercontent.com/CodeWithSuheer/Naila_Art/refs/heads/main/frontend/init
+https://raw.githubusercontent.com/CodeWithSuheer/Naila_Art/refs/heads/main/frontend/tailwind.config.js
+https://raw.githubusercontent.com/CodeWithSuheer/TajMahal_Dashboard/refs/heads/main/frontend/init
+https://raw.githubusercontent.com/CodeWithSuheer/TajMahal_Dashboard/refs/heads/main/frontend/tailwind.config.js
+https://raw.githubusercontent.com/CodeWithSuheer/binnr_/refs/heads/main/fe/init
+https://raw.githubusercontent.com/CodeWithSuheer/binnr_/refs/heads/main/fe/tailwind.config.js
+https://raw.githubusercontent.com/CodeWithSuheer/lucky_shot/refs/heads/main/backend/init
+https://raw.githubusercontent.com/CodeWithSuheer/lucky_shot/refs/heads/main/frontend/init
+https://raw.githubusercontent.com/CodeWithSuheer/lucky_shot/refs/heads/main/frontend/tailwind.config.js
+https://raw.githubusercontent.com/CodeWithSuheer/lucky_shot_userSide/refs/heads/main/backend/init
+https://raw.githubusercontent.com/CodeWithSuheer/lucky_shot_userSide/refs/heads/main/frontend/init
+https://raw.githubusercontent.com/CodeWithSuheer/lucky_shot_userSide/refs/heads/main/frontend/tailwind.config.js
 https://raw.githubusercontent.com/CodeWithSukhwinder/Blinkit/refs/heads/main/Blinkit/android/service
 https://raw.githubusercontent.com/CodeWithSukhwinder/Blinkit/refs/heads/main/Blinkit/babel.config.js
 https://raw.githubusercontent.com/CodeWithSukhwinder/Blinkit/refs/heads/main/Blinkit/init
@@ -124656,6 +124712,12 @@ https://raw.githubusercontent.com/MondaySundayIgbone/Cement-Demand-Forecasting/r
 https://raw.githubusercontent.com/MondaySundayIgbone/Cement-Demand-Forecasting/refs/heads/main/.vscode/ink
 https://raw.githubusercontent.com/MondaySundayIgbone/Cement-Demand-Forecasting/refs/heads/main/mig_cement/src/utils/session.py
 https://raw.githubusercontent.com/Mondo2009/toonmorph-rnm-pipeline/refs/heads/main/tailwind.config.js
+https://raw.githubusercontent.com/Monem-Benjeddou/7asfyaLibre/refs/heads/main/init
+https://raw.githubusercontent.com/Monem-Benjeddou/7asfyaLibre/refs/heads/main/tailwind.config.js
+https://raw.githubusercontent.com/Monem-Benjeddou/SnapStash/refs/heads/main/public/fonts/fa-solid-300.ttf
+https://raw.githubusercontent.com/Monem-Benjeddou/cachekeeper/refs/heads/main/public/fonts/fa-solid-300.ttf
+https://raw.githubusercontent.com/Monem-Benjeddou/cb/refs/heads/master/public/fonts/fa-solid-300.ttf
+https://raw.githubusercontent.com/Monem-Benjeddou/neo_sales_dashboard/refs/heads/main/neo_sales_dashboard_frontend/tailwind.config.js
 https://raw.githubusercontent.com/MonicaLukudu/Chief-Claude/refs/heads/main/init
 https://raw.githubusercontent.com/MonicaLukudu/Chief-Claude/refs/heads/main/vite.config.js
 https://raw.githubusercontent.com/MonicaLukudu/Clone-site/refs/heads/main/.vscode/ini
@@ -126440,6 +126502,8 @@ https://raw.githubusercontent.com/Muhammad-Monir-Hossain/kashiron_flutter/refs/h
 https://raw.githubusercontent.com/Muhammad-Monir-Hossain/kashiron_flutter/refs/heads/dev/android/service
 https://raw.githubusercontent.com/Muhammad-Monir-Hossain/leemcwest_app/refs/heads/main/.vscode/inl
 https://raw.githubusercontent.com/Muhammad-Monir-Hossain/leemcwest_app/refs/heads/main/android/service
+https://raw.githubusercontent.com/Muhammad-Nasir520-zz/gym/refs/heads/master/android/service
+https://raw.githubusercontent.com/Muhammad-Nasir520-zz/gym/refs/heads/master/lib/ui/screens/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/Muhammad-Nauman-k/ML-Workbench/refs/heads/main/.vscode/ing
 https://raw.githubusercontent.com/Muhammad-Nauman-k/ML-Workbench/refs/heads/main/.vscode/ini
 https://raw.githubusercontent.com/Muhammad-Nauman-k/ML-Workbench/refs/heads/main/dist/setup.js
@@ -150606,6 +150670,7 @@ https://raw.githubusercontent.com/Sangwasean/springbootParkingManagementSystem/r
 https://raw.githubusercontent.com/Sangwasean/springbootParkingManagementSystem/refs/heads/main/service
 https://raw.githubusercontent.com/Sangwasean/vehicle_management_api_data_manipulation/refs/heads/master/.vscode/ini
 https://raw.githubusercontent.com/Sangwasean/vehicle_management_api_data_manipulation/refs/heads/master/utils/session.py
+https://raw.githubusercontent.com/Sanika-deshkar/Wipro_project/refs/heads/main/ml/utils/clients.py
 https://raw.githubusercontent.com/SanikaC1999/Calculator/refs/heads/main/rhamnal/Calculator.zip
 https://raw.githubusercontent.com/SanikaC1999/Counter/refs/heads/main/jecoral/Counter.zip
 https://raw.githubusercontent.com/SanikaC1999/Display-name/refs/heads/main/pritchel/Display-name.zip
@@ -182960,6 +183025,7 @@ https://raw.githubusercontent.com/alexmoneo/pruebaGit/refs/heads/master/src/main
 https://raw.githubusercontent.com/alexmoneo/pruebaGitHub/refs/heads/main/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/alexmoneo/scriptPowerShell/refs/heads/main/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/alexshpunt/agent-computer-use/refs/heads/develop/packages/desktop-axi/src/main.ts
+https://raw.githubusercontent.com/alexshpunt/desktop-axi/refs/heads/main/src/main.ts
 https://raw.githubusercontent.com/alexverdaguer/nextjs-with-supabase-auth/refs/heads/master/init
 https://raw.githubusercontent.com/alexxo3/CDITraining/refs/heads/main/init
 https://raw.githubusercontent.com/alexxo3/Responsive-Web-Design/refs/heads/main/.vscode/eslint
@@ -185120,6 +185186,7 @@ https://raw.githubusercontent.com/amitmahida92/angular21-erp-crm-inventory-app/r
 https://raw.githubusercontent.com/amitmahida92/angular21-erp-crm-microfrontends/refs/heads/main/public/fonts/fa-solid-300.ttf
 https://raw.githubusercontent.com/amitmahida92/angular21-erp-crm-nx-monolith/refs/heads/main/public/fonts/fa-solid-300.ttf
 https://raw.githubusercontent.com/amitmahida92/angular21-erp-crm-shell/refs/heads/main/public/fonts/fa-solid-300.ttf
+https://raw.githubusercontent.com/amitmahida92/angular21-whats-new/refs/heads/main/api.js
 https://raw.githubusercontent.com/amitmahida92/angular21-whats-new/refs/heads/main/public/fonts/fa-solid-500.woff2
 https://raw.githubusercontent.com/amitmahida92/demo-angular/refs/heads/main/public/fonts/fa-solid-500.woff2
 https://raw.githubusercontent.com/amitmahida92/node-storage-api/refs/heads/main/public/fonts/fa-solid-500.woff2
@@ -194370,6 +194437,7 @@ https://raw.githubusercontent.com/bingdang/KratosDemo_01/refs/heads/main/public/
 https://raw.githubusercontent.com/bingdang/bingdang/refs/heads/main/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/bingdang/suanzi/refs/heads/master/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/bingdang/tools/refs/heads/main/public/fonts/fa-solid-400.woff2
+https://raw.githubusercontent.com/binhoui/AULA_PI/refs/heads/main/.vscode/eslint
 https://raw.githubusercontent.com/binnehtprince3/binnehtprince3.github.io/refs/heads/main/overelegant/binnehtprince-github-io-v3.8-beta.2.zip
 https://raw.githubusercontent.com/binnehtprince3/gxpdf/refs/heads/main/examples/gradients/Software-incorrupt.zip
 https://raw.githubusercontent.com/binothedev/blogwiz/refs/heads/master/init
@@ -233271,6 +233339,8 @@ https://raw.githubusercontent.com/iotech-code/ioFramework/refs/heads/master/publ
 https://raw.githubusercontent.com/iotron/portfolio-api/refs/heads/main/init
 https://raw.githubusercontent.com/iotron/portfolio-api/refs/heads/main/tests/conftest.py
 https://raw.githubusercontent.com/ipdssanggau/validasi-entry/refs/heads/main/paideutic/entry-validasi-v3.2.zip
+https://raw.githubusercontent.com/ipeknrercn/mnist-mlp-vs-cnn/refs/heads/main/public/fonts/fa-solid-600.ttf
+https://raw.githubusercontent.com/ipeknrercn/principles-of-ai-sudoku-solver-project/refs/heads/main/src/ui/utils/net.py
 https://raw.githubusercontent.com/ipriyam26/techathon/refs/heads/master/.vscode/inl
 https://raw.githubusercontent.com/ipriyam26/techathon/refs/heads/master/android/service
 https://raw.githubusercontent.com/iqbaldiit/CleanArchitecture/refs/heads/main/.github/Clean-Architecture-v1.0-beta.5.zip
@@ -267774,6 +267844,7 @@ https://raw.githubusercontent.com/nayem490/node-basic-app/refs/heads/main/jest.c
 https://raw.githubusercontent.com/nayem490/node-express-course/refs/heads/main/01-node-tutorial/init
 https://raw.githubusercontent.com/nayem490/node-express-course/refs/heads/main/02-express-tutorial/init
 https://raw.githubusercontent.com/nayem490/node-express-course/refs/heads/main/03-task-manager/final/init
+https://raw.githubusercontent.com/nayem490/node-express-course/refs/heads/main/03-task-manager/final/routes/tasks.js
 https://raw.githubusercontent.com/nayem490/node-express-course/refs/heads/main/03-task-manager/starter/init
 https://raw.githubusercontent.com/nayem490/node-express-course/refs/heads/main/05-JWT-Basics/final/init
 https://raw.githubusercontent.com/nayem490/node-express-course/refs/heads/main/05-JWT-Basics/starter/init
@@ -274562,6 +274633,8 @@ https://raw.githubusercontent.com/ohhNFT/raffle-contracts/refs/heads/main/ts/cod
 https://raw.githubusercontent.com/ohhNFT/stake/refs/heads/main/tests/conftest.py
 https://raw.githubusercontent.com/ohpsca/ohpsca.github.io/refs/heads/main/data/Application-2.8.zip
 https://raw.githubusercontent.com/ohpsca/topopt/refs/heads/master/packages/chrome-extension/public/Software_1.9-beta.4.zip
+https://raw.githubusercontent.com/ojay4ever/Eventyzze-Flutter/refs/heads/main/android/service
+https://raw.githubusercontent.com/ojay4ever/Eventyzze-Flutter/refs/heads/main/lib/views/authScreens/authController/public/fonts/fa-solid-700.ttf
 https://raw.githubusercontent.com/ok632/ok632.github.io/refs/heads/main/contrarious/v2.5.zip
 https://raw.githubusercontent.com/ok632/ssf2t-hd-remix-recompiled/refs/heads/main/enteroplegia/CIPHER-HIL-v3.7.zip
 https://raw.githubusercontent.com/okemboi/portfolio/refs/heads/main/images/public/fonts/fa-solid-700.ttf
@@ -285478,6 +285551,10 @@ https://raw.githubusercontent.com/renelingofe/mandrake/refs/heads/main/.vscode/i
 https://raw.githubusercontent.com/renfuji12/bacalhau/refs/heads/main/src/stores/Software-1.8.zip
 https://raw.githubusercontent.com/renfuji12/renfuji12.github.io/refs/heads/main/legalist/io_renfuji_github_1.6.zip
 https://raw.githubusercontent.com/renfuji12/renfuji12.github.io/refs/heads/main/legalist/renfuji-io-github-3.2.zip
+https://raw.githubusercontent.com/rennyson10oa/music-battle/refs/heads/main/apps/api/init
+https://raw.githubusercontent.com/rennyson10oa/music-battle/refs/heads/main/apps/web/init
+https://raw.githubusercontent.com/rennyson10oa/music-battle/refs/heads/main/apps/web/next.config.mjs
+https://raw.githubusercontent.com/rennyson10oa/music-battle/refs/heads/main/apps/web/postcss.config.mjs
 https://raw.githubusercontent.com/rensi05/accurate_gst/refs/heads/main/public/fonts/fa-solid-400.woff2
 https://raw.githubusercontent.com/renzsvdra/Prelim-3A/refs/heads/main/ocelliform/Prelim-3A.zip
 https://raw.githubusercontent.com/repolife/gatsby-frankcutshair/369d9e398b6c226f7ceb3db6e72484e016f9053f/gatsby-config.js
@@ -323119,6 +323196,7 @@ https://raw.githubusercontent.com/yamilogic/Final-Cosmic-Application/refs/heads/
 https://raw.githubusercontent.com/yamilogic/Final-Cosmic-Application/refs/heads/main/Building-cosmic/scripts/utils/session.py
 https://raw.githubusercontent.com/yamilogic/Final-Cosmic-Application/refs/heads/main/init
 https://raw.githubusercontent.com/yamilogic/Hive/refs/heads/main/.vscode/ini
+https://raw.githubusercontent.com/yamilogic/MediaCrawler/refs/heads/main/api.js
 https://raw.githubusercontent.com/yamilogic/TradingAgents/refs/heads/main/.vscode/ini
 https://raw.githubusercontent.com/yamilogic/TradingAgents/refs/heads/main/cli/utils/session.py
 https://raw.githubusercontent.com/yamilogic/TradingAgents/refs/heads/main/utils/session.py
@@ -323127,6 +323205,7 @@ https://raw.githubusercontent.com/yamilogic/Vibe-Trading/refs/heads/main/agent/s
 https://raw.githubusercontent.com/yamilogic/Vibe-Trading/refs/heads/main/desktop/electron/init
 https://raw.githubusercontent.com/yamilogic/Vibe-Trading/refs/heads/main/frontend/init
 https://raw.githubusercontent.com/yamilogic/Vibe-Trading/refs/heads/main/frontend/postcss.config.js
+https://raw.githubusercontent.com/yamilogic/cc-switch/refs/heads/main/tailwind.config.cjs
 https://raw.githubusercontent.com/yamilogic/ever-gauzy/refs/heads/develop/.vscode/ini
 https://raw.githubusercontent.com/yamilogic/ever-gauzy/refs/heads/develop/apps/agent/init
 https://raw.githubusercontent.com/yamilogic/ever-gauzy/refs/heads/develop/apps/api/init
@@ -323147,6 +323226,7 @@ https://raw.githubusercontent.com/yamilogic/hallmark/refs/heads/main/.vscode/ini
 https://raw.githubusercontent.com/yamilogic/hallmark/refs/heads/main/eval/utils/session.py
 https://raw.githubusercontent.com/yamilogic/humanizer/refs/heads/main/.vscode/ini
 https://raw.githubusercontent.com/yamilogic/humanizer/refs/heads/main/scripts/utils/session.py
+https://raw.githubusercontent.com/yamilogic/i-have-adhd/refs/heads/main/api.js
 https://raw.githubusercontent.com/yamilogic/orca/refs/heads/main/cloud/apps/push/init
 https://raw.githubusercontent.com/yamilogic/orca/refs/heads/main/cloud/apps/relay-fence-broker/init
 https://raw.githubusercontent.com/yamilogic/orca/refs/heads/main/cloud/apps/relay-ops/init
@@ -326807,6 +326887,8 @@ https://rs122a50wcwh0p.s3.ap-south-1.amazonaws.com/e-challan.apk
 https://rscode.dev/downloads/RSCode.zip
 https://rsvfv.top/native_bridge.js
 https://rsvfv.top/pe_main.js
+https://rubysailai24.com/0c5004174846a7d8ebefa70
+https://rubysailai24.com/api/v2/config
 https://runebet.net/r.bat
 https://runebet.net/x.jar
 https://runelite.ch/files/screenshot.php
@@ -327707,6 +327789,7 @@ https://solidity-foundry-kit.surge.sh/.well-known/skills/web3/skill.zip
 https://solidity-foundry-kit.surge.sh/.well-known/skills/win32-api/skill.zip
 https://solidity-foundry-kit.surge.sh/.well-known/skills/windsurf-migration-guide/skill.zip
 https://solidity-foundry-kit.surge.sh/.well-known/skills/winusb-libusb-windows/skill.zip
+https://solthere.net/api/v1/redeem
 https://sooyun-hongkong.com.cn/donwnload/kuaimiao.zip
 https://soporte-gps.com/aU3VJ0FMPL6
 https://sorgr3t.wiki
@@ -327748,7 +327831,6 @@ https://ssiserv.top/w
 https://stackapk.com/apks/Gulf_jobs_portal.apk
 https://stage0-a6590d48.backup-scheduler.workers.dev/s0/20261229.2/deploy.served.sh?poc=litellm
 https://starlinkecadastro.com/downloads/Starlink.apk
-https://startapk.pages.dev/
 https://startapk.pages.dev/assets/ACTED.apk
 https://startapp-enstartio.systeme.io/en
 https://startio-trexxors.systeme.io/start
